@@ -18,8 +18,9 @@ tout ce qui touche aux notes. Un clone sans clé voit les fichiers chiffrés com
 ## Invariants
 
 - **Toujours `uv run`** pour Python.
-- **Ne jamais citer SOUTHMOD dans un contenu public** (pages, `dispositifs/`, références) : il sert à trouver
-  les textes ; on cite le texte officiel (Act, LI, Gazette). La piste peut être notée dans la zone chiffrée.
+- **Pas de source secondaire dans un contenu public** (pages, `dispositifs/`, références) quand le texte officiel
+  existe : ni cabinets (EY, PwC, KPMG…), ni SOUTHMOD. Elles servent à trouver les textes ; on cite le texte officiel
+  (Act, LI, Gazette, document de la GRA ou du ministère). La piste se note dans la zone chiffrée (`docs/notes/`).
 - **Aucune affirmation sans source vérifiée.** Un chiffre n'entre dans une page que si sa source
   est vérifiée (page ou PDF ouvert) ; les sources et leurs statuts sont tenus dans le dépôt de
   sources, pas ici.

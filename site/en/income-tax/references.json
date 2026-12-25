@@ -203,34 +203,6 @@
     "note": "Assented to 30 December 2021, gazetted 31 December 2021. Scanned Gazette print published by the GRA."
   },
   {
-    "id": "ey-gtn-2020-5162",
-    "type": "webpage",
-    "title": "Ghana enacts various tax amendments",
-    "container-title": "EY Global Tax News",
-    "author": [
-      {
-        "literal": "EY"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          2020
-        ]
-      ]
-    },
-    "URL": "https://globaltaxnews.ey.com/news/2020-5162-ghana-enacts-various-tax-amendments",
-    "accessed": {
-      "date-parts": [
-        [
-          2026,
-          12,
-          24
-        ]
-      ]
-    }
-  },
-  {
     "id": "gra-paye-page-2024",
     "type": "webpage",
     "title": "Pay As You Earn (PAYE) — monthly and annual income tax bands, year 2024",
