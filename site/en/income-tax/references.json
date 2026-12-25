@@ -1,0 +1,501 @@
+[
+  {
+    "id": "gh-income-tax-act-896-consolidated",
+    "type": "legislation",
+    "title": "Income Tax Act, 2015 (Act 896), as amended by Acts 902, 907, 915, 924, 941, 956, 967 and 973",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "note": "Consolidated text obtained from a Business Regulatory Reform secretariat mirror (brr.gov.gh); stops at Act 973, which it cites as the '(No. 2) Act, 2017' (Act 973 is in fact the Income Tax (Amendment) Act, 2018)."
+  },
+  {
+    "id": "gh-act-1094-2023",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2023 (Act 1094)",
+    "publisher": "Ghana Revenue Authority / Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          3
+        ]
+      ]
+    },
+    "note": "Read at gra.gov.gh/acts/. Assented to and gazetted 3 April 2023. Section 13 substitutes the First Schedule schedule for resident individuals.",
+    "URL": "https://gra.gov.gh/wp-content/uploads/2023/04/INCOME-TAX-AMENDMENT-ACT-2023-ACT-1094.pdf"
+  },
+  {
+    "id": "gh-act-1111-2023",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) (No. 2) Act, 2023 (Act 1111)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          29
+        ]
+      ]
+    },
+    "note": "Parliament of Ghana repository (scanned Gazette print). Assented to and gazetted 29 December 2023. Read from the scan; the printed bands add up to GH¢605,000 against a top threshold of GH¢600,000.",
+    "URL": "https://repository.parliament.gh/items/c3bdfd8e-0ad9-47c2-bdba-3aad949aca41"
+  },
+  {
+    "id": "gh-act-1178-2026",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2026 (Act 1178)",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          26
+        ]
+      ]
+    },
+    "note": "Ghana Publishing Company (Assembly Press) print. Assented to and gazetted 26 August 2026. Scan found on ghtaxclub.com; schedule read on the page image.",
+    "URL": "https://ghtaxclub.com/wp-content/uploads/2026/11/INCOME-TAX-AMENDMENT-ACT-2026-REVISED.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-income-tax-bill-2026",
+    "type": "bill",
+    "title": "Income Tax (Amendment) Bill, 2026",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          31
+        ]
+      ]
+    },
+    "note": "Laid and gazetted 31 July 2026 by the Minister responsible for Finance; memorandum and clauses. Parliament of Ghana website.",
+    "URL": "https://www.parliament.gh/epanel/docs/bills/INCOME%20TAX%20(AMENDMENT)%20BILL,%202026.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-act-1178-2026-gra-notice",
+    "type": "report",
+    "title": "Amendments — Income Tax Act, 2026 (Act 1178) [GRA notice]",
+    "author": [
+      {
+        "literal": "Ghana Revenue Authority, Domestic Tax Revenue Division"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "note": "Official administrative notice giving the schedule as applied from 1 September 2026, with its monthly (PAYE) equivalent.",
+    "URL": "https://gra.gov.gh/wp-content/uploads/2026/09/Amendments-To-The-Income-Tax-2015-Act-896_Updated-1.pdf"
+  },
+  {
+    "id": "gh-act-973-2018",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2018 (Act 973)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          8,
+          1
+        ]
+      ]
+    },
+    "URL": "https://repository.parliament.gh/items/c7d9a457-c6c7-42cc-8f3c-8340601d600b",
+    "note": "Assented to 31 July 2018, gazetted 1 August 2018. Typed transcript in the Parliament of Ghana repository."
+  },
+  {
+    "id": "gh-act-979-2018",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) (No. 2) Act, 2018 (Act 979)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://repository.parliament.gh/items/ea0004ca-477e-46bd-a718-70f152e13a1a",
+    "note": "Assented to 28 December 2018, gazetted 31 December 2018. Typed transcript in the Parliament of Ghana repository."
+  },
+  {
+    "id": "gh-act-1007-2019",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2019 (Act 1007)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          12,
+          30
+        ]
+      ]
+    },
+    "URL": "https://ghalii.org/akn/gh/act/2019/1007",
+    "note": "Assented to 28 December 2019, gazetted 30 December 2019. Printed text (GPCL, Assembly Press) published on GhaLII."
+  },
+  {
+    "id": "gh-act-1066-2021",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2021 (Act 1066)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          3,
+          31
+        ]
+      ]
+    },
+    "URL": "https://gra.gov.gh/wp-content/uploads/2021/04/INCOME-TAX-AMENDMENT-ACT-2021.pdf",
+    "note": "Assented to and gazetted 31 March 2021. Does not amend the individual schedule."
+  },
+  {
+    "id": "gh-act-1071-2021",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) (No. 2) Act, 2021 (Act 1071)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          31
+        ]
+      ]
+    },
+    "URL": "https://gra.gov.gh/wp-content/uploads/2022/01/Income-Tax-amendment-No-2-Act-2021-Act-1071.pdf",
+    "note": "Assented to 30 December 2021, gazetted 31 December 2021. Scanned Gazette print published by the GRA."
+  },
+  {
+    "id": "ey-gtn-2020-5162",
+    "type": "webpage",
+    "title": "Ghana enacts various tax amendments",
+    "container-title": "EY Global Tax News",
+    "author": [
+      {
+        "literal": "EY"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://globaltaxnews.ey.com/news/2020-5162-ghana-enacts-various-tax-amendments",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gra-paye-page-2024",
+    "type": "webpage",
+    "title": "Pay As You Earn (PAYE) — monthly and annual income tax bands, year 2024",
+    "author": [
+      {
+        "literal": "Ghana Revenue Authority"
+      }
+    ],
+    "container-title": "gra.gov.gh",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "note": "Archived by the Internet Archive on 17 March 2024 (https://web.archive.org/web/20240317042940/https://gra.gov.gh/domestic-tax/tax-types/paye/).",
+    "URL": "https://gra.gov.gh/domestic-tax/tax-types/paye/"
+  },
+  {
+    "id": "gh-constitution-1992",
+    "type": "legislation",
+    "title": "Constitution of the Republic of Ghana, 1992",
+    "issued": {
+      "date-parts": [
+        [
+          1992
+        ]
+      ]
+    },
+    "note": "Read on Constitute Project (English text); clauses of article 106 are not numbered on that page.",
+    "URL": "https://www.constituteproject.org/constitution/Ghana_1996?lang=en",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-act-792-2009",
+    "type": "legislation",
+    "title": "Interpretation Act, 2009 (Act 792)",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Published in the Gazette and assented to on 31 December 2009. Read on the GhaLII (Laws.Africa) transcription, which GhaLII could not check against the original Gazette; an earlier unofficial transcription (pdfcoffee.com) has the same wording for ss. 17 and 18.",
+    "URL": "https://ghalii.org/akn/gh/act/2009/792/eng@2009-12-31",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-act-896-2015",
+    "type": "legislation",
+    "title": "Income Tax Act, 2015 (Act 896)",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          9,
+          1
+        ]
+      ]
+    },
+    "note": "Original text as gazetted on 1 September 2015 (scanned copy published by the GRA).",
+    "URL": "https://gra.gov.gh/wp-content/uploads/2020/09/INCOME-TAX-ACT-2015-ACT-896.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-budget-2027",
+    "type": "report",
+    "title": "The Budget Statement and Economic Policy of the Government of Ghana for the 2027 Financial Year",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          12
+        ]
+      ]
+    },
+    "note": "Presented to Parliament on 12 November 2026. Paras. 639-652 (income tax and VAT reforms), 857-858 (new Income Tax Act expected in early 2027; Regulations).",
+    "URL": "https://mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Statement-and-Economic-Policy_.pdf"
+  },
+  {
+    "id": "gh-act-902-2015",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2015 (Act 902)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          12,
+          30
+        ]
+      ]
+    },
+    "URL": "https://repository.parliament.gh/items/ab7a2cf9-749c-4797-a195-957eebbeac06",
+    "note": "Assented to and gazetted 30 December 2015. Typed transcript in the Parliament of Ghana repository."
+  },
+  {
+    "id": "gh-act-907-2016",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2016 (Act 907)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          2,
+          18
+        ]
+      ]
+    },
+    "URL": "https://repository.parliament.gh/items/d24d8076-62c8-49b4-b377-5a040b527efb",
+    "note": "Assented to and gazetted 18 February 2016."
+  },
+  {
+    "id": "gh-act-941-2017",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2017 (Act 941)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          15
+        ]
+      ]
+    },
+    "URL": "https://repository.parliament.gh/items/1c051726-d278-462f-9af8-92196beb2097",
+    "note": "Assented to and gazetted 15 March 2017."
+  },
+  {
+    "id": "gh-act-956-2017",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) (No. 2) Act, 2017 (Act 956)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          12,
+          29
+        ]
+      ]
+    },
+    "URL": "https://www.brr.gov.gh/acc/registry/docs/Income%20Tax%20(Amendment)%20(No.%202)%20Act,%202017%20(Act%20956).pdf",
+    "note": "Assented to and gazetted 29 December 2017. Copy in the Business Regulatory Reform registry."
+  },
+  {
+    "id": "southmod-ghamod-2026",
+    "type": "report",
+    "title": "SOUTHMOD Country Report Ghana: GHAMOD v2.8, 2013–2024",
+    "author": [
+      {
+        "literal": "UNU-WIDER (SOUTHMOD)"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "note": "Secondary source. Tables 2.4–2.11, pp. 18–19 (PIT schedules by year)."
+  },
+  {
+    "id": "gh-act-1134-2025",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2025 (Act 1134)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4,
+          2
+        ]
+      ]
+    },
+    "URL": "https://repository.parliament.gh/items/a85bc168-932c-4943-8bc5-b15d720e9f01",
+    "note": "Assented to and gazetted 2 April 2025."
+  },
+  {
+    "id": "gh-act-1017-2020",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2020 (Act 1017)",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          8
+        ]
+      ]
+    },
+    "URL": "https://repository.parliament.gh/server/api/core/bitstreams/ca8264ac-76a3-4695-a44e-d10a90076ae5/content",
+    "note": "Assented to 8 May 2020. Inserts s. 94(4) of Act 896; does not amend the individual schedule."
+  },
+  {
+    "id": "gh-act-1084-2022",
+    "type": "legislation",
+    "title": "Income Tax (Amendment) Act, 2022 (Act 1084)",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          9,
+          12
+        ]
+      ]
+    },
+    "note": "Printed edition (scan on ghtaxclub.com). Gazetted 12 September 2022.",
+    "URL": "https://ghtaxclub.com/wp-content/uploads/2026/11/Income-Tax-Act-2020-Act-1084.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,59 @@
+# Manifeste de l'édition « en » (engendré par ppg-init, à relire).
+# Volumes : catalogue du socle (assets/plans/volumes-types.yml), rangés par compte
+# (gabarit sequence-comptes) ; titres et chapôs génériques, à réécrire pour le pays.
+# Titres non français : propositions du socle, à relire par un locuteur du pays.
+site:
+  titre: Ghana policy guide
+  sous_titre: History, texts, data and analysis of public policy
+  auteur: ''
+  langue: en
+  langues:
+  - en
+  langue_defaut: en
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
+  couleur_principale: '#1b6b4f'
+  repo_url: https://github.com/public-policy-guides/ghana
+  include_after_body:
+  - _glossaire.infobulles.html
+  bibliography:
+  - references.json
+  - ../references.json
+  objet: Ghana's value added tax since 2013 and its personal income tax schedule since 2015, each value dated and tied
+    to the Act that set it.
+  gabarit_parties: sequence-comptes
+  comptes_vides: masquer
+  volume_mono_chapitre: entree
+  parties_mono_volume: aplatir
+  pages_generales:
+  - index
+parties:
+- titre: III. Generation and allocation of primary income
+  compte: revenus_primaires
+  resume: Taxes on products, levied on sales and imports of goods and services.
+  volumes:
+  - slug: vat
+    titre: Value added tax
+    resume: The VAT rate, the NHIL, the GETFund and COVID-19 levies, the flat rate schemes and the
+      registration threshold, Act by Act since 2013.
+    chapitres:
+    - index.qmd
+    - _vat.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: The personal income tax schedule, volume: income-tax}
+- titre: IV. Secondary distribution of income
+  compte: distribution_secondaire
+  resume: Current taxes on income paid by households.
+  volumes:
+  - slug: income-tax
+    titre: Personal income tax
+    resume: The schedule of rates and bands for resident individuals, Act by Act since 2015.
+    chapitres:
+    - index.qmd
+    - _income_tax.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: The value added tax and its levies, volume: vat}

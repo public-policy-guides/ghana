@@ -1,0 +1,243 @@
+# Value added tax {#sec-vat}
+
+<!-- Chaque valeur est reliée à un texte et à un
+statut : voir dispositifs/vat.yml. -->
+
+This chapter follows Ghana's value added tax (VAT) and the levies charged with it, from the
+Value Added Tax Act, 2013 (Act 870) to the Value Added Tax Act, 2025 (Act 1151) and its 2026
+amendment: rates, special
+schemes and registration threshold, each value tied to the text that set it.
+
+## Overview {#sec-vat-overview}
+
+VAT is charged on the value of taxable supplies of goods and services and on the value of
+imports [@gh-act-1151-2025, s. 3]. Registered suppliers deduct the tax paid on their inputs
+from the tax charged on their sales. Alongside VAT, a consumer pays levies imposed by separate
+Acts, which earmark their revenue: the NHIL for the National Health Insurance Scheme (since
+2012), the GETFund Levy for education (since 2018; before that, the GETFund received a share of
+the VAT rate). In 2018 both levies were placed outside the VAT credit chain, with no input tax
+deduction [@gh-act-971-2018; @gh-act-972-2018], and VAT was calculated on a value that
+included them (@sec-vat-combined). In 2025 they were brought back into the credit chain and out
+of the VAT base (@sec-vat-2025).
+
+As for the income tax ([income tax volume](../income-tax/index.html#sec-pit-overview)), the amending Acts read for this chapter carry no
+commencement clause, so each took effect on the date of its notification in the Gazette
+[@gh-act-792-2009, ss. 17(1) and 18(1)]. The only exception is Act 1151, which came into force on
+1 January 2026 [@gh-act-1151-2025, s. 75].
+
+| Date of effect | Act | VAT standard rate | GETFund Levy | NHIL | COVID-19 Levy | Basis |
+|---|---|---|---|---|---|---|
+| 14 Nov 2012 | Act 852 | (Act 546, not covered) | 2.5 points within the VAT rate (Act 581) | 2.5% | — | text of the Acts |
+| 2013 (assent 30 Dec) | Act 870 | 15%, of which 2.5 points GETFund | within VAT | 2.5% | — | text of the Act |
+| 15 Apr 2015 | Act 890 | 15%, of which 2.5 points GETFund | within VAT | 2.5% | — | text of the Act |
+| 1 Aug 2018 | Acts 970, 971, 972 | 12.5% | 2.5%, no input deduction | 2.5%, no input deduction | — | text of the Acts |
+| 31 Mar 2021 | Act 1068 | 12.5% | 2.5% | 2.5% | 1%, no input deduction | text of the Act |
+| 29 Dec 2022 | Act 1087 | 15% | 2.5% | 2.5% | 1% | text of the Act |
+| 10 Dec 2025 | Act 1150 | 15% | 2.5% | 2.5% | repealed | text of the Act |
+| 24 Dec 2025 | Acts 1152, 1156 | 15% | 2.5% | 2.5% | — | text of the Acts |
+| 1 Jan 2026 | Act 1151 | 15% | 2.5%, deductible | 2.5%, deductible | — | text of the Acts; deductibility per GRA notice |
+
+: VAT and associated levies: rates by date of effect {#tbl-vat-rates}
+
+## Before 2013: two earmarked shares {#sec-vat-earmarks}
+
+The Ghana Education Trust Fund Act, 2000 (Act 581), gazetted on 1 September 2000, gave the Fund
+"an amount of money, equivalent to two and one half percent out of the prevailing rate of the
+Value Added Tax" [@gh-act-581-2000, s. 3(a)]. The GETFund share was thus part of the VAT rate,
+not a tax of its own. The National Health Insurance Act, 2012 (Act 852), gazetted on 14 November
+2012, imposed a separate National Health Insurance Levy "charged at the rate of two and one half
+percent" on supplies of goods and services made in Ghana, on imports of goods and on imported
+services, and allowed the Minister for Finance to amend that rate by Legislative Instrument
+[@gh-act-852-2012, s. 47]. The VAT Act in force before 2013, the Value Added Tax Act, 1998
+(Act 546), is not covered here.
+
+## Act 870 (2013) and its 2015 amendments {#sec-vat-870}
+
+The Value Added Tax Act, 2013 (Act 870) was assented to on 30 December 2013 [@gh-act-870-2013].
+It set the rate of the tax at 15% of the value of the taxable supply or of the import (s. 3). A
+person engaged in a taxable activity had to register once its taxable supplies exceeded
+GH¢120,000 over twelve months or less, or were expected to; or once they exceeded GH¢30,000
+over three months, with GH¢120,000 expected over that period and the next nine months (s. 6).
+The copy of the Act consulted does not print its date of notification in the Gazette, so its
+date of effect is not established here. The copy published by the Ghana Revenue Authority (GRA)
+is the bill, with the same rate and thresholds [@gh-vat-bill-870-2013].
+
+The Value Added Tax (Amendment) Act, 2015 (Act 890), assented to on 10 April 2015 and gazetted
+on 15 April, restated the 15% rate and created a first flat rate: an estate developer accounts
+for VAT on supplies of immovable property at 5% of their value, with no input tax deduction
+[@gh-act-890-2015, ss. 1 and 2]. The Value Added Tax (Amendment) (No. 2) Act, 2015 (Act 904),
+assented to on 30 December 2015, raised the registration threshold to GH¢200,000 over twelve
+months, and GH¢50,000 over three months [@gh-act-904-2015, s. 1]; it was gazetted the same day.
+
+## 2017: the flat rate scheme and VAT withholding {#sec-vat-2017}
+
+The Value Added Tax (Amendment) Act, 2017 (Act 948), assented to on 5 April 2017 and gazetted
+two days later, introduced the VAT Flat Rate Scheme: "a taxable person who is a retailer or
+wholesaler of goods shall account for the Value Added Tax payable … at a flat rate of three per
+cent calculated on the value of the taxable supply", with no input tax deduction
+[@gh-act-948-2017, ss. 1 and 2]. This provision took the place of the estate developers' 5%
+flat rate of 2015. The same Act exempted financial services, domestic passenger
+transport and supplies of immovable property for dwellings.
+
+At the end of that year, the Value Added Tax (Amendment) (No. 2) Act, 2017 (Act 954), assented
+to and gazetted on 29 December 2017, created VAT withholding: agents appointed by the
+Commissioner-General withhold "seven percent of the taxable output value of standard rated
+supplies" from their payments to registered traders and pay it directly to the GRA
+[@gh-act-954-2017, s. 3].
+
+## August 2018: VAT at 12.5%, levies set apart {#sec-vat-2018}
+
+Three Acts assented to on 31 July 2018 and gazetted on 1 August 2018 reshaped the tax. The
+Value Added Tax (Amendment) Act, 2018 (Act 970) set the rate of VAT at 12.5%
+[@gh-act-970-2018, s. 1]. The Ghana Education Trust Fund (Amendment) Act, 2018 (Act 972) set the
+GETFund Levy at 2.5% and provided that "the levy is not subject to an input tax deduction"
+[@gh-act-972-2018, s. 2]. The National Health Insurance (Amendment) Act, 2018 (Act 971) made the
+same provision for the NHIL, without restating its rate [@gh-act-971-2018, s. 1]; that rate was
+2.5% under Act 852. Under both Acts, goods sold under the flat rate scheme bear neither levy.
+
+The move from 15% to 12.5% was not a cut in the GETFund's share: the 2.5 points that Act 581 had
+taken out of the VAT rate became a levy of their own. Both levies were now charged on the same
+supplies as VAT but outside its credit chain: a registered business could deduct the VAT on its
+inputs, not the levies.
+
+At the end of 2018, the Value Added Tax (Amendment) (No. 2) Act, 2018 (Act 980), gazetted on
+31 December 2018, zero-rated locally manufactured textiles supplied by an approved manufacturer
+"up to 31st December, 2021", and allowed the refund of the resulting excess credit
+[@gh-act-980-2018, ss. 1–2]. The zero rate was later extended to 31 December 2023
+[@gh-act-1072-2021, s. 2] and to 31 December 2025 [@gh-act-1107-2023, s. 5(a)].
+
+## 2021–2023: a new levy and narrower schemes {#sec-vat-2021}
+
+The COVID-19 Health Recovery Levy Act, 2021 (Act 1068), assented to and gazetted on 31 March
+2021, added a levy of 1% "calculated on the value of the taxable supply of the goods or services
+or on the value of the imports", charged also by suppliers under the flat rate and "not subject
+to an input tax deduction" [@gh-act-1068-2021, ss. 1 and 5].
+
+The Value Added Tax (Amendment) Act, 2021 (Act 1072), gazetted on 31 December 2021, confined the
+3% flat rate to retailers whose taxable supplies over twelve months are between GH¢200,000 and
+GH¢500,000 [@gh-act-1072-2021, s. 1]; the new text no longer mentions wholesalers.
+
+The Value Added Tax (Amendment) Act, 2022 (Act 1082), assented to and gazetted on 12 September
+2022, required an importer who should be registered but is not to make an upfront payment of
+12.5% of the customs value, recoverable once registered [@gh-act-1082-2022].
+
+The Value Added Tax (Amendment) (No. 2) Act, 2022 (Act 1087), assented to and gazetted on 29
+December 2022, raised the standard rate from 12.5% to 15% and restated the retailers' flat rate
+[@gh-act-1087-2022, s. 1]. A year later, the Value Added Tax (Amendment) Act, 2023 (Act 1107)
+brought back a 5% flat rate, without input deduction, on commercial rentals of immovable property and
+on supplies of immovable property by estate developers [@gh-act-1107-2023, s. 1].
+
+## 2025–2026: a new VAT Act and its first amendment {#sec-vat-2025}
+
+Four Acts of December 2025 changed the system.
+
+- The COVID-19 Health Recovery Levy (Repeal) Act, 2025 (Act 1150), assented to and gazetted on
+  10 December 2025, repealed Act 1068 [@gh-act-1150-2025, s. 1].
+- The Value Added Tax Act, 2025 (Act 1151), assented to and gazetted on 9 December 2025, came into
+  force on 1 January 2026 and repealed Act 870 with all its amendments
+  [@gh-act-1151-2025, ss. 73 and 75]. Its rate is 15% (s. 3), and that section no longer
+  contains a flat rate. A supplier of goods registers once taxable supplies exceed GH¢750,000
+  over twelve months, or GH¢187,500 over three months when GH¢750,000 is expected over twelve
+  months (s. 6); a supplier of services registers whatever its turnover. The GRA's guidelines on
+  the Act add tests over six months (GH¢375,000) and one month (GH¢62,500), which the Act does not
+  contain [@gra-ag-25-002, s. 7.2]. The upfront payment of
+  unregistered importers rises to 20% of the customs value (s. 17); withholding remains at 7%
+  of the taxable output value of supplies (s. 56). The NHIL and the GETFund Levy are excluded
+  from the value on which VAT is calculated (s. 44).
+- The Ghana Education Trust Fund (Amendment) Act, 2025 (Act 1152) and the National Health
+  Insurance (Amendment) Act, 2025 (Act 1156), both assented to and gazetted on 24 December 2025,
+  set each levy at 2.5% of taxable supplies made by taxable persons
+  [@gh-act-1152-2025, s. 2; @gh-act-1156-2025, s. 1]. Their long titles announce that the levies
+  become deductible; their sections do so by dropping the 2018 clause that excluded any input
+  tax deduction. Act 1156 also allocates 20% of NHIL revenue to the Ghana Medical Trust Fund.
+
+Act 1151 lists its exempt supplies in a First Schedule: unprocessed agricultural and aquatic
+food, live animals bred in Ghana, agricultural inputs, fishing gear, water other than bottled
+water, electricity supplied to a dwelling, approved textbooks and newspapers, education and
+medical services, pharmaceuticals, domestic passenger transport, crude oil and listed petroleum
+products, financial services other than non-life insurance, among others. Its Second Schedule
+zero-rates exports, locally manufactured textiles supplied by an approved manufacturer until
+31 December 2028, and locally manufactured sanitary towels [@gh-act-1151-2025, First and Second
+Schedules].
+
+Earlier that year, the Value Added Tax (Amendment) Act, 2025 (Act 1133), gazetted on
+2 April 2025, had exempted motor vehicle insurance by excluding it from "non-life insurance"
+[@gh-act-1133-2025]; Act 1151 uses the same definition [@gh-act-1151-2025, s. 72], so the exemption
+continues.
+
+The exemption of household electricity is wider than before: Act 870 exempted it only "up to a
+maximum consumption level specified for block charges for lifeline units"
+[@gh-act-870-2013, First Schedule, para. 9], a ceiling restated when the First Schedule was
+replaced in 2019 [@gh-act-1005-2019, para. 9]; Act 1151 exempts "a supply of electricity to a
+dwelling" with no ceiling [@gh-act-1151-2025, First Schedule, para. 7]. None of the other Acts
+that amended Act 870 deals with electricity.
+
+The GRA's notice on the new Act states the outcome in plain terms: the registration threshold
+for suppliers of goods rises "from GH¢200,000 to GH¢750,000"; the COVID-19 levy is abolished;
+the NHIL and the GETFund Levy "will be treated as input tax deductions"; the VAT Flat Rate
+Scheme is abolished; and VAT at 15% plus the two levies at 2.5% each make "the total effective
+VAT rate" 20%, from 1 January 2026 [@gra-notice-vat-act-1151].
+
+**In August 2026**, the Value Added Tax (Amendment) Act, 2026 (Act 1177), assented to and gazetted
+on 26 August 2026, restored a threshold for suppliers of services. It substitutes section 6(1):
+a person engaged in a taxable activity registers once its taxable supplies, goods and services
+together, exceed GH¢750,000 over a period of twelve months or less, or are expected to exceed it
+over the following twelve months [@gh-act-1177-2026, s. 1]. The three-month test of Act 1151
+disappears with the substituted subsection. A new section 7(3) lets the Commissioner-General
+register a person or group of persons "despite the threshold rules in section 6" (s. 2), and the
+Second Schedule zero-rates "a domestic supply of gold under the Ghana Accelerated National Reserve
+Accumulation Programme" (s. 3). The bill's memorandum explains both changes: Act 1151 had removed
+the threshold for services and left registration to the Commissioner-General, and the zero rate
+lets the domestic gold producers that sell to the reserve programme recover their input VAT
+[@gh-vat-bill-2026, memorandum]. The Act has no commencement clause and took effect on its Gazette
+notification. The rates are unchanged.
+
+| Scheme | Created | Changed | Under Act 1151 (2026) |
+|---|---|---|---|
+| Flat rate, retailers | 3%, retailers and wholesalers (Act 948, 2017) | retailers with GH¢200,000–500,000 only (Act 1072, 2021) | no provision |
+| Flat rate, estate developers | 5% (Act 890, 2015) | replaced by the retail flat rate (Act 948, 2017); 5% again, also on commercial rentals (Act 1107, 2023) | no provision |
+| Withholding | 7% (Act 954, 2017) | — | 7% (s. 56) |
+| Upfront payment, unregistered importers | 12.5% (Act 1082, 2022) | — | 20% (s. 17) |
+| Zero rate, locally manufactured textiles | until 31 Dec 2021 (Act 980, 2018) | extended to 31 Dec 2023 (Act 1072, 2021) and 31 Dec 2025 (Act 1107, 2023) | until 31 Dec 2028 (Second Schedule) |
+| Registration threshold | goods: GH¢120,000 a year (Act 870, 2013) | goods: GH¢200,000 a year (Act 904, 2015) | goods: GH¢750,000 a year (s. 6); goods and services together from 26 Aug 2026 (Act 1177) |
+
+: Special schemes, zero rate on local textiles and registration threshold (Act 1151 as amended by Act 1177) {#tbl-vat-schemes}
+
+## The combined rate, 2018–2026 {#sec-vat-combined}
+
+Until the end of 2025 the GRA calculated VAT on a value that included the levies. Its VAT return
+form states that "taxable value includes the levies (ie NHIL, GETFund Levy and COVID-19 Levy)"
+[@gra-dt0135], and its 2021 guidelines on the COVID-19 levy set out the computation: for a value
+C before taxes, the three levies add 6% of C, and VAT at 12.5% is charged on 1.06C, so that the
+"total inclusive value" is 1.1925C [@gra-ag-covid-levy-2021, p. 6]. A supplier under the flat
+rate scheme charged only the 1% levy and the 3% flat rate, without compounding (1.04C). Act 1151
+ends the compounding: the levies are excluded from the value on which VAT is calculated
+[@gh-act-1151-2025, s. 44], and the GRA gives a total of 20% [@gra-notice-vat-act-1151].
+
+| Period | Levies (% of C) | VAT rate | Charge on a standard-rated supply (% of C) | Source of the figure |
+|---|---|---|---|---|
+| 1 Aug 2018 – 30 Mar 2021 | 5 (NHIL, GETFund) | 12.5% | 18.125 | computed for this guide by the GRA method |
+| 31 Mar 2021 – 28 Dec 2022 | 6 (+ COVID-19) | 12.5% | 19.25 | GRA guidelines (1.1925C) |
+| 29 Dec 2022 – 31 Dec 2025 | 6 | 15% | 21.9 | computed for this guide by the GRA method |
+| from 1 Jan 2026 | 5 (no COVID-19 levy) | 15%, levies outside the base | 20 | GRA notice on Act 1151 |
+
+: Combined charge of VAT and levies on a standard-rated supply, as a share of the value before taxes (C) {#tbl-vat-combined}
+
+**For 2027**, the Budget presented to Parliament on 12 November 2026 proposes no change to the VAT or to
+the levies. It records that Act 1151 has applied since the beginning of 2026 and announces
+compliance measures rather than new rates [@gh-budget-2027, paras. 646–652], along with
+Regulations under Act 1151 to be submitted to Parliament in 2027 [@gh-budget-2027, para. 858].
+
+
+::: {.callout-note title="What is not yet established"}
+- The Gazette date of Act 870 (2013), hence its date of effect.
+- How the levies entered the value on which VAT was calculated before August 2018. Act 870
+  counts "all duties and taxes excluding the tax" in the value of a supply
+  [@gh-act-870-2013, s. 43(1)(a)], but no GRA document of that period has been read.
+- Whether a Legislative Instrument ever changed the 2.5% NHIL rate set by Act 852 (s. 47(4)).
+- A provision stating the deductibility of the levies in terms: the GRA notice and the long
+  titles of Acts 1152 and 1156 say so, but no section does, and Act 1151 defines input tax as
+  "tax payable" on acquisitions and imports, the tax being the VAT [@gh-act-1151-2025, s. 72].
+- Whether the GRA has revised its guidelines after Act 1177: they still state that service
+  providers register whatever their turnover [@gra-ag-25-002, s. 7.1].
+:::

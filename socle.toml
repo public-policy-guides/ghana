@@ -1,0 +1,28 @@
+# Déclaration des socles suivis par ce dépôt (lue par `ppg-agents --configure`).
+# Convention : socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
+[agents]
+socles = ["../core"]
+ecartes = ["modeliste", "analyste-openfisca"]   # pas de modèle OpenFisca du pays
+
+# Démarrage de session (lu par `ppg-session start`).
+[session]
+voisins = ["jordan"]
+relais = "docs/notes/backlog*.md"
+nb_relais = 2
+nb_fichiers = 10
+
+# Langue de l'édition principale (lue par `ppg-render`).
+[rendu]
+langue = "en"
+
+# Dépôt GitHub du repère (lu par `ppg-deploy publish`).
+[publication]
+depot = "public-policy-guides/ghana"
+optimiser = true
+quarto_version = "1.6.39"
+manifestes = ["structure-en.yml"]
+
+# Contrôles éditoriaux bloquants (lus par `ppg-verify-all`) : un guide neuf n'a pas d'écart à résorber.
+[verifier]
+editorial_bloquant = true
+working_notes_blocking = true

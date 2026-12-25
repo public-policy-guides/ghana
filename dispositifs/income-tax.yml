@@ -1,0 +1,367 @@
+# Dispositif « impôt sur le revenu des personnes physiques » (Ghana).
+# Chronologie établie à partir des textes de loi (scans lus par OCR, textes du dépôt du Parlement).
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert. Ce qui vient d'une
+# source secondaire est marqué comme tel ; rien n'est tiré de mémoire.
+# Statut (valeurs admises par ppg_core.dispositif) : verifie (texte primaire lu) |
+# a_reconstituer (texte primaire non lu ; valeurs d'une source secondaire, marquée comme telle).
+# Contrôle arithmétique : pour chaque barème, la somme des tranches est comparée au seuil de la
+# dernière ligne (« exceeding ») ; le résultat est noté dans `controle`.
+# Date d'effet : aucune des lois lues ne porte de clause de commencement. Règle : Constitution de
+# 1992, art. 106(11) (« shall not come into force unless it has been published in the Gazette »,
+# vérifié sur constituteproject.org) ; Interpretation Act, 2009 (Act 792), s. 17(1) (une loi entre
+# en vigueur à la date de sa publication au Gazette, « or as otherwise specified in the Act ») et
+# s. 18(1) (« unless the enactment otherwise provides … on the date of the publication ») ; la date
+# de publication est inscrite à la fin du texte (s. 18(4)). Act 792 lu sur deux transcriptions non
+# officielles concordantes : pdfcoffee.com (même saisie que la bibliothèque du Judicial Service,
+# elibrary.jsg.gov.gh, injoignable) et GhaLII/Laws.Africa (sources/tiers/ghalii-interpretation-act-2009-act792.pdf,
+# relu le 25/12/2026 ; publié et sanctionné le 31/12/2009 ; GhaLII note ne pas avoir pu le comparer
+# à la Gazette d'origine). Libellé des s. 17(1), 18(1) et 18(4) identique dans les deux.
+
+id: income-tax
+titre: Personal income tax (residents)
+etapes:
+  - id: act-896-2015
+    periode: "1er septembre 2015 — 29 décembre 2015"
+    date_assentiment: 2015-09-01
+    date_journal_officiel: 2015-09-01
+    date_effet: "2015-09-01 (publication au Journal officiel ; pas de section de commencement) ; s. 138(1) : l'Internal Revenue Act, 2000 (Act 592) reste applicable aux années d'imposition commencées avant"
+    nature: >
+      Income Tax Act, 2015 (Act 896), First Schedule, para. 1(1), original table. Resident individuals:
+        first GH¢1,584 — nil;
+        next GH¢792 — 5%;
+        next GH¢1,104 — 10%;
+        next GH¢28,200 — 17.5%;
+        exceeding GH¢31,680 — 25%.
+      Non-resident individuals: 20% (para. 1(2)).
+      Fin de la période : substitution du par. 1(1) par l'Act 902 (Gazette du 30/12/2015). Le texte
+      consolidé n'annote que la dernière substitution (Act 973) et efface celles des Acts 902 et 956.
+    controle: "1 584 + 792 + 1 104 + 28 200 = 31 680 : cohérent"
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Income Tax Act, 2015 (Act 896)"
+        article: "First Schedule, para. 1(1) et 1(2) ; s. 136(1), 138(1) ; date d'assentiment p. 8 ; date de publication p. 181"
+        page: "p. PDF 116 (barème), 115 (s. 138), 8 (assentiment), 181 (Gazette)"
+        url: https://gra.gov.gh/wp-content/uploads/2020/09/INCOME-TAX-ACT-2015-ACT-896.pdf
+        fichier: sources/tiers/ocr/gra-income-tax-act-896-2015-extraits.txt
+        note: scan gra.gov.gh (182 p.) non conservé ; extraits océrisés (tesseract, 300 dpi), tableau contrôlé par la somme des tranches
+      - titre: "Income Tax Act, 2015 (Act 896), consolidated text as amended by Acts 902 … 973"
+        article: "First Schedule, para. 1(1) (annotation « As substituted by … Act 973 »)"
+        fichier: sources/tiers/income-tax-act-896-consolidated.pdf
+        note: "n'annote que la dernière substitution du barème (Act 973) : ne prouve pas l'absence de substitution intermédiaire"
+
+  - id: act-902-2015
+    periode: "30 décembre 2015 — 28 décembre 2017"
+    date_assentiment: 2015-12-30
+    date_journal_officiel: 2015-12-30
+    date_effet: "2015-12-30 (date de publication au Journal officiel ; s'applique en pratique à l'année d'imposition 2016)"
+    nature: >
+      Income Tax (Amendment) Act, 2015 (Act 902), s. 1(a), substitutes First Schedule, para. 1(1) of
+      Act 896. Resident individuals:
+        first GH¢2,592 — nil;
+        next GH¢1,296 — 5%;
+        next GH¢1,812 — 10%;
+        next GH¢33,180 — 17.5%;
+        exceeding GH¢38,880 — 25%.
+      Non-resident rate unchanged (20%). The other Acts of the period do not touch para. 1(1):
+      Act 907 (2016) amends the lottery-winnings rate of para. 8 (first GH¢2,592 nil, then 5%),
+      Act 924 (2016) para. 1(4)-(5) (gifts), Act 941 (2017) s. 7 (listed securities); Act 915
+      (Revenue Administration Act) and Act 967 (2018) do not amend the First Schedule.
+    controle: "2 592 + 1 296 + 1 812 + 33 180 = 38 880 : cohérent"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Act, 2015 (Act 902)"
+        article: "s. 1(a) (First Schedule, para. 1(1)) ; date d'assentiment et de Gazette p. 1 et 3"
+        page: "p. 1-3"
+        url: https://repository.parliament.gh/items/ab7a2cf9-749c-4797-a195-957eebbeac06
+        fichier: sources/tiers/parliament-income-tax-amendment-2015-act902.pdf
+        note: transcription dactylographiée du dépôt institutionnel du Parlement (couche texte)
+      - titre: "Income Tax (Amendment) Act, 2016 (Act 907) ; Income Tax (Amendment) Act, 2017 (Act 941)"
+        article: "Act 907 s. 2 (First Schedule, para. 8) ; Act 941 (s. 7)"
+        fichier: sources/tiers/parliament-income-tax-amendment-2016-act907.pdf
+        note: "lus pour établir qu'ils ne modifient pas le barème (Act 941 : sources/tiers/parliament-income-tax-amendment-2017-act941.pdf)"
+      - titre: "SOUTHMOD Country Report Ghana, GHAMOD v2.8"
+        page: "Table 2.5, p. 18 (« PIT rates, 2016–17 »)"
+        fichier: sources/tiers/CR-GHAMOD-v2.8.pdf
+        note: source secondaire concordante
+
+  - id: act-956-2017
+    periode: "29 décembre 2017 — 31 juillet 2018"
+    date_assentiment: 2017-12-29
+    date_journal_officiel: 2017-12-29
+    date_effet: "2017-12-29 (date de publication au Journal officiel ; s'applique en pratique à l'année d'imposition 2018)"
+    nature: >
+      Income Tax (Amendment) (No. 2) Act, 2017 (Act 956), s. 3(a), substitutes First Schedule,
+      para. 1(1). Resident individuals:
+        first GH¢3,132 — nil;
+        next GH¢840 — 5%;
+        next GH¢1,200 — 10%;
+        next GH¢33,720 — 17.5%;
+        exceeding GH¢38,892 — 25%.
+      The lower bands are those Act 973 keeps in August 2018, when it adds the 35% band. Non-resident
+      rate unchanged (20%).
+    controle: "3 132 + 840 + 1 200 + 33 720 = 38 892 : cohérent"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) (No. 2) Act, 2017 (Act 956)"
+        article: "s. 3(a) (First Schedule, para. 1(1)) ; date d'assentiment p. 1 ; date de Gazette p. 3"
+        page: "p. 1-3"
+        url: "https://www.brr.gov.gh/acc/registry/docs/Income%20Tax%20(Amendment)%20(No.%202)%20Act,%202017%20(Act%20956).pdf"
+        fichier: sources/tiers/brr-income-tax-amendment-no2-2017-act956.pdf
+        note: registre BRR (couche texte)
+      - titre: "SOUTHMOD Country Report Ghana, GHAMOD v2.8"
+        page: "Table 2.6, p. 18 (« PIT rates, 2017–18 »)"
+        fichier: sources/tiers/CR-GHAMOD-v2.8.pdf
+        note: "source secondaire ; donne « exceeding 38,880 » (le texte de l'Act dit 38 892)"
+
+  - id: act-973-2018
+    periode: "1er août 2018 — 30 décembre 2018"
+    date_assentiment: 2018-07-31
+    date_journal_officiel: 2018-08-01
+    date_effet: "2018-08-01 (date de publication au Journal officiel ; voir la règle en tête de fichier)"
+    nature: >
+      Income Tax (Amendment) Act, 2018 (Act 973), s. 1(a), substitutes the table in First Schedule,
+      para. 1(1) of Act 896. Resident individuals:
+        first GH¢3,132 — nil;
+        next GH¢840 — 5%;
+        next GH¢1,200 — 10%;
+        next GH¢33,720 — 17.5%;
+        next GH¢81,108 — 25%;
+        exceeding GH¢120,000 — 35%.
+      s. 1(b) sets the non-resident individual rate at 25% (para. 1(2)).
+      The consolidated text of Act 896 (brr.gov.gh) gives the same schedule but cites Act 973 as
+      the "(No. 2) Act, 2017": the Act's own text settles it as the Income Tax (Amendment) Act, 2018.
+    controle: "3 132 + 840 + 1 200 + 33 720 + 81 108 = 120 000 : cohérent"
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Act, 2018 (Act 973)"
+        article: "s. 1(a) (First Schedule, para. 1(1)), s. 1(b) (para. 1(2))"
+        page: "p. 2-3"
+        fichier: sources/tiers/parliament-income-tax-amendment-2018-act973.pdf
+        note: transcription dactylographiée du dépôt institutionnel du Parlement (couche texte)
+      - titre: "Income Tax Act, 2015 (Act 896), consolidated text as amended by Acts 902 … 973"
+        article: "First Schedule, para. 1(1) et 1(2)"
+        page: "p. 83"
+        fichier: sources/tiers/income-tax-act-896-consolidated.pdf
+        note: concordance du barème ; la citation « (No. 2) Act, 2017 » de ce document est erronée
+
+  - id: act-979-2018
+    periode: "31 décembre 2018 — 29 décembre 2019"
+    date_assentiment: 2018-12-28
+    date_journal_officiel: 2018-12-31
+    date_effet: "2018-12-31 (date de publication au Journal officiel ; s'applique en pratique à l'année d'imposition 2019)"
+    nature: >
+      Income Tax (Amendment) (No. 2) Act, 2018 (Act 979), s. 1(a), substitutes the table in First
+      Schedule, para. 1(1):
+        first GH¢3,456 — nil;
+        next GH¢1,200 — 5%;
+        next GH¢1,680 — 10%;
+        next GH¢36,000 — 17.5%;
+        next GH¢197,664 — 25%;
+        exceeding GH¢240,000 — 30%.
+      Top threshold from GH¢120,000 to GH¢240,000, top rate from 35% to 30%; applies from the 2019
+      year of assessment. Non-resident rate unchanged (25%).
+    controle: "3 456 + 1 200 + 1 680 + 36 000 + 197 664 = 240 000 : cohérent"
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) (No. 2) Act, 2018 (Act 979)"
+        article: "s. 1(a) (First Schedule, para. 1(1))"
+        page: "p. 2"
+        fichier: sources/tiers/parliament-income-tax-amendment-no2-2018-act979.pdf
+        note: transcription dactylographiée du dépôt institutionnel du Parlement (couche texte)
+      - titre: "Income Tax (Amendment) (No. 2) Act, 2018 (Act 979), printed edition (GPCL)"
+        article: "s. 1(a) ; date d'assentiment p. 2 ; date de Gazette p. 3"
+        page: "p. 2-3"
+        url: https://ghtaxclub.com/wp-content/uploads/2026/11/Income-Tax-AmendmentNo-2-Act-2018-Act-979.pdf
+        fichier: sources/tiers/ghtaxclub-income-tax-amendment-no2-2018-act979.pdf
+        note: "édition imprimée lue sur l'image (25/12/2026) : barème et dates identiques à la transcription"
+
+  - id: act-1007-2019
+    periode: "30 décembre 2019 — 30 décembre 2021"
+    date_assentiment: 2019-12-28
+    date_journal_officiel: 2019-12-30
+    date_effet: "2019-12-30 (date de publication au Journal officiel ; pas de clause de commencement ; règle : Constitution art. 106(11), Act 792 s. 17(1) et 18(1))"
+    nature: >
+      Income Tax (Amendment) Act, 2019 (Act 1007), s. 1, substitutes the table in First Schedule,
+      para. 1(1):
+        first GH¢3,828 — nil;
+        next GH¢1,200 — 5%;
+        next GH¢1,440 — 10%;
+        next GH¢36,000 — 17.5%;
+        next GH¢197,532 — 25%;
+        exceeding GH¢240,000 — 30%.
+      s. 2 raises the personal reliefs of the Fifth Schedule (currency points); s. 3 adds a tax
+      holiday for automobile assemblers (Sixth Schedule, para. 12).
+    controle: "3 828 + 1 200 + 1 440 + 36 000 + 197 532 = 240 000 : cohérent (lu sur l'image de la page 2, 2026-12-25)"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Act, 2019 (Act 1007)"
+        page: "s. 1, p. 2 (barème) ; date d'assentiment p. 2 ; date de Gazette p. 3"
+        fichier: sources/tiers/ghalii-income-tax-amendment-2019-act1007.pdf
+        url: https://ghalii.org/akn/gh/act/2019/1007/eng@2019-12-30
+        note: >
+          Texte imprimé (GPCL, Assembly Press), copie GhaLII consultée le
+          2026-12-25. Couche texte OCR aux chiffres brouillés : barème lu sur l'image de la page.
+      - titre: "EY Global Tax News, « Ghana enacts various tax amendments » (2020-5162)"
+        url: https://globaltaxnews.ey.com/news/2020-5162-ghana-enacts-various-tax-amendments
+        note: source secondaire, consultée le 2026-12-24
+      - titre: "SOUTHMOD Country Report Ghana, GHAMOD v2.8"
+        page: "Table 2.8, p. 18 (« PIT rates, 2020–21 »)"
+        fichier: sources/tiers/CR-GHAMOD-v2.8.pdf
+        note: deuxième source secondaire, concordante (barème identique)
+
+  - id: act-1071-2021
+    periode: "31 décembre 2021 — 2 avril 2023"
+    date_assentiment: 2021-12-30
+    date_journal_officiel: 2021-12-31
+    date_effet: "2021-12-31 (date de publication au Journal officiel ; s'applique en pratique à l'année d'imposition 2022)"
+    nature: >
+      Income Tax (Amendment) (No. 2) Act, 2021 (Act 1071), s. 1(a), substitutes the table in First
+      Schedule, para. 1(1):
+        first GH¢4,380 — nil;
+        next GH¢1,320 — 5%;
+        next GH¢1,560 — 10%;
+        next GH¢36,000 — 17.5%;
+        next GH¢196,740 — 25%;
+        exceeding GH¢240,000 — 30%.
+      The Income Tax (Amendment) Act, 2021 (Act 1066, assented 31 March 2021) does not touch the
+      individual schedule (sectoral rebate and suspension of quarterly instalments only).
+      The Income Tax (Amendment) Act, 2020 (Act 1017, assented 8 May 2020) does not touch it either:
+      it only inserts s. 94(4), exempting pension withdrawals due to COVID-19 (text read on the
+      Parliament repository, sources/tiers/parliament-income-tax-amendment-2020-act1017.pdf; the
+      printed Gazette date, 30 December 2019, precedes the assent and is a misprint).
+      The Income Tax (Amendment) Act, 2022 (Act 1084, gazetted 12 September 2022) does not touch it
+      either: it substitutes the opening phrase of Sixth Schedule para. 14, suspending the quarterly
+      instalments of the income tax stamp and vehicle income tax systems for the four quarters of
+      2022 (printed edition, sources/tiers/ghtaxclub-income-tax-amendment-2022-act1084.pdf, found on
+      2026-12-25).
+    controle: "4 380 + 1 320 + 1 560 + 36 000 + 196 740 = 240 000 : cohérent"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) (No. 2) Act, 2021 (Act 1071)"
+        article: "s. 1(a) (First Schedule, para. 1(1))"
+        page: "p. 3 (tableau contrôlé sur l'image)"
+        fichier: sources/tiers/gra-income-tax-amendment-no2-2021-act1071.pdf
+        note: scan image, lu par OCR (sources/tiers/ocr/gra-income-tax-amendment-no2-2021-act1071.txt)
+
+  - id: act-1094-2023
+    periode: "3 avril 2023 — 28 décembre 2023"
+    date_assentiment: 2023-04-03
+    date_journal_officiel: 2023-04-03
+    date_effet: "2023-04-03 (date de publication au Journal officiel ; aucune clause de commencement relevée)"
+    nature: >
+      Income Tax (Amendment) Act, 2023 (Act 1094), s. 13(a), substitutes paragraph 1 of the First
+      Schedule:
+        first GH¢4,824 — nil;
+        next GH¢1,320 — 5%;
+        next GH¢1,560 — 10%;
+        next GH¢36,000 — 17.5%;
+        next GH¢196,740 — 25%;
+        next GH¢359,556 — 30%;
+        exceeding GH¢600,000 — 35%.
+      Non-resident flat rate kept at 25% (para. 1(2)); Sixth Schedule concession rate 5% (para. 7).
+    controle: "4 824 + 1 320 + 1 560 + 36 000 + 196 740 + 359 556 = 600 000 : cohérent"
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Act, 2023 (Act 1094)"
+        article: "s. 13(a) (First Schedule, para. 1), s. 13(c) (para. 7)"
+        page: "p. 8-9 ; date de publication p. 11"
+        fichier: sources/tiers/gra-income-tax-amendment-2023-act1094.pdf
+
+  - id: act-1111-2023
+    periode: "29 décembre 2023 — 31 août 2026"
+    date_assentiment: 2023-12-29
+    date_journal_officiel: 2023-12-29
+    date_effet: "2023-12-29 (date de publication au Journal officiel) ; 1er janvier 2024 selon la GRA (page PAYE, 2024)"
+    nature: >
+      Income Tax (Amendment) (No. 2) Act, 2023 (Act 1111), sole section, substitutes First
+      Schedule, para. 1(1):
+        first GH¢5,880 — nil;
+        next GH¢1,320 — 5%;
+        next GH¢1,560 — 10%;
+        next GH¢38,000 — 17.5%;
+        next GH¢192,000 — 25%;
+        next GH¢366,240 — 30%;
+        exceeding GH¢600,000 — 35%.
+      INCOHÉRENCE DU TEXTE PUBLIÉ : les six tranches totalisent GH¢605,000, alors que la dernière
+      ligne dit « exceeding GH¢600,000 ». Lecture contrôlée sur l'image de la page (ce n'est pas une
+      erreur d'OCR).
+      Lecture de l'administration : la page PAYE de la GRA (« Year 2024 », archivée le 17/03/2024)
+      reprend la même table, avec des colonnes cumulées qui appliquent la tranche à 30 % sur toute
+      sa largeur (revenu cumulé 605 000, impôt cumulé 164 744), tout en gardant « Exceeding
+      600,000 » ; barème mensuel : 490 / 110 / 130 / 3 166,67 / 16 000 / 30 520, cumul 50 416,67,
+      « Exceeding 50,000 ». La GRA ne lève donc pas l'incohérence ; ses cumuls suivent la largeur
+      des tranches. Elle date l'effet au 1er janvier 2024.
+      L'Income Tax (Amendment) Act, 2025 (Act 1134, assentiment et Gazette le 2/4/2025) ne touche pas
+      le barème : il supprime la retenue sur les gains de loterie et sur les achats d'or brut (intitulé ; para. 8)
+      (sources/tiers/parliament-income-tax-amendment-2025-act1134.pdf, lu le 24/12/2026).
+    controle: "5 880 + 1 320 + 1 560 + 38 000 + 192 000 + 366 240 = 605 000 ≠ 600 000 : INCOHÉRENT dans le texte publié"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) (No. 2) Act, 2023 (Act 1111)"
+        article: "s. 1 (First Schedule, para. 1(1))"
+        page: "p. 2-3 (tableau contrôlé sur l'image, p. 3)"
+        fichier: sources/tiers/parliament-income-tax-amendment-no2-2023-act1111.pdf
+        note: scan image du dépôt du Parlement, lu par OCR (sources/tiers/ocr/parliament-income-tax-amendment-no2-2023-act1111.txt)
+      - titre: "GRA, page « Pay As You Earn (PAYE) », barèmes mensuel et annuel « Year 2024 »"
+        url: https://web.archive.org/web/20240317042940/https://gra.gov.gh/domestic-tax/tax-types/paye/
+        fichier: sources/tiers/gra-paye-page-wayback-20240317.html
+        note: page administrative officielle, instantané de l'Internet Archive (même table encore en ligne en juin 2026)
+
+  - id: act-1178-2026
+    periode: "1er septembre 2026 — en vigueur"
+    date_assentiment: "2026-08-26 (lu sur le texte : « DATE OF ASSENT: 26th August, 2026 »)"
+    date_effet: "2026-08-26 (date de notification au Gazette, imprimée en fin de texte ; pas de clause de commencement ; règle : Constitution art. 106(11), Act 792 s. 17(1) et 18(1)). La GRA l'applique à partir du 2026-09-01 (avis officiel)."
+    nature: >
+      Income Tax (Amendment) Act, 2026 (Act 1178), s. 1, substituting First Schedule para. 1(1),
+      annual schedule for resident individuals:
+        first GH¢7,056 — 0%;
+        next GH¢960 — 5%;
+        next GH¢1,200 — 10%;
+        next GH¢34,800 — 17.5%;
+        next GH¢192,000 — 25%;
+        next GH¢363,984 — 30%;
+        exceeding GH¢600,000 — 35%.
+      Same schedule in the GRA notice, applied from 1 September 2026, with its monthly equivalent
+      (first GH¢588 nil … exceeding GH¢50,000 35%). S. 2: presumptive tax (3% of turnover) for
+      turnover above GH¢20,000 and up to GH¢750,000 (Second Schedule paras. 5 and 6(1)(b)).
+      Same schedule in the bill laid on 31 July 2026 (unchanged in passage).
+      The 5%, 10% and 17.5% bands are narrower than under Act 1111 (960 / 1,200 / 34,800 instead of
+      1,320 / 1,560 / 38,000), so the bands again add up to the GH¢600,000 threshold.
+    controle: "7 056 + 960 + 1 200 + 34 800 + 192 000 + 363 984 = 600 000 : cohérent"
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Income Tax (Amendment) Act, 2026 (Act 1178)"
+        page: "s. 1 (barème, p. 2-3, lu sur l'image de la p. 3) ; s. 2 ; notification au Gazette p. 3"
+        fichier: sources/tiers/ghtaxclub-income-tax-amendment-act-2026-act1178.pdf
+        note: >
+          impression de Ghana Publishing Company (Assembly Press), scan trouvé sur ghtaxclub.com
+          le 2026-12-25 (absent de gra.gov.gh, du dépôt du Parlement et de GhaLII).
+      - titre: "Income Tax (Amendment) Bill, 2026"
+        page: "mémorandum ; clause 1"
+        fichier: sources/tiers/parliament-income-tax-amendment-bill-2026.pdf
+        note: déposé et publié le 2026-07-31 (site du Parlement) ; même barème que la loi.
+      - titre: "GRA, Domestic Tax Revenue Division, « Amendments — Income Tax Act, 2026 (Act 1178) »"
+        page: "p. 1 (avis d'une page)"
+        fichier: sources/tiers/gra-income-tax-amendments-updated-2026.pdf
+        note: >
+          avis administratif officiel (date d'application 1/9/2026 et barème mensuel). C'est le
+          document que gra.gov.gh/acts/ publie sous le titre de l'Act 1178.
+
+a_verifier:
+  - "Act 1111 : la GRA (page PAYE 2024) reprend l'incohérence 605 000 / 600 000 ; ses cumuls suivent la largeur des tranches. Reste à savoir si un rectificatif (corrigendum) a été publié au Journal officiel."
+  - "Interpretation Act, 2009 (Act 792), s. 17(1), 18(1), 18(4) : libellé identique dans deux transcriptions non officielles (pdfcoffee.com ; GhaLII, relu le 25/12/2026, qui n'a pas pu le comparer à la Gazette) ; reste à le lire sur la Gazette ou sur elibrary.jsg.gov.gh (injoignable)."
+  - "Acts 902 à 967 lus un par un le 24/12/2026 : seuls les Acts 902 (2015) et 956 (2017) substituent le barème."

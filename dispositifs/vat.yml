@@ -1,0 +1,464 @@
+# Dispositif « taxe sur la valeur ajoutée et prélèvements associés » (Ghana).
+# Établi à partir des textes de loi lus (2026-12).
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert. Ce qui vient d'une source
+# secondaire ou d'une inférence est marqué comme tel ; rien n'est tiré de mémoire.
+# Statut (valeurs admises par ppg_core.dispositif) : verifie (texte primaire lu) |
+# a_reconstituer (texte primaire non lu ou lu sous forme de projet).
+# Date d'effet : comme pour l'impôt sur le revenu (dispositifs/income-tax.yml, en tête), une loi
+# sans clause de commencement entre en vigueur à sa publication au Gazette (Constitution art.
+# 106(11) ; Interpretation Act, 2009 (Act 792), s. 17(1), 18(1)). Seule l'Act 1151 porte une
+# clause de commencement (1er janvier 2026). Les dates d'application administratives (souvent
+# le 1er janvier suivant) ne sont pas avancées sans texte.
+# Paramètres suivis : taux normal de la TVA ; NHIL ; GETFund Levy ; COVID-19 Health Recovery
+# Levy ; régime forfaitaire (VAT Flat Rate Scheme) ; seuil d'immatriculation des fournisseurs de
+# biens (biens et services depuis l'Act 1177) ; retenue à la source (7 %) ; paiement d'avance des importateurs non immatriculés.
+
+id: vat
+titre: Value added tax and associated levies
+etapes:
+  - id: act-581-2000
+    periode: "1er septembre 2000 — 31 juillet 2018"
+    date_assentiment: 2000-08-25
+    date_journal_officiel: 2000-09-01
+    date_effet: "2000-09-01 (publication au Journal officiel)"
+    nature: >
+      Ghana Education Trust Fund Act, 2000 (Act 581), s. 3(a): the Fund receives "an amount of
+      money, equivalent to two and one half percent out of the prevailing rate of the Value Added
+      Tax", or such percentage not less than 2.5% of the VAT rate as Parliament may determine. The
+      GETFund share is a part of the VAT rate, not a separate levy, until Act 972 (2018).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Ghana Education Trust Fund Act, 2000 (Act 581)"
+        article: "s. 3(a)"
+        page: "p. 1 (assentiment), 2, 12 (Gazette)"
+        url: https://gra.gov.gh/wp-content/uploads/2020/09/ge_trust_fund_act.pdf
+        fichier: sources/tiers/gra-getfund-act-2000-act581.pdf
+
+  - id: act-852-2012
+    periode: "14 novembre 2012 — en vigueur (modifié en 2018 et 2025)"
+    date_assentiment: 2012-10-31
+    date_journal_officiel: 2012-11-14
+    date_effet: "2012-11-14 (publication au Journal officiel)"
+    nature: >
+      National Health Insurance Act, 2012 (Act 852), s. 47(1): National Health Insurance Levy
+      "charged at the rate of two and one half percent" on each supply of goods and services made
+      in Ghana, each importation of goods and each supply of an imported service, unless exempted.
+      The Minister for Finance may amend the rate by Legislative Instrument (s. 47(4)).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "National Health Insurance Act, 2012 (Act 852)"
+        article: "s. 47(1), (4)"
+        page: "p. 24-25 (imprimées) ; Gazette en fin de texte"
+        url: https://www.nhis.gov.gh/files/ACT852.pdf
+        fichier: sources/tiers/nhis-national-health-insurance-act-2012-act852.pdf
+
+  - id: act-870-2013
+    periode: "fin 2013 — 14 avril 2015"
+    date_assentiment: 2013-12-30
+    date_journal_officiel: "non imprimée dans la copie lue ; judy.legal (métadonnées, source secondaire) indique Gazette du 31/12/2013 et entrée en vigueur le même jour"
+    date_effet: "non établie sur source primaire : 31/12/2013 selon judy.legal (non vérifié sur la Gazette) ; aucune clause de commencement relevée"
+    nature: >
+      Value Added Tax Act, 2013 (Act 870), assented to on 30 December 2013. Standard rate 15% of
+      the value of the taxable supply or of the import (s. 3). Registration of a person engaged
+      in a taxable activity once taxable supplies exceed GH¢120,000 over twelve months or less,
+      or are expected to (s. 6(1)); or once they exceed GH¢30,000 over three months with
+      GH¢120,000 expected over that period and the next nine months (s. 6(2)).
+      The copy published by the GRA is the bill (same rate and thresholds).
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax Act, 2013 (Act 870)"
+        article: "s. 3 ; s. 6(1)-(2) ; date d'assentiment"
+        page: "p. 4 (assentiment), 5-6"
+        url: http://odekro.org/Images/Uploads/Value%20Added%20Tax,%202013.pdf
+        fichier: sources/tiers/odekro-vat-act-870-2013.pdf
+        note: édition imprimée (Ghana Publishing Company, mise en page InDesign), copie hébergée par Odekro ; couche texte
+      - titre: "Value Added Tax Bill, 2013 (Act 870), copy published by the GRA"
+        url: https://gra.gov.gh/wp-content/uploads/2020/09/vat_act_870.pdf
+        fichier: sources/tiers/gra-vat-act-870.pdf
+        note: projet de loi (« A BILL ENTITLED »), mêmes taux et seuils
+
+  - id: act-890-2015
+    periode: "15 avril 2015 — 6 avril 2017"
+    date_assentiment: 2015-04-10
+    date_journal_officiel: "2015-04-15 (année coupée dans la copie : « 15th April, 2 »)"
+    date_effet: "2015-04-15 (publication au Journal officiel)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2015 (Act 890), s. 1, substitutes s. 3 of Act 870: rate
+      restated at 15% (s. 3(1)); an estate developer accounts for VAT on supplies of immovable
+      property at a flat rate of 5% (s. 3(2)), without input tax deduction (s. 48(7A), s. 2).
+      Also creates the GRA General Refund Account (not more than 4% of revenue, s. 57).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2015 (Act 890)"
+        article: "s. 1 (s. 3 of Act 870), s. 2 (s. 48(7A)), s. 3 (s. 57)"
+        page: "p. 1-3"
+        url: https://www.brr.gov.gh/acc/registry/docs/VALUE%20ADDED%20TAX%20(AMENDMENT)%20ACT,%202015%20(ACT%20890).pdf
+        fichier: sources/tiers/registry-vat-amendment-2015-act890.pdf
+        note: transcription du registre de la BRR (Better Regulation) ; aussi sur bcp.gov.gh
+
+  - id: act-904-2015
+    periode: "30 décembre 2015 — 31 décembre 2025"
+    date_assentiment: 2015-12-30
+    date_journal_officiel: 2015-12-30
+    date_effet: "2015-12-30 (publication au Journal officiel, lue sur l'image de l'édition imprimée, p. 3)"
+    nature: >
+      Value Added Tax (Amendment) (No. 2) Act, 2015 (Act 904), s. 1: registration threshold raised
+      to GH¢200,000 over twelve months (s. 6(1)), and GH¢50,000 over three months with GH¢200,000
+      expected over that period and the next nine months (s. 6(2)). s. 2: refund account raised to
+      not more than 6% of revenue. No later change of the threshold found in the amending Acts
+      read before Act 1151; the GRA notice on Act 1151 confirms the threshold rose "from
+      GH¢200,000 to GH¢750,000".
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) (No. 2) Act, 2015 (Act 904)"
+        article: "s. 1 (s. 6(1)-(2) of Act 870), s. 2 (s. 57(1))"
+        page: "p. 1-2"
+        url: https://www.brr.gov.gh/acc/registry/docs/Value%20Added%20Tax%20(Amendment)%20(No.2)%20Act,%202015%20(Act%20904).pdf
+        fichier: sources/tiers/registry-vat-amendment-no2-2015-act904.pdf
+        note: transcription dactylographiée du registre de la BRR (pas l'édition imprimée) ; date de Gazette absente
+      - titre: "Value Added Tax (Amendment) (No. 2) Act, 2015 (Act 904), édition imprimée"
+        page: "p. 1 (assentiment), 3 (notification au Gazette, 30 December 2015)"
+        url: https://ghtaxclub.com/wp-content/uploads/2026/11/Value-Added-TaxAmendment-No.-2-Act-904-2015.pdf
+        fichier: sources/tiers/ghtaxclub-vat-amendment-no2-2015-act904.pdf
+        note: scan de l'impression officielle diffusé par ghtaxclub.com (2026-12-25) ; texte identique à la transcription BRR
+
+  - id: act-948-2017
+    periode: "7 avril 2017 — 30 décembre 2021"
+    date_assentiment: 2017-04-05
+    date_journal_officiel: 2017-04-07
+    date_effet: "2017-04-07 (publication au Journal officiel ; aucune clause de commencement)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2017 (Act 948), s. 1: VAT Flat Rate Scheme. A taxable
+      person who is a retailer or wholesaler of goods accounts for VAT at a flat rate of 3% of the
+      value of the taxable supply (new s. 3(2) of Act 870), without input tax deduction (s. 48(7A)).
+      No turnover band in this text. This s. 3(2) replaces the 5% flat rate of estate developers
+      created by Act 890. Also exempts financial services, domestic passenger transport and
+      supplies of immovable property for dwellings (First Schedule).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2017 (Act 948)"
+        article: "s. 1 (s. 3(2)-(3) of Act 870), s. 2 (s. 48(7A)), s. 4 (First Schedule)"
+        page: "p. 2-4"
+        fichier: sources/tiers/parliament-vat-amendment-2017-act948.pdf
+
+  - id: act-954-2017
+    periode: "29 décembre 2017 — 31 décembre 2025"
+    date_assentiment: 2017-12-29
+    date_journal_officiel: 2017-12-29
+    date_effet: "2017-12-29 (publication au Journal officiel)"
+    nature: >
+      Value Added Tax (Amendment) (No. 2) Act, 2017 (Act 954), s. 3: VAT withholding. A VAT
+      withholding agent appointed by the Commissioner-General withholds 7% of the taxable output
+      value of standard-rated supplies from payments to registered traders (new ss. 47A-47C).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) (No. 2) Act, 2017 (Act 954)"
+        article: "s. 3 (ss. 47A, 47B(a), 47C of Act 870)"
+        page: "p. 2-3"
+        url: https://gra.gov.gh/wp-content/uploads/2020/09/VAT_AMENDMENT_ACT_954.pdf
+        fichier: sources/tiers/gra-vat-amendment-act-954.pdf
+        note: scan lu par OCR (sources/tiers/ocr/gra-vat-amendment-act-954.txt)
+
+  - id: reforme-2018
+    periode: "1er août 2018 — 28 décembre 2022"
+    date_assentiment: 2018-07-31
+    date_journal_officiel: 2018-08-01
+    date_effet: "2018-08-01 (publication au Journal officiel des trois lois)"
+    nature: >
+      Three Acts assented to on 31 July 2018 and gazetted on 1 August 2018:
+      Value Added Tax (Amendment) Act, 2018 (Act 970): standard rate 12.5% (substituted s. 3(1)).
+      Ghana Education Trust Fund (Amendment) Act, 2018 (Act 972): GETFund Levy at 2.5%, "not
+      subject to an input tax deduction", goods under the flat rate scheme exempt (s. 3A of Act
+      581).
+      National Health Insurance (Amendment) Act, 2018 (Act 971): the NHIL is "not subject to an
+      input tax deduction", goods under the flat rate scheme not subject to it (s. 47 of Act 852);
+      this Act does not restate the NHIL rate (2.5% under Act 852, s. 47(1)). The 2.5 points of
+      GETFund, previously a share of the VAT rate (Act 581, s. 3(a)), become a separate levy: VAT
+      falls from 15% to 12.5%.
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2018 (Act 970)"
+        article: "s. 1 (s. 3(1) of Act 870)"
+        page: "p. 2"
+        fichier: sources/tiers/parliament-vat-amendment-2018-act970.pdf
+      - titre: "Ghana Education Trust Fund (Amendment) Act, 2018 (Act 972)"
+        article: "s. 2 (s. 3A(3)-(5) of Act 581)"
+        page: "p. 2"
+        fichier: sources/tiers/parliament-getfund-amendment-2018-act972.pdf
+      - titre: "National Health Insurance (Amendment) Act, 2018 (Act 971)"
+        article: "s. 1 (s. 47(3)-(4) of Act 852)"
+        page: "p. 2"
+        fichier: sources/tiers/parliament-nhis-amendment-2018-act971.pdf
+
+  - id: act-980-2018
+    periode: "31 décembre 2018 — 31 décembre 2025 (prolongé par les Acts 1072 et 1107)"
+    date_assentiment: 2018-12-28
+    date_journal_officiel: 2018-12-31
+    date_effet: "2018-12-31 (publication au Journal officiel) ; terme du taux zéro : 31/12/2021 (Act 980), 31/12/2023 (Act 1072, s. 2), 31/12/2025 (Act 1107, s. 5(a)), 31/12/2028 (Act 1151)"
+    nature: >
+      Value Added Tax (Amendment) (No. 2) Act, 2018 (Act 980): zero-rates "a supply of locally
+      manufactured textiles by a local manufacturer who has been approved by the Minister
+      responsible for Trade and Industry up to 31st December, 2021" (Second Schedule, para. 2(10),
+      s. 2) and allows the refund of the excess credit attributable to them (s. 50(1)(c), s. 1).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) (No. 2) Act, 2018 (Act 980)"
+        article: "s. 1 (s. 50(1)(c) d'Act 870), s. 2 (Second Schedule, para. 2(10))"
+        page: "p. 1-2"
+        url: https://repository.parliament.gh/items/a57d4b0c-30f8-48de-a818-10f2f6f1c9ff
+        fichier: sources/tiers/parliament-vat-amendment-no2-2018-act980.pdf
+        note: transcription dactylographiée du dépôt institutionnel du Parlement (couche texte)
+      - titre: "Value Added Tax (Amendment) Act, 2021 (Act 1072) ; Value Added Tax (Amendment) Act, 2023 (Act 1107)"
+        article: "Act 1072 s. 2 ; Act 1107 s. 5(a) (substitutions du para. 2(10) de la Second Schedule)"
+        fichier: sources/tiers/ocr/gra-vat-amendment-act-2021-act-1072.txt
+        note: "prolongations au 31/12/2023 puis au 31/12/2025 (Act 1107 : sources/tiers/ocr/gra-value-added-tax-amendment-act-2023-act-1107.txt)"
+
+  - id: act-1005-2019
+    periode: "30 décembre 2019 — 31 décembre 2025"
+    date_assentiment: 2019-12-28
+    date_journal_officiel: 2019-12-30
+    date_effet: "2019-12-30 (publication au Journal officiel)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2019 (Act 1005): substitutes the First Schedule (exempt
+      supplies) of Act 870. Household electricity stays exempt only "up to a maximum consumption
+      level specified for block charges for lifeline units" (para. 9).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2019 (Act 1005)"
+        article: "First Schedule, para. 9"
+        fichier: sources/tiers/parliament-vat-amendment-2019-act1005.pdf
+
+  - id: act-1068-2021
+    periode: "31 mars 2021 — abrogation par l'Act 1150 (décembre 2025)"
+    date_assentiment: 2021-03-31
+    date_journal_officiel: 2021-03-31
+    date_effet: "2021-03-31 (publication au Journal officiel)"
+    nature: >
+      COVID-19 Health Recovery Levy Act, 2021 (Act 1068): levy of 1% of the value of taxable
+      supplies and imports (s. 1(4)), charged also by persons under the VAT flat rate (s. 1(3)),
+      not subject to an input tax deduction (s. 5(4)), "subject to review by the Minister"
+      (s. 1(5)).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "COVID-19 Health Recovery Levy Act, 2021 (Act 1068)"
+        article: "s. 1(3)-(5), s. 5(4)"
+        page: "p. 2-3"
+        url: https://gra.gov.gh/wp-content/uploads/2021/05/Covid-19-Health-Recovery-Levy-Act.pdf
+        fichier: sources/tiers/gra-covid-19-health-recovery-levy-act.pdf
+        note: scan lu par OCR (sources/tiers/ocr/gra-covid-19-health-recovery-levy-act.txt)
+
+  - id: act-1072-2021
+    periode: "31 décembre 2021 — 31 décembre 2025"
+    date_assentiment: 2021-12-30
+    date_journal_officiel: 2021-12-31
+    date_effet: "2021-12-31 (publication au Journal officiel)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2021 (Act 1072): the 3% flat rate is limited to retailers
+      of goods whose taxable supplies over twelve months are not less than GH¢200,000 and not more
+      than GH¢500,000, unless the Commissioner-General directs otherwise (substituted s. 3(2));
+      wholesalers leave the scheme.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2021 (Act 1072)"
+        article: "s. 1 (s. 3(2) of Act 870)"
+        page: "p. 2-3"
+        url: https://gra.gov.gh/wp-content/uploads/2022/01/VAT-Amendment-Act-2021-Act-1072.pdf
+        fichier: sources/tiers/gra-vat-amendment-act-2021-act-1072.pdf
+        note: scan lu par OCR (sources/tiers/ocr/gra-vat-amendment-act-2021-act-1072.txt)
+
+  - id: act-1082-2022
+    periode: "12 septembre 2022 — 31 décembre 2025"
+    date_assentiment: 2022-09-12
+    date_journal_officiel: 2022-09-12
+    date_effet: "2022-09-12 (publication au Journal officiel)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2022 (Act 1082): an importer of taxable goods who is
+      required to register but is not registered makes an upfront payment of 12.5% of the customs
+      value, recoverable after registration and filing (new s. 15A).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2022 (Act 1082)"
+        article: "s. 15A of Act 870"
+        page: "p. 2-3"
+        url: https://gra.gov.gh/wp-content/uploads/2022/10/Value-Added-Tax-Amendment-Act-2022-Act-1082.pdf
+        fichier: sources/tiers/gra-value-added-tax-amendment-act-2022-act-1082.pdf
+
+  - id: act-1087-2022
+    periode: "29 décembre 2022 — 31 décembre 2025"
+    date_assentiment: 2022-12-29
+    date_journal_officiel: 2022-12-29
+    date_effet: "2022-12-29 (publication au Journal officiel ; aucune clause de commencement)"
+    nature: >
+      Value Added Tax (Amendment) (No. 2) Act, 2022 (Act 1087): substitutes the whole of s. 3 of
+      Act 870. Standard rate raised from 12.5% to 15% (s. 3(1)); flat rate of 3% for retailers with
+      taxable supplies of GH¢200,000 to GH¢500,000 over twelve months kept (s. 3(2)-(3)).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) (No. 2) Act, 2022 (Act 1087)"
+        article: "s. 1 (s. 3 of Act 870)"
+        page: "p. 2-3 (assentiment relu sur l'image)"
+        url: https://gra.gov.gh/wp-content/uploads/2023/01/VAT-AMENDMENT-2022.pdf
+        fichier: sources/tiers/gra-vat-amendment-2022.pdf
+        note: scan lu par OCR (sources/tiers/ocr/gra-vat-amendment-2022-act-1087.txt)
+
+  - id: act-1107-2023
+    periode: "29 décembre 2023 — 31 décembre 2025"
+    date_assentiment: 2023-12-29
+    date_journal_officiel: 2023-12-29
+    date_effet: "2023-12-29 (publication au Journal officiel)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2023 (Act 1107): flat rate of 5% without input deduction
+      on (a) taxable supplies of immovable property for rental other than dwellings and commercial
+      rental establishments (s. 3(4)) and (b) supplies of immovable property by estate developers
+      (s. 3(5)); s. 48(7E)-(7F).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2023 (Act 1107)"
+        article: "s. 3(4)-(5), s. 48(7E)-(7F) of Act 870"
+        page: "p. 2-5"
+        url: https://gra.gov.gh/wp-content/uploads/2025/07/Value-Added-Tax-Amendment-Act-2023-Act-1107.pdf
+        fichier: sources/tiers/gra-value-added-tax-amendment-act-2023-act-1107.pdf
+        note: scan lu par OCR (sources/tiers/ocr/gra-value-added-tax-amendment-act-2023-act-1107.txt)
+
+  - id: act-1133-2025
+    periode: "2 avril 2025 — 31 décembre 2025"
+    date_assentiment: 2025-04-02
+    date_journal_officiel: 2025-04-02
+    date_effet: "2025-04-02 (publication au Journal officiel)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2025 (Act 1133): exempts motor vehicle insurance by defining,
+      in the First Schedule, "non-life insurance" as "the provision of non-life insurance other than
+      motor vehicle insurance" (financial services other than non-life insurance being exempt).
+      Act 1151 keeps the exclusion: s. 72 defines "non-life insurance" as "the provision of non-life
+      insurance other than motor vehicle insurance" (scan p. 65, OCR), and its First Schedule
+      (para. 17) exempts financial services excluding non-life insurance.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2025 (Act 1133)"
+        article: "section unique (First Schedule, para. 2)"
+        page: "p. 1-2"
+        url: https://repository.parliament.gh/items/d9ec2283-dc3b-4ee4-bef5-8b0fda8ef280
+        fichier: sources/tiers/parliament-vat-amendment-2025-act1133.pdf
+        note: scan du dépôt du Parlement (couche texte)
+
+  - id: reforme-2025
+    periode: "1er janvier 2026 — en vigueur"
+    date_assentiment: "2025-12-09 (Act 1151) ; 2025-12-10 (Act 1150) ; 2025-12-24 (Acts 1152, 1156)"
+    date_journal_officiel: "mêmes dates"
+    date_effet: "2026-01-01 pour l'Act 1151 (s. 75) ; Acts 1150, 1152, 1156 : publication au Journal officiel (aucune clause de commencement)"
+    nature: >
+      Value Added Tax Act, 2025 (Act 1151), in force 1 January 2026 (s. 75), repeals Act 870 and all
+      its amendments (s. 73). Standard rate 15% (s. 3), with no flat rate provision in s. 3.
+      Registration threshold for suppliers of goods GH¢750,000 over twelve months, or GH¢187,500
+      over three months where GH¢750,000 is expected over twelve months (s. 6); suppliers of
+      services register without threshold. Upfront payment of unregistered importers 20% of the
+      customs value (s. 17). Withholding 7% of the taxable output value of supplies (s. 56).
+      NHIL and GETFund Levy excluded from the taxable value (s. 44).
+      Schedules: exempt supplies (First Schedule, paras. 2-24: unprocessed agricultural and
+      aquatic food, live animals bred in Ghana, agricultural inputs, fishing gear, water other than
+      bottled, "electricity to a dwelling", approved textbooks and newspapers, education services,
+      medical services and supplies, pharmaceuticals, domestic passenger transport, crude oil and
+      listed petroleum products, financial services other than non-life insurance, goods for
+      persons with disability, salt, mosquito nets, plant for registered automobile assemblers,
+      electric vehicles for public transport…); zero-rated supplies (Second Schedule: exports of
+      goods and services; locally manufactured textiles by an approved manufacturer until
+      31 December 2028; locally manufactured sanitary towels).
+      COVID-19 Health Recovery Levy (Repeal) Act, 2025 (Act 1150) repeals Act 1068.
+      Ghana Education Trust Fund (Amendment) Act, 2025 (Act 1152) and National Health Insurance
+      (Amendment) Act, 2025 (Act 1156): GETFund Levy and NHIL at 2.5% each, charged on taxable
+      supplies by taxable persons; their long titles announce input deductibility, but the
+      sections only drop the 2018 exclusion ("not subject to an input tax deduction"). 20% of NHIL
+      revenue allocated to the Ghana Medical Trust Fund (Act 1156, s. 47(5)).
+    portee: rupture
+    rupture: true
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax Act, 2025 (Act 1151)"
+        article: "s. 3, 6, 17, 44, 56, 73, 75"
+        page: "p. PDF 5 (assentiment), 6, 8-9, 13, 29-30, 44-45, 69-71, 87 (Gazette)"
+        url: https://gra.gov.gh/wp-content/uploads/2026/01/VALUE-ADDED-TAX-ACT-2025-ACT-1151.pdf
+        fichier: sources/tiers/gra-value-added-tax-act-2025-act-1151.pdf
+        note: scan lu par OCR, pages utiles et annexes (sources/tiers/ocr/gra-value-added-tax-act-2025-act-1151-extraits.txt, -annexes.txt)
+      - titre: "COVID-19 Health Recovery Levy (Repeal) Act, 2025 (Act 1150)"
+        article: "s. 1-2"
+        fichier: sources/tiers/parliament-covid-levy-repeal-2025.pdf
+      - titre: "Ghana Education Trust Fund (Amendment) Act, 2025 (Act 1152)"
+        article: "s. 2 (s. 3A of Act 581)"
+        fichier: sources/tiers/parliament-getfund-amendment-2025-act1152.pdf
+      - titre: "National Health Insurance (Amendment) Act, 2025 (Act 1156)"
+        article: "s. 1 (s. 47 of Act 852)"
+        fichier: sources/tiers/parliament-nhis-amendment-2025-act1156.pdf
+      - titre: "GRA, « Notice to All VAT Registered Taxpayers » (Act 1151)"
+        url: https://gra.gov.gh/news/portfolio/notice-to-all-vat-registered-taxpayers/
+        fichier: sources/tiers/gra-notice-vat-registered-taxpayers-act1151.html
+        note: >
+          avis administratif officiel, non daté : seuil porté de 200 000 à 750 000 GH¢ ; COVID-19
+          Levy supprimé ; NHIL et GETFund « treated as input tax deductions » ; forfait (VFRS) supprimé ;
+          taux effectif 15 + 2,5 + 2,5 = 20 % ; mise en œuvre au 1er janvier 2026
+      - titre: "GRA, VAT Administrative Guidelines for the Value Added Tax Act, 2025 (Act 1151), GRA/AG/25/002"
+        article: "s. 7.1-7.2"
+        page: "p. 4-5 (PDF)"
+        url: https://gra.gov.gh/wp-content/uploads/2026/01/VAT-Guidelines-for-VAT-ACT-1151.pdf
+        fichier: sources/tiers/gra-vat-guidelines-act1151-ag-25-002.pdf
+        note: >
+          lignes directrices administratives du 31/12/2025 (scan, OCR local) : pas de seuil pour les
+          services ; pour les biens, 750 000 GH¢ sur douze mois et, en anticipation, 375 000 sur six
+          mois, 187 500 sur trois mois et 62 500 sur un mois. Les seuils de six mois et d'un mois ne
+          figurent pas dans l'Act 1151 (s. 6).
+
+  - id: act-1177-2026
+    periode: "26 août 2026 — en vigueur"
+    date_assentiment: 2026-08-26
+    date_journal_officiel: 2026-08-26
+    date_effet: "2026-08-26 (publication au Journal officiel ; pas de clause de commencement)"
+    nature: >
+      Value Added Tax (Amendment) Act, 2026 (Act 1177). S. 1 substitutes s. 6(1) of Act 1151: a
+      person engaged in a taxable activity registers if its taxable supplies (goods and services)
+      exceed GH¢750,000 over a period of twelve months or less, or are expected to exceed
+      GH¢750,000 over the following twelve months or less; the three-month test of Act 1151 is
+      gone, and suppliers of services are no longer registered whatever their turnover. S. 2
+      inserts s. 7(3): the Commissioner-General may register a person or group of persons despite
+      the threshold rules. S. 3 inserts Second Schedule para. 2(12): zero rate for a domestic
+      supply of gold under the Ghana Accelerated National Reserve Accumulation Programme. Rates
+      unchanged. The bill laid on 31 July 2026 had ss. 1 and 3 but not s. 7(3).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Value Added Tax (Amendment) Act, 2026 (Act 1177)"
+        article: "s. 1-3"
+        page: "p. 2-3 (assentiment p. 2, notification au Gazette p. 3)"
+        url: https://www.taxlawgh.com/s/Value-Added-Tax-Amendment-Act-2026-Act-1177.pdf
+        fichier: sources/tiers/taxlawgh-vat-amendment-act-2026-act1177.pdf
+        note: impression de Ghana Publishing Company, scan diffusé par TaxLawGH (couche texte OCR)
+      - titre: "Value Added Tax (Amendment) Bill, 2026"
+        article: "mémorandum ; clauses 1-2"
+        url: https://www.parliament.gh/epanel/docs/bills/VALUE%20ADDED%20TAX%20(AMENDMENT)%20BILL,%202026.pdf
+        fichier: sources/tiers/parliament-vat-amendment-bill-2026.pdf
+        note: projet de loi déposé le 2026-07-31 ; scan sans texte, lu par OCR local
+
+a_verifier:
+  - "Act 870 (2013) : date de publication au Gazette (non imprimée dans la copie Odekro ; ghtaxclub.com n'a que le texte consolidé ; judy.legal, 25/12/2026 : « Published by Government Gazette on 31 December 2013 », source secondaire, qui donne aussi 30/12/2015 pour l'Act 904, conforme à l'édition imprimée). Act 904 : résolu le 2026-12-25 (30/12/2015, édition imprimée)."
+  - "Assiette de la TVA avant août 2018 : l'Act 870, s. 43(1)(a), compte « all duties and taxes excluding the tax » ; aucun document GRA de la période lu. Depuis 2018 et jusqu'en 2025, la GRA calcule la TVA sur la valeur augmentée des prélèvements (DT 0135 ; lignes directrices GRA/AG/21/0003, p. 6 : 1,1925 C) ; taux combinés 18,125 % et 21,9 % calculés par cette méthode (chapitre, tableau tbl-vat-combined)."
+  - "NHIL : un instrument législatif a-t-il modifié le taux de 2,5 % entre 2012 et 2025 (s. 47(4) de l'Act 852) ? Non recherché."
+  - "Déductibilité du NHIL et du GETFund depuis 2026 : établie par l'avis de la GRA et les intitulés des Acts 1152/1156 ; aucune section ne l'énonce en propres termes. Dans l'Act 1151, « input tax » ne vise que la taxe (s. 72, p. PDF 64)."
+  - "Seuils sur 6 mois (375 000) et 1 mois (62 500) absents des s. 6-7 de l'Act 1151 (relus en entier à 300 dpi) ; origine : lignes directrices GRA/AG/25/002, s. 7.2."
+  - "Abrogation du COVID-19 Levy (Act 1150) : aucune clause de commencement ; effet à la publication au Gazette (10/12/2025, vérifié), soit avant l'Act 1151 ; date d'arrêt de la perception à confirmer par un avis GRA."
+  - "Électricité des logements : plafond « lifeline » dans l'Act 870 (First Schedule para. 9) et l'Act 1005 (2019, même para. 9) ; aucun autre amendement abrogé par le s. 73 de l'Act 1151 n'en parle (13 textes, tous lus ou océrisés) ; l'Act 1151 (para. 7, vérifié sur l'image) exonère sans plafond depuis le 1/1/2026."

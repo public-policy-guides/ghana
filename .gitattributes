@@ -1,0 +1,7 @@
+# Notes de travail et dossier de sources : versionnés, chiffrés par git-crypt (dépôt public).
+# Lisibles en clair après `git-crypt unlock <clé>` ; illisibles pour qui n'a pas la clé.
+# Ne jamais chiffrer .gitattributes lui-même.
+docs/notes/** filter=git-crypt diff=git-crypt
+sources/registre.yml filter=git-crypt diff=git-crypt
+sources/tiers/provenance.yml filter=git-crypt diff=git-crypt
+sources/tiers/ocr/** filter=git-crypt diff=git-crypt

@@ -1,0 +1,3 @@
+# Admitted layout findings (ratchet of `ppg-check-layout`, ppg_core.lisibilite): {file: {code: n}}.
+# A count may only go down: rewrite with `ppg-check-layout --lock` after fixing sections.
+{}

@@ -1,0 +1,29 @@
+---
+title: Ghana policy guide
+subtitle: History, texts, data and analysis of public policy
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+::: {.objet-precis}
+Ghana's value added tax since 2013 and its personal income tax schedule since 2015, each value dated and tied to the Act that set it.
+:::
+
+## Parts
+
+::: {.sommaire-parties}
+
+- [Value added tax](./vat/)
+
+  The VAT rate, the NHIL, the GETFund and COVID-19 levies, the flat rate schemes and the registration threshold, Act by Act since 2013.
+
+  [Generation and allocation of primary income accounts]{.etiquette-compte}
+
+- [Personal income tax](./income-tax/)
+
+  The schedule of rates and bands for resident individuals, Act by Act since 2015.
+
+  [Secondary distribution of income account]{.etiquette-compte}
+
+:::

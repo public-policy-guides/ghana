@@ -1,0 +1,9 @@
+<!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _vat.qmd. -->
+
+{{< include _vat.qmd >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
+```{=html}
+<style>#title-block-header { display: none; }</style>
+```
