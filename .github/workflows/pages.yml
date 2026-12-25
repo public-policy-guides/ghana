@@ -25,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0  # ppg-crypt verify --history
 
       - name: Clé de lecture du socle (dépôt privé)
         uses: webfactory/ssh-agent@v0.10.0
@@ -48,6 +50,11 @@ jobs:
       # Contrôles du guide sans rendu (D11) : bloquant depuis le 20/12 (huit guides BILAN OK en CI).
       - name: Contrôles du guide (ppg-verify-all --no-render)
         run: uv run ppg-verify-all --no-render
+
+      # Encryption (ppg-crypt, SOC-13): no working note in clear, neither in the index nor in the history.
+      # Blocking: a version pushed in clear is public; rewrite the history (docs/conventions/chiffrement.md).
+      - name: Encrypted notes (ppg-crypt verify --history)
+        run: uv run ppg-crypt verify --history
 
       - name: Assembler le multi-book
         run: uv run ppg-assemble --manifest structure-en.yml --root site --output site/_site --optimize
