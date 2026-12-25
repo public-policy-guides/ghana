@@ -69,3 +69,4 @@ site/*/index_files/
 
 # Diagnostics et état local (non versionnés)
 data/diagnostics/
+.cache/
