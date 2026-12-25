@@ -116,8 +116,7 @@ and gazetted on 31 December 2018, doubled the threshold of the top band and lowe
 35% to 30% [@gh-act-979-2018]; it applied from the 2019 year of assessment. **At the end of 2019**, the
 Income Tax (Amendment) Act, 2019 (Act 1007), assented to on 28 December 2019 and gazetted on
 30 December 2019, substituted the table again [@gh-act-1007-2019, s. 1] and raised the personal
-reliefs of the Fifth Schedule, expressed in currency points [@gh-act-1007-2019, s. 2]; EY
-[@ey-gtn-2020-5162] reports the same schedule.
+reliefs of the Fifth Schedule, expressed in currency points [@gh-act-1007-2019, s. 2].
 
 **Between 2020 and 2021**, two amending Acts left the table alone: the Income Tax (Amendment) Act,
 2020 (Act 1017) exempted withdrawals from pension schemes forced by the COVID-19 pandemic
