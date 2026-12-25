@@ -82,10 +82,6 @@ etapes:
         article: "Act 907 s. 2 (First Schedule, para. 8) ; Act 941 (s. 7)"
         fichier: sources/tiers/parliament-income-tax-amendment-2016-act907.pdf
         note: "lus pour établir qu'ils ne modifient pas le barème (Act 941 : sources/tiers/parliament-income-tax-amendment-2017-act941.pdf)"
-      - titre: "SOUTHMOD Country Report Ghana, GHAMOD v2.8"
-        page: "Table 2.5, p. 18 (« PIT rates, 2016–17 »)"
-        fichier: sources/tiers/CR-GHAMOD-v2.8.pdf
-        note: source secondaire concordante
 
   - id: act-956-2017
     periode: "29 décembre 2017 — 31 juillet 2018"
@@ -112,10 +108,6 @@ etapes:
         url: "https://www.brr.gov.gh/acc/registry/docs/Income%20Tax%20(Amendment)%20(No.%202)%20Act,%202017%20(Act%20956).pdf"
         fichier: sources/tiers/brr-income-tax-amendment-no2-2017-act956.pdf
         note: registre BRR (couche texte)
-      - titre: "SOUTHMOD Country Report Ghana, GHAMOD v2.8"
-        page: "Table 2.6, p. 18 (« PIT rates, 2017–18 »)"
-        fichier: sources/tiers/CR-GHAMOD-v2.8.pdf
-        note: "source secondaire ; donne « exceeding 38,880 » (le texte de l'Act dit 38 892)"
 
   - id: act-973-2018
     periode: "1er août 2018 — 30 décembre 2018"
@@ -213,10 +205,6 @@ etapes:
       - titre: "EY Global Tax News, « Ghana enacts various tax amendments » (2020-5162)"
         url: https://globaltaxnews.ey.com/news/2020-5162-ghana-enacts-various-tax-amendments
         note: source secondaire, consultée le 2026-12-24
-      - titre: "SOUTHMOD Country Report Ghana, GHAMOD v2.8"
-        page: "Table 2.8, p. 18 (« PIT rates, 2020–21 »)"
-        fichier: sources/tiers/CR-GHAMOD-v2.8.pdf
-        note: deuxième source secondaire, concordante (barème identique)
 
   - id: act-1071-2021
     periode: "31 décembre 2021 — 2 avril 2023"

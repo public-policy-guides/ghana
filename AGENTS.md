@@ -18,6 +18,8 @@ tout ce qui touche aux notes. Un clone sans clé voit les fichiers chiffrés com
 ## Invariants
 
 - **Toujours `uv run`** pour Python.
+- **Ne jamais citer SOUTHMOD dans un contenu public** (pages, `dispositifs/`, références) : il sert à trouver
+  les textes ; on cite le texte officiel (Act, LI, Gazette). La piste peut être notée dans la zone chiffrée.
 - **Aucune affirmation sans source vérifiée.** Un chiffre n'entre dans une page que si sa source
   est vérifiée (page ou PDF ouvert) ; les sources et leurs statuts sont tenus dans le dépôt de
   sources, pas ici.
