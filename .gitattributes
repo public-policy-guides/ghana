@@ -4,6 +4,5 @@
 # >>> ppg-crypt: encrypted paths (generated, edit [encryption] in socle.toml)
 docs/notes/** filter=git-crypt diff=git-crypt
 sources/registre.yml filter=git-crypt diff=git-crypt
-sources/tiers/provenance.yml filter=git-crypt diff=git-crypt
-sources/tiers/ocr/** filter=git-crypt diff=git-crypt
+sources/tiers/** filter=git-crypt diff=git-crypt
 # <<< ppg-crypt
