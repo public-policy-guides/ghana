@@ -479,5 +479,64 @@
         ]
       ]
     }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2025",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2025 (Table 2: economic classification of central government revenue), version 2",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “Prov. Outturn” (provisional outturn, January–December 2025). Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2025-Fiscal-Data-Jan-Dec_v2.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-gss-agdp-production",
+    "type": "dataset",
+    "title": "Annual GDP, production approach (table AGDP_Production), 2013–2025",
+    "author": [
+      {
+        "literal": "Ghana Statistical Service"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          28
+        ]
+      ]
+    },
+    "note": "StatsBank table updated on 28 May 2026; 2025 figures provisional; 2013 base.",
+    "URL": "https://statsbank.statsghana.gov.gh/pxweb2/en/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
   }
 ]

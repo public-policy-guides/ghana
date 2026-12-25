@@ -39,6 +39,16 @@ commencement clause, so each took effect on the date of its notification in the 
 
 : VAT and associated levies: rates by date of effect {#tbl-vat-rates}
 
+::: {.callout-note title="Revenue yield, 2025"}
+In 2025 VAT brought central government GH¢42.9 billion (provisional outturn): GH¢23.7 billion
+on domestic supplies and GH¢19.2 billion on imports. That is 23.3% of tax revenue
+[@gh-mof-fiscal-data-2025] and 3.0% of GDP [@gh-gss-agdp-production]. The NHIL and the GETFund
+Levy, recorded on separate lines, brought GH¢9.9 billion and GH¢9.8 billion; with them, the
+three taxes on consumption reached GH¢62.6 billion, 34.0% of tax revenue and 4.4% of GDP. The
+fiscal figures are central government receipts; each tax is shown gross, while total tax revenue
+is net of tax refunds (GH¢8.8 billion in 2025).
+:::
+
 ## Before 2013: two earmarked shares {#sec-vat-earmarks}
 
 The Ghana Education Trust Fund Act, 2000 (Act 581), gazetted on 1 September 2000, gave the Fund
