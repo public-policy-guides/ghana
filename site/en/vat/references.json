@@ -615,5 +615,24 @@
         ]
       ]
     }
+  },
+  {
+    "id": "gra-dt0135-2013",
+    "type": "report",
+    "title": "DT 0135: Monthly VAT & NHIL return, standard rate, version 1",
+    "author": [
+      {
+        "literal": "Ghana Revenue Authority, Domestic Tax Revenue Division"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "URL": "https://web.archive.org/web/20150319035347/http://www.gra.gov.gh:80/docs/forms/trips/indirect/DT_0135_vat_nhil_standard_rate_return_form_v1.pdf",
+    "note": "Archived 19 March 2015"
   }
 ]
