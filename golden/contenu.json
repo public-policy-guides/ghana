@@ -73,11 +73,11 @@
    "titres": []
   },
   "en/vat/index.html": {
-   "empreinte": "6ee71a777b4d38a9442d87fa6823822da9354796",
-   "empreinte_cellules": "3b040307e23a7ae32f0b384a07e828b13739e8bd",
+   "empreinte": "7e5e609946817e267fec37b5687aba6887ba4999",
+   "empreinte_cellules": "dc0768dfab329b5e1db73785af76383649599272",
    "empreinte_titres": "fc91a19daae2dfe8d758a95c4f7aeaf6d278cdb2",
    "figures": 0,
-   "mots_prose": 3153,
+   "mots_prose": 3141,
    "n_cellules": 132,
    "titres": [
     "Table of contents",
