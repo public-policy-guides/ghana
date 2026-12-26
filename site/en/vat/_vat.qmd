@@ -222,7 +222,13 @@ notification. The rates are unchanged.
 
 ## The combined rate, 2018–2026 {#sec-vat-combined}
 
-Until the end of 2025 the GRA calculated VAT on a value that included the levies. Its VAT return
+Before August 2018 the VAT and the NHIL were charged side by side on the same value. The GRA's
+monthly return of that period asks for "the VAT & NHIL exclusive value of taxable supplies" in
+box 1 and "the amount of VAT & NHIL charged (Box 1 multiplied by Box 2)" in box 3, and lets the
+supplier offset the input VAT and NHIL charged on its purchases (box 20) [@gra-dt0135-2013]. At
+15% VAT and 2.5% NHIL, the charge was 17.5% of the value before taxes.
+
+From August 2018 until the end of 2025 the GRA calculated VAT on a value that included the levies. Its VAT return
 form states that "taxable value includes the levies (ie NHIL, GETFund Levy and COVID-19 Levy)"
 [@gra-dt0135], and its 2021 guidelines on the COVID-19 levy set out the computation: for a value
 C before taxes, the three levies add 6% of C, and VAT at 12.5% is charged on 1.06C, so that the
@@ -233,6 +239,7 @@ ends the compounding: the levies are excluded from the value on which VAT is cal
 
 | Period | Levies (% of C) | VAT rate | Charge on a standard-rated supply (% of C) | Source of the figure |
 |---|---|---|---|---|
+| Act 870, until 31 Jul 2018 | 2.5 (NHIL) | 15% (of which 2.5 points GETFund), same value | 17.5 | computed for this guide from the GRA return form |
 | 1 Aug 2018 – 30 Mar 2021 | 5 (NHIL, GETFund) | 12.5% | 18.125 | computed for this guide by the GRA method |
 | 31 Mar 2021 – 28 Dec 2022 | 6 (+ COVID-19) | 12.5% | 19.25 | GRA guidelines (1.1925C) |
 | 29 Dec 2022 – 31 Dec 2025 | 6 | 15% | 21.9 | computed for this guide by the GRA method |
@@ -248,11 +255,11 @@ Regulations under Act 1151 to be submitted to Parliament in 2027 [@gh-budget-202
 
 ::: {.callout-note title="What is not yet established"}
 - The Gazette date of Act 870 (2013), hence its date of effect.
-- How the levies entered the value on which VAT was calculated before August 2018. Act 870
-  counts "all duties and taxes excluding the tax" in the value of a supply
-  [@gh-act-870-2013, s. 43(1)(a)], and its definition of consideration includes "duties,
-  levies, fees and charges paid or payable on, or by reason of the supply or import of services,
-  other than the tax" (s. 65); but no GRA document of that period has been read.
+- The provision of Act 870 behind the GRA's practice before August 2018: the Act counts "all
+  duties and taxes excluding the tax" in the value of a supply [@gh-act-870-2013, s. 43(1)(a)],
+  and its definition of consideration includes "duties, levies, fees and charges paid or payable
+  on, or by reason of the supply or import of services, other than the tax" (s. 65), yet the
+  GRA's return charged VAT and NHIL on the same value, exclusive of both [@gra-dt0135-2013].
 - Whether a Legislative Instrument ever changed the 2.5% NHIL rate under the power in Act 852
   (s. 47(4)). None has been found; the section substituted by Act 1156 no longer contains that
   power [@gh-act-1156-2025, s. 1].
