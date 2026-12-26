@@ -1,0 +1,12 @@
+# Figure data — generated on 2026-12-26
+# series : vat-combined-escalier
+# sources (citation) : 
+# source notes : 
+# method/assumptions : 
+# note : Combined charge of VAT and levies on a standard-rated supply, as a share of the value before taxes (C)
+Quantity,Effective date,Value,What the text does,Text,Official Gazette
+Combined charge of VAT and levies,2013-12-31,17.5,sets the value,Act 870: VAT 15% (of which 2.5 points GETFund) and NHIL 2.5% on the same value; computed for this guide from the GRA return form DT 0135 v1,"http://odekro.org/Images/Uploads/Value%20Added%20Tax,%202013.pdf"
+Combined charge of VAT and levies,2018-08-01,18.125,changes the value,Act 970: VAT 12.5% on a value including NHIL and GETFund Levy (5%); computed for this guide by the GRA method,https://repository.parliament.gh/items/8b66c878-dc09-469a-abfe-8d4cc1e6f79c
+Combined charge of VAT and levies,2021-03-31,19.25,changes the value,"Act 1068: COVID-19 Levy 1% added (levies 6%); GRA guidelines, total inclusive value 1.1925C",https://gra.gov.gh/wp-content/uploads/2021/05/ADM-GUIDELINES-COV-19-LEVY.pdf
+Combined charge of VAT and levies,2022-12-29,21.9,changes the value,Act 1087: VAT 15% on a value including the 6% levies; computed for this guide by the GRA method,https://gra.gov.gh/wp-content/uploads/2023/01/VAT-AMENDMENT-2022.pdf
+Combined charge of VAT and levies,2026-01-01,20.0,changes the value,"Act 1151: VAT 15% and levies 5% (no COVID-19 Levy), levies outside the base; GRA notice on Act 1151",https://gra.gov.gh/news/portfolio/notice-to-all-vat-registered-taxpayers/

@@ -73,12 +73,12 @@
    "titres": []
   },
   "en/vat/index.html": {
-   "empreinte": "7e5e609946817e267fec37b5687aba6887ba4999",
-   "empreinte_cellules": "dc0768dfab329b5e1db73785af76383649599272",
-   "empreinte_titres": "fc91a19daae2dfe8d758a95c4f7aeaf6d278cdb2",
+   "empreinte": "2601f99a8332ca41ed768bec0f077757a63dd693",
+   "empreinte_cellules": "17e152e32b87e43fae5cdb00a44f77788ad0c6b8",
+   "empreinte_titres": "6a3b51b992312c0c3b7064f0b8c80068879ca918",
    "figures": 0,
-   "mots_prose": 3141,
-   "n_cellules": 132,
+   "mots_prose": 3268,
+   "n_cellules": 138,
    "titres": [
     "Table of contents",
     "Value added tax",
@@ -90,7 +90,7 @@
     "1.5 August 2018: VAT at 12.5%, levies set apart",
     "1.6 2021–2023: a new levy and narrower schemes",
     "1.7 2025–2026: a new VAT Act and its first amendment",
-    "1.8 The combined rate, 2018–2026",
+    "1.8 The combined rate, 2013–2026",
     "1.9 Related topics"
    ]
   },
