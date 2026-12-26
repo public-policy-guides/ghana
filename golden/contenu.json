@@ -27,7 +27,7 @@
    "empreinte_cellules": "94599a96d68a219c30f72c98aaebd6a2c903613e",
    "empreinte_titres": "a46fc75c9e8655b15b025655a2d7dc25adb7726c",
    "figures": 0,
-   "mots_prose": 1794,
+   "mots_prose": 1831,
    "n_cellules": 161,
    "titres": [
     "Table of contents",
@@ -73,12 +73,12 @@
    "titres": []
   },
   "en/vat/index.html": {
-   "empreinte": "3fd47ae36ee1593caa56a9d4c638e7671f68ce42",
-   "empreinte_cellules": "ce8699f9911dd75b307476b4eedd210d31290619",
+   "empreinte": "6ee71a777b4d38a9442d87fa6823822da9354796",
+   "empreinte_cellules": "3b040307e23a7ae32f0b384a07e828b13739e8bd",
    "empreinte_titres": "fc91a19daae2dfe8d758a95c4f7aeaf6d278cdb2",
    "figures": 0,
-   "mots_prose": 2749,
-   "n_cellules": 127,
+   "mots_prose": 3153,
+   "n_cellules": 132,
    "titres": [
     "Table of contents",
     "Value added tax",
