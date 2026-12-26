@@ -1,0 +1,6 @@
+date_effet,valeur,texte,lien,statut,note
+2013-12-31,17.5,"Act 870: VAT 15% (of which 2.5 points GETFund) and NHIL 2.5% on the same value; computed for this guide from the GRA return form DT 0135 v1","http://odekro.org/Images/Uploads/Value%20Added%20Tax,%202013.pdf",verifie,15 + 2.5
+2018-08-01,18.125,"Act 970: VAT 12.5% on a value including NHIL and GETFund Levy (5%); computed for this guide by the GRA method",https://repository.parliament.gh/items/8b66c878-dc09-469a-abfe-8d4cc1e6f79c,verifie,1.05 × 1.125
+2021-03-31,19.25,"Act 1068: COVID-19 Levy 1% added (levies 6%); GRA guidelines, total inclusive value 1.1925C",https://gra.gov.gh/wp-content/uploads/2021/05/ADM-GUIDELINES-COV-19-LEVY.pdf,verifie,1.06 × 1.125 (GRA p. 6)
+2022-12-29,21.9,"Act 1087: VAT 15% on a value including the 6% levies; computed for this guide by the GRA method",https://gra.gov.gh/wp-content/uploads/2023/01/VAT-AMENDMENT-2022.pdf,verifie,1.06 × 1.15 = 1.219
+2026-01-01,20,"Act 1151: VAT 15% and levies 5% (no COVID-19 Levy), levies outside the base; GRA notice on Act 1151",https://gra.gov.gh/news/portfolio/notice-to-all-vat-registered-taxpayers/,verifie,15 + 5

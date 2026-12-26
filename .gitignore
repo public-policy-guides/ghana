@@ -70,3 +70,7 @@ site/*/index_files/
 # Diagnostics et état local (non versionnés)
 data/diagnostics/
 .cache/
+
+# Inventaire des dénominateurs des figures (ppg_core.figures_denominateurs), sortie locale
+figures-denominateurs.csv
+figures-denominateurs.csv.lock
