@@ -159,7 +159,10 @@ Four Acts of December 2025 changed the system.
   set each levy at 2.5% of taxable supplies made by taxable persons
   [@gh-act-1152-2025, s. 2; @gh-act-1156-2025, s. 1]. Their long titles announce that the levies
   become deductible; their sections do so by dropping the 2018 clause that excluded any input
-  tax deduction. Act 1156 also allocates 20% of NHIL revenue to the Ghana Medical Trust Fund.
+  tax deduction. Act 1156 also allocates 20% of NHIL revenue to the Ghana Medical Trust Fund,
+  and applies the VAT Act "with the necessary modifications to the collection of the Levy"; the
+  substituted section still names Act 870 [@gh-act-1156-2025, s. 5]. Neither Act has a
+  commencement clause.
 
 Act 1151 lists its exempt supplies in a First Schedule: unprocessed agricultural and aquatic
 food, live animals bred in Ghana, agricultural inputs, fishing gear, water other than bottled
@@ -186,7 +189,11 @@ The GRA's notice on the new Act states the outcome in plain terms: the registrat
 for suppliers of goods rises "from GH¢200,000 to GH¢750,000"; the COVID-19 levy is abolished;
 the NHIL and the GETFund Levy "will be treated as input tax deductions"; the VAT Flat Rate
 Scheme is abolished; and VAT at 15% plus the two levies at 2.5% each make "the total effective
-VAT rate" 20%, from 1 January 2026 [@gra-notice-vat-act-1151].
+VAT rate" 20%, from 1 January 2026 [@gra-notice-vat-act-1151]. The GRA's guidelines carry the
+levies into the input tax: in their worked examples, "the tax" extracted from a tax-inclusive
+amount with the fraction 1/6 is the VAT (1/8) plus the NHIL and the GETFund Levy (1/48 each), and
+the deductible input tax on a non-life insurance indemnity is computed with that same fraction
+[@gra-ag-25-002, p. 22].
 
 **In August 2026**, the Value Added Tax (Amendment) Act, 2026 (Act 1177), assented to and gazetted
 on 26 August 2026, restored a threshold for suppliers of services. It substitutes section 6(1):
@@ -243,11 +250,17 @@ Regulations under Act 1151 to be submitted to Parliament in 2027 [@gh-budget-202
 - The Gazette date of Act 870 (2013), hence its date of effect.
 - How the levies entered the value on which VAT was calculated before August 2018. Act 870
   counts "all duties and taxes excluding the tax" in the value of a supply
-  [@gh-act-870-2013, s. 43(1)(a)], but no GRA document of that period has been read.
-- Whether a Legislative Instrument ever changed the 2.5% NHIL rate set by Act 852 (s. 47(4)).
+  [@gh-act-870-2013, s. 43(1)(a)], and its definition of consideration includes "duties,
+  levies, fees and charges paid or payable on, or by reason of the supply or import of services,
+  other than the tax" (s. 65); but no GRA document of that period has been read.
+- Whether a Legislative Instrument ever changed the 2.5% NHIL rate under the power in Act 852
+  (s. 47(4)). None has been found; the section substituted by Act 1156 no longer contains that
+  power [@gh-act-1156-2025, s. 1].
 - A provision stating the deductibility of the levies in terms: the GRA notice and the long
   titles of Acts 1152 and 1156 say so, but no section does, and Act 1151 defines input tax as
   "tax payable" on acquisitions and imports, the tax being the VAT [@gh-act-1151-2025, s. 72].
+  The GRA's guidelines nonetheless compute the deductible input tax on all three components
+  [@gra-ag-25-002, p. 22].
 - Whether the GRA has revised its guidelines after Act 1177: they still state that service
   providers register whatever their turnover [@gra-ag-25-002, s. 7.1].
 :::
