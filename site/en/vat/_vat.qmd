@@ -28,7 +28,7 @@ commencement clause, so each took effect on the date of its notification in the 
 | Date of effect | Act | VAT standard rate | GETFund Levy | NHIL | COVID-19 Levy | Basis |
 |---|---|---|---|---|---|---|
 | 14 Nov 2012 | Act 852 | (Act 546, not covered) | 2.5 points within the VAT rate (Act 581) | 2.5% | — | text of the Acts |
-| 2013 (assent 30 Dec) | Act 870 | 15%, of which 2.5 points GETFund | within VAT | 2.5% | — | text of the Act |
+| 31 Dec 2013 | Act 870 | 15%, of which 2.5 points GETFund | within VAT | 2.5% | — | text of the Act |
 | 15 Apr 2015 | Act 890 | 15%, of which 2.5 points GETFund | within VAT | 2.5% | — | text of the Act |
 | 1 Aug 2018 | Acts 970, 971, 972 | 12.5% | 2.5%, no input deduction | 2.5%, no input deduction | — | text of the Acts |
 | 31 Mar 2021 | Act 1068 | 12.5% | 2.5% | 2.5% | 1%, no input deduction | text of the Act |
@@ -254,7 +254,6 @@ Regulations under Act 1151 to be submitted to Parliament in 2027 [@gh-budget-202
 
 
 ::: {.callout-note title="What is not yet established"}
-- The Gazette date of Act 870 (2013), hence its date of effect.
 - The provision of Act 870 behind the GRA's practice before August 2018: the Act counts "all
   duties and taxes excluding the tax" in the value of a supply [@gh-act-870-2013, s. 43(1)(a)],
   and its definition of consideration includes "duties, levies, fees and charges paid or payable
