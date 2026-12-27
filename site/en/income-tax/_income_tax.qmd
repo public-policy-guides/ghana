@@ -203,7 +203,10 @@ print(": Personal income tax receipts of central government, GH¢ billion, "
 
 ::: {.callout-note title="Limits of this series"}
 - Each year is the provisional outturn printed in that year's workbook; later revisions are not
-  carried back.
+  carried back. For 2025 the Ministry of Finance's annual report on tax revenue gives higher
+  figures: PAYE GH¢26.7 billion and the self-employed GH¢1.6
+  billion, against GH¢25.4 billion and GH¢1.5 billion here, with the same budget targets
+  [@gh-mof-tax-revenue-2025, Appendix Table 1]. The gap is not yet explained.
 - Until 2021 the workbooks show PAYE (line "Personal") and the self-employed on two lines of the
   same rank; from 2022 "Personal" is their total, with PAYE beneath it. The total here is the sum
   of the two in every year.
