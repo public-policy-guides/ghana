@@ -1,0 +1,23 @@
+serie: gh-fmi-impots-directs
+titre: Impôts directs (FMI, tableau 3b)
+unite: millions de GH¢
+perimetre: administration centrale budgétaire, GFSM 2001, base engagements (FMI)
+valeurs:
+- periode: '2024'
+  valeur: 78742
+  document: IMF Country Report No. 26/212
+  cle: imf-cr-26-212-article-iv-2026
+  page: 53
+  tableau: Table 3b
+  lecture: couche_texte
+  releve_le: '2026-12-28'
+  note: ligne « Direct taxes », colonne 2024 Actual
+- periode: '2025'
+  valeur: 95238
+  document: IMF Country Report No. 26/212
+  cle: imf-cr-26-212-article-iv-2026
+  page: 53
+  tableau: Table 3b
+  lecture: couche_texte
+  releve_le: '2026-12-28'
+  note: ligne « Direct taxes », colonne 2025 Prel. (préliminaire, rapport du 10/07/2026)

@@ -1,0 +1,26 @@
+serie: gh-gra-tva
+titre: TVA collectée par la GRA (rapport annuel du MoF)
+unite: millions de GH¢
+perimetre: recettes collectées par la Ghana Revenue Authority (le rapport ne dit ni brut ni net)
+valeurs:
+- periode: '2024'
+  valeur: 33220
+  page: 30
+  document: MoF, 2025 Annual Tax Revenue Performance Report
+  cle: mof-annual-tax-revenue-performance-2025
+  lecture: couche_texte
+  releve_le: '2026-12-28'
+  note: 'texte : « GH₵ 33.22 billion in 2024 », converti en millions (précision : 10 M)'
+- periode: '2025'
+  page: 49
+  tableau: Appendix Table 1
+  document: MoF, 2025 Annual Tax Revenue Performance Report
+  cle: mof-annual-tax-revenue-performance-2025
+  lecture: couche_texte
+  releve_le: '2026-12-28'
+  composantes:
+  - libelle: Domestic VAT
+    valeur: 20898
+  - libelle: Import VAT
+    valeur: 18257
+  note: 'colonne Actual (GH₵ m) ; total du texte p. 30 : GH₵ 39.16 billion'

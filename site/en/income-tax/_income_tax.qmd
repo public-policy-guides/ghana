@@ -54,6 +54,16 @@ receipts; each tax is shown gross, while total tax revenue is net of tax refunds
 in 2025).
 :::
 
+::: {.callout-note collapse="true" title="How the revenue series compare with other official sources"}
+The workbook's taxes on income and property, which include the personal income tax, match the
+IMF's direct taxes to the million: GH¢78,742 million in 2024 and GH¢95,238 million in 2025
+(preliminary) [@gh-mof-fiscal-data-2024; @gh-mof-fiscal-data-2025; @imf-cr-26-212, Table 3b].
+The Whole of Government Accounts for 2024 put direct taxes at GH¢73,042.7 million, 7% less
+[@cagd-wga-2024, Statement of Comparison of Budget and Actual Amounts]; no published
+reconciliation table explains the gap. The VAT volume of this guide sets out the comparison line
+by line.
+:::
+
 ## 2015–2018: Act 896 and its five bands {#sec-pit-2015}
 
 The Income Tax Act, 2015 (Act 896) was assented to and gazetted on 1 September 2015
