@@ -1,3 +1,4 @@
 # Tableaux bruts admis (cliquet de `ppg-check-tables`, socle.editorial) : {fichier: {classe: n}}.
 # Ne peut que décroître : réécrire par `ppg-check-tables --record` après avoir converti des tableaux.
-{}
+site/en/social-contributions/_social_contributions.qmd:
+  serie: 1

@@ -7,7 +7,7 @@ format:
 ---
 
 ::: {.objet-precis}
-Ghana's value added tax since 2013 and its personal income tax schedule since 2015, each value dated and tied to the Act that set it.
+Ghana's value added tax since 2013, its personal income tax schedule since 2015 and its pension contributions since 2008, each value dated and tied to the Act that set it.
 :::
 
 ## Parts
@@ -20,10 +20,18 @@ Ghana's value added tax since 2013 and its personal income tax schedule since 20
 
   [Generation and allocation of primary income accounts]{.etiquette-compte}
 
+### IV. Secondary distribution of income {#partie-2}
+
+[Secondary distribution of income account]{.etiquette-compte}
+
+Current taxes on income and social contributions paid by households.
+
 - [Personal income tax](./income-tax/)
 
   The schedule of rates and bands for resident individuals, Act by Act since 2015.
 
-  [Secondary distribution of income account]{.etiquette-compte}
+- [Social contributions](./social-contributions/)
+
+  The mandatory pension contributions on salaries: 18.5% under the National Pensions Act, 2008, its split between SSNIT, the second tier and the National Health Insurance Fund, the monthly ceilings and floors published since 2022, and their tax treatment.
 
 :::
