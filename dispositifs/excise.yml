@@ -41,7 +41,7 @@ etapes:
     statut: a_reconstituer
     textes:
       - titre: "Excise Duty (Amendment) Bill, 2015"
-        article: "dépôt du Parlement, item 454196ac… (UUID complet à relever)"
+        url: "https://repository.parliament.gh/items/454196ac-0225-48e5-912e-1abb0b096b1a"
 
   - id: act-903-2015
     periode: "2015 (date non établie) — 31 décembre 2023"
@@ -53,7 +53,7 @@ etapes:
     statut: a_reconstituer
     textes:
       - titre: "Excise Duty (Amendment) (No. 2) Bill, 2015"
-        article: "dépôt du Parlement, item 29126aef… (UUID complet à relever)"
+        url: "https://repository.parliament.gh/items/29126aef-ec63-4f56-904e-a4a70bf6ce8a"
 
   - id: act-1093-2023
     periode: "avril 2023 — 31 décembre 2023"

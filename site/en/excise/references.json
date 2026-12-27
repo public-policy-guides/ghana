@@ -604,5 +604,57 @@
     ]
    ]
   }
+ },
+ {
+  "id": "gh-excise-bill-2015",
+  "type": "bill",
+  "title": "Excise Duty (Amendment) Bill, 2015",
+  "publisher": "Parliament of Ghana",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     6,
+     16
+    ]
+   ]
+  },
+  "note": "Bill notified in the Gazette on 16 June 2015, with its memorandum.",
+  "URL": "https://repository.parliament.gh/items/454196ac-0225-48e5-912e-1abb0b096b1a",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  }
+ },
+ {
+  "id": "gh-excise-bill-2015-no2",
+  "type": "bill",
+  "title": "Excise Duty (Amendment) (No. 2) Bill, 2015",
+  "publisher": "Parliament of Ghana",
+  "issued": {
+   "date-parts": [
+    [
+     2015,
+     11,
+     27
+    ]
+   ]
+  },
+  "note": "Memorandum signed by the Minister for Finance on 27 November 2015.",
+  "URL": "https://repository.parliament.gh/items/29126aef-ec63-4f56-904e-a4a70bf6ce8a",
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     12,
+     27
+    ]
+   ]
+  }
  }
 ]
