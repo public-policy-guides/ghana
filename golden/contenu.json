@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 8,
+ "n_pages": 11,
  "pages": {
   "en/income-tax/_glossaire.html": {
    "empreinte": "cbd425d7927f014314799d6ff87bda35693dfcda",
@@ -23,12 +23,12 @@
    "titres": []
   },
   "en/income-tax/index.html": {
-   "empreinte": "799855f58e2b7b265da0ee1de95d4a7978c0d063",
-   "empreinte_cellules": "76696dcd65d655abe88ab8ea1ce7166c6b8b2753",
+   "empreinte": "1559ccecad04f91fbc2db635bb7e68bb78b53830",
+   "empreinte_cellules": "d0d97a9a760d2d513753b56fb11bb4b83e0f0486",
    "empreinte_titres": "896b662abfb5bc1a3aebab302c961fb2ecebab83",
    "figures": 0,
    "mots_prose": 2194,
-   "n_cellules": 245,
+   "n_cellules": 247,
    "titres": [
     "Table of contents",
     "Personal income tax",
@@ -42,15 +42,76 @@
    ]
   },
   "en/index.html": {
-   "empreinte": "e30b64f488b045f7265b097badf85312544f0fce",
+   "empreinte": "1aabbf0c7f8d46b8f0d9de860b01f4a403cb00f1",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "bda06af114463f852d492d2ad8fc61cb9bc2d3f0",
+   "empreinte_titres": "9b6d9277ae41de342a7f11f77882590446298717",
    "figures": 0,
-   "mots_prose": 88,
+   "mots_prose": 143,
    "n_cellules": 0,
    "titres": [
     "Ghana policy guide",
-    "Parts"
+    "Parts",
+    "IV. Secondary distribution of income"
+   ]
+  },
+  "en/social-contributions/_glossaire.html": {
+   "empreinte": "9e8178855b2c9070b19d2f5def25160be813b59a",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c446fbb737d786e98732297313d9913c83cf7290",
+   "figures": 0,
+   "mots_prose": 885,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Approved scheme",
+    "Contributory three-tier pension scheme",
+    "First tier mandatory basic national social security scheme",
+    "Maximum insurable earnings",
+    "Minimum contribution",
+    "National Health Insurance Fund",
+    "National Pensions Regulatory Authority (NPRA)",
+    "Salary",
+    "Second tier mandatory occupational pension scheme",
+    "Social Security and National Insurance Trust (SSNIT)",
+    "Voluntary provident fund and personal pension scheme"
+   ]
+  },
+  "en/social-contributions/_social_contributions.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/social-contributions/index.html": {
+   "empreinte": "fd9336ae06a66e873705601cc36acb9f2223e2e8",
+   "empreinte_cellules": "b019279832d5ae90dd0aa3c11740abefedc40006",
+   "empreinte_titres": "0edd07b59046b0ab18a545e516e22d13d7833d84",
+   "figures": 0,
+   "mots_prose": 4105,
+   "n_cellules": 128,
+   "titres": [
+    "Table of contents",
+    "Social contributions",
+    "1 Social security contributions",
+    "1.1 Overview",
+    "1.2 Before 2008: the Social Security Law, 1991",
+    "1.3 How the contribution is computed",
+    "1.3.1 The base: salary as the Act defines it",
+    "1.3.2 Rates and their split between schemes",
+    "1.3.3 Floor and ceiling",
+    "1.3.4 Contributions and income tax",
+    "1.4 2008: the National Pensions Act and three tiers",
+    "1.5 The law in 2026: ceilings and floors",
+    "1.6 Who is exempt, voluntary schemes and benefits",
+    "1.6.1 Age of entry and exemption",
+    "1.6.2 The voluntary third tier and the self-employed",
+    "1.6.3 Benefits",
+    "1.7 Revenue",
+    "1.8 Related topics"
    ]
   },
   "en/vat/_glossaire.html": {
@@ -74,12 +135,12 @@
    "titres": []
   },
   "en/vat/index.html": {
-   "empreinte": "5bd1f55d859e7ecc2a6ce4c473d2c064bf5de02b",
-   "empreinte_cellules": "e81e070868d42d69d119ee9f50dd95f6c7d696dc",
+   "empreinte": "6c0b16b5b79eed32e43e0a7fb136c9f5b8f1bb40",
+   "empreinte_cellules": "f50e1c6dc39e0273f203aa0bef782eb3d8f60c77",
    "empreinte_titres": "e0a311e9a148b547d92396ab241c7622979699d9",
    "figures": 0,
    "mots_prose": 3778,
-   "n_cellules": 264,
+   "n_cellules": 266,
    "titres": [
     "Table of contents",
     "Value added tax",

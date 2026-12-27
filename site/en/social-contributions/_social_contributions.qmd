@@ -1,0 +1,422 @@
+# Social security contributions {#sec-social-contributions}
+
+<!-- Un seul sujet : la cotisation obligatoire de retraite sur le salaire (Act 766). Matériau :
+docs/notes/note-documentaire-cotisations.md (v2) ; plan : docs/notes/plan-cotisations.md.
+TODO (architecte) : dispositifs/social-contributions.yml et registre des textes (ancres #r-…) non
+encore produits ; les dates de la prose seront liées au registre quand il existera (r. 18a). -->
+
+Each month, an employer in Ghana withholds a share of every worker's pay, adds a larger share of
+its own and remits the whole to the pension system. The deduction is set by the National Pensions Act, 2008 (Act 766), which
+organises retirement saving in three layers, two of them compulsory, and assigns part of the money
+to health insurance. This chapter explains what is levied, on which part of pay, where each share
+goes, the monthly limits that bound it, and how the income tax treats it.
+
+One distinction runs through the whole chapter. Part of the contribution received by the Social
+Security and National Insurance Trust is transferred to the National Health Insurance Fund. That
+share is taken from wages and is not a tax on consumption: the National Health Insurance Levy
+(NHIL), a levy charged on supplies of goods and services alongside VAT, is a different charge,
+described in the [VAT volume](../vat/index.html#sec-vat-earmarks). The two are never added together
+here.
+
+::: {.callout-note title="How dates are read in this chapter"}
+- The National Pensions Act, 2008 (Act 766) is dated by its assent, given on
+  4 December 2008 [@gh-act-766-2008]. Its date of entry into force is not established: the Act
+  contains no commencement clause, and its transitional periods run "after the commencement"
+  without a date [@gh-act-766-2008, s. 213]. No section of this chapter is therefore headed by a year of effect.
+- The National Pensions (Amendment) Act, 2014 (Act 883) was assented to and notified in the
+  Gazette on 31 December 2014 [@gh-act-883-2014].
+- The monthly ceilings and floors are announced each January by the Trust in a public notice;
+  each amount is dated by the notice that publishes it.
+:::
+<!-- RECHERCHE R-GH-COT-01 : date d'entrée en vigueur de l'Act 766 (voir docs/notes/note-documentaire-cotisations.md, « Recherches infructueuses ») -->
+
+## Overview {#sec-ssc-overview}
+
+A worker covered by the Act contributes 5.5% of his or her monthly [salary](#g-salary), and the
+employer 13% of the same amount, a total of 18.5% [@gh-act-766-2008, s. 3(1)–(3)]. The total is
+split between two compulsory schemes of the
+[contributory three-tier pension scheme](#g-three-tier-pension-scheme): 13.5% goes to the
+[first tier](#g-first-tier), the basic national social security scheme run by the Social Security
+and National Insurance Trust ([SSNIT](#g-ssnit)), and 5% to the [second tier](#g-second-tier), an
+occupational scheme [@gh-act-766-2008, s. 3(3)]. Of the 13.5% received
+by the Trust, 2.5 percentage points are transferred to the
+[National Health Insurance Fund](#g-national-health-insurance-fund) [@gh-act-766-2008, s. 63(4)].
+The contribution is bounded: a floor tied to the national daily minimum wage, and a ceiling on
+the first-tier remittance set by the Trust. In January 2026 the monthly floor was GH¢587.80 and
+the monthly ceiling GH¢69,000 [@gh-ssnit-notice-mie-2026].
+
+| Date | Act | Worker | Employer | Total | What changed | Basis |
+|---|---|---|---|---|---|---|
+| [1 January 1991]{.insecable} | Social Security Law (PNDCL 247), antecedent | 5% | 12.5% | 17.5% | a single scheme run by the Trust; self-employed pay 17.5% of monthly income | text of the Law |
+| [4 December 2008]{.insecable} (assent) | National Pensions Act (Act 766), founding law | 5.5% | 13% | 18.5% | three tiers; 2.5 points of the first tier to the National Health Insurance Fund; floor and ceiling written into the law | text of the Act |
+| [31 December 2014]{.insecable} | National Pensions (Amendment) Act (Act 883) | unchanged | unchanged | unchanged | age of exemption from the first tier lowered; basic pension reduced; cost of the health transfer charged to the health insurance authority | text of the Act |
+| January of each year, 2022–2026 | public notices of the Trust | unchanged | unchanged | unchanged | monthly ceiling and floor revised | notices of the Trust |
+
+: Social security contributions on salaries: founding law and main steps, rates as a percentage of salary {#tbl-ssc-steps}
+
+Four points stand out:
+
+- **One rupture.** The 2008 Act is the only text read here that changed the rates and the
+  structure of the contribution. The 1991 Law is its antecedent; the 2014 amendment and the
+  annual notices adjust it without touching the rates (@sec-ssc-2008).
+- **A defined base.** The contribution is levied on "salary" as the Act defines it, which
+  excludes overtime, bonuses, commissions and most allowances (@sec-ssc-base).
+- **A ceiling revised each year.** The monthly ceiling on the first-tier remittance nearly doubled
+  between 2022 and 2026, from GH¢35,000 to GH¢69,000 (@sec-ssc-2026).
+- **Contributions untaxed.** Compulsory contributions are not taxed in the hands of the worker or
+  the employer, under rules set by the Pensions Act to which the Income Tax Act defers
+  (@sec-ssc-tax).
+
+The amount collected each year from these contributions is not established in this chapter, so
+their weight in public revenue or in GDP cannot yet be stated (@sec-ssc-revenue). The chapter
+first describes the regime that preceded the 2008 Act (@sec-ssc-1991), then the computation of
+the contribution (@sec-ssc-calcul), the 2008 reform itself (@sec-ssc-2008), the law in force in
+2026 (@sec-ssc-2026), the exemptions, voluntary schemes and benefits that surround the compulsory
+contribution (@sec-ssc-other), and what is known of its yield (@sec-ssc-revenue).
+
+## Before 2008: the Social Security Law, 1991 {#sec-ssc-1991}
+
+Social security in Ghana predates the present Act by more than four decades. According
+to the Trust's own account of its history, the Social Security Act, 1965 (Act 279), passed by the
+Parliament of the First Republic on 17 February 1965, created a Social Security Fund covering
+old age, invalidity and survivors; in November 1972 the Social Security Decree (N.R.C.D. 127)
+established the Social Security and National Insurance Trust, the body that still runs the first
+tier today [@gh-ssnit-history]. The contribution rates under these two texts are not established
+here, so the series of rates begins in 1991.
+<!-- RECHERCHE R-GH-COT-02 : textes et taux de l'Act 279 (1965) et du N.R.C.D. 127 (1972) (voir docs/notes/note-documentaire-cotisations.md, « Recherches infructueuses ») -->
+
+The Social Security Law, 1991 (PNDCL 247), made by the Provisional National Defence Council on
+1 January 1991, applied to the persons already covered by the 1972 Decree and excluded the armed
+forces [@gh-pndcl-247-1991, s. 20(1)(b) and (3)]. It set the worker's contribution at "five per
+centum" of salary and the employer's at "twelve and half per centum", a total of 17.5%, to be
+paid to the Trust within fourteen days; a self-employed person paid "seventeen and half per
+centum" of his or her monthly income [@gh-pndcl-247-1991, s. 22(1)–(4)]. All of it went to a
+single scheme. The Law's provisions on maximum and minimum amounts concern pensions, not
+contributions. Because the 1972 rates are not established, the 1991 Law is presented here as the
+earliest regime read rather than as a reform whose effect could be measured, and whether it was
+amended before 2008 is not established either (@sec-ssc-revenue).
+
+## How the contribution is computed {#sec-ssc-calcul}
+
+Four elements determine the amount withheld from a salary and where it goes: the base on which
+the rates apply, the rates and their split between schemes, the floor and ceiling that bound the
+result, and the treatment of the contribution by the income tax. The NHIL, a levy on supplies of
+goods and services, plays no part in this computation; it is described in the
+[VAT volume](../vat/index.html#sec-vat-overview).
+
+### The base: salary as the Act defines it {#sec-ssc-base}
+
+The Act levies the contribution on the worker's "salary" for the month [@gh-act-766-2008,
+s. 3(1)–(2)], a word it defines in its interpretation section. Salary means the "emoluments earned
+by a worker while on duty", "paid or payable in cash at fixed or determinable intervals"
+[@gh-act-766-2008, s. 211]. The definition then draws a line between two kinds of payment:
+
+- **included**: emoluments earned in service and paid in cash at fixed intervals, pay for leave,
+  and a "prescribed" cost of living allowance;
+- **excluded**: gifts from the employer, the value of a food concession, rent allowance, overtime,
+  transport allowance, bonus, commission and "any other similar allowance" [@gh-act-766-2008,
+  s. 211].
+
+The Act does not speak of "basic salary": the legal base is salary in the sense of section 211, which includes a prescribed
+cost of living allowance and leave pay, and leaves out overtime, bonuses and most allowances.
+
+### Rates and their split between schemes {#sec-ssc-split}
+
+Let $S$ be the worker's monthly salary as defined in section 211. The Act sets two contributions on
+that base, one borne by the worker and one by the employer [@gh-act-766-2008, s. 3(1)–(3)]:
+
+::: {.callout-note title="The contribution and its split"}
+- $C_w = 5.5\% \times S$: worker's contribution, deducted by the employer;
+- $C_e = 13\% \times S$: employer's contribution;
+- $C_w + C_e = 18.5\% \times S$, split into $C_1 = 13.5\% \times S$ for the first tier and
+  $C_2 = 5\% \times S$ for the second tier [@gh-act-766-2008, s. 3(3)];
+- within $C_1$, $H = 2.5\% \times S$ is transferred by the Trust to the National Health Insurance
+  Fund [@gh-act-766-2008, s. 63(4)].
+
+These rates have been unchanged since the 2008 Act (@sec-ssc-2008).
+:::
+
+The share that remains with the Trust for pensions, 11% of salary, is not a figure written in the
+Act: it is the difference between the 13.5% of the first tier and the 2.5 points transferred for
+health insurance. The health share does not raise the rate paid by worker or employer: it is
+carved out of the first-tier contribution. The second tier receives its 5%
+whole, and when a worker is not covered by the social security scheme the full 18.5% goes to the
+second tier [@gh-act-766-2008, s. 63(8)].
+
+The employer deducts the worker's share and pays both shares within fourteen days after the end
+of the month, even if the salary itself has not been paid [@gh-act-766-2008, ss. 3(1), 63(1) and
+96(1)–(2)]. A self-employed person may join the first tier voluntarily at 13.5% of declared income
+[@gh-act-766-2008, s. 58]; that case is set out in @sec-ssc-voluntary.
+
+### Floor and ceiling {#sec-ssc-limits}
+
+With $S$ the monthly salary and $C_1$ the first-tier contribution ($13.5\% \times S$), the Act
+bounds the contribution from below and from above.
+
+The **floor** is a [minimum contribution](#g-minimum-contribution): the contribution may not be
+less than 18.5% of the agreed monthly equivalent of the national daily minimum wage, of which
+13.5% goes to the first tier and 5% to the second [@gh-act-766-2008, ss. 3(4), 63(2) and 96(3)].
+The law thus expresses the floor as a multiple of the minimum wage, which moves with each revision
+of that wage.
+
+The **ceiling** applies to the first-tier remittance. With $\bar S$ the
+[maximum insurable earnings](#g-maximum-insurable-earnings), the Act provides that
+$C_1 \le 13.5\% \times \bar S$, where $\bar S$ is "determined periodically by the Trust in
+consultation with the Board" of the National Pensions Regulatory Authority ([NPRA](#g-npra))
+[@gh-act-766-2008, s. 63(3)]. The Act contains no amount: $\bar S$ is published by the Trust, as a
+monthly figure. In 2026, $\bar S$ was GH¢69,000 a month and the maximum contribution payable to
+the Trust GH¢9,315 [@gh-ssnit-notice-mie-2026].
+
+The Act states the ceiling for the 13.5% remittance only. Whether it also limits the 5.5% and 13%
+rates of section 3, and therefore the second-tier contribution, is not established; no capped
+amount for the second tier or for the 18.5% total is published by an authority (@sec-ssc-revenue).
+
+### Contributions and income tax {#sec-ssc-tax}
+
+Two Acts govern the tax treatment of compulsory contributions, and the income tax defers to the
+pensions law. The National Pensions Act provides that neither the employer nor the worker pays
+tax on contributions to the schemes it establishes, and that the social security scheme is an
+[approved scheme](#g-approved-scheme) for the purpose of computing chargeable income; the employer
+pays no tax on contributions not exceeding 13.5% of the worker's "total salary"
+[@gh-act-766-2008, s. 89(1) and (3)]. For the compulsory second tier, contributions are not taxed
+and benefits are not taxable [@gh-act-766-2008, s. 104(1)–(2)].
+
+The Income Tax Act, 2015 (Act 896) places its division on retirement savings "subject to the
+National Pensions Act, 2008 (Act 766)" [@gh-income-tax-act-896-consolidated, s. 93]. Retirement
+contributions received by a retirement fund are "exempt from tax" (s. 94(2)(a)), and an approved
+retirement fund includes the Trust established by Act 766 and any occupational, provident or
+personal scheme registered under it (s. 96). Among the items of employment income, the Act lists,
+"subject to section 94, a retirement contribution made to a retirement fund on behalf of an
+employee and a retirement payment received in respect of an employment" (s. 4(2)(a)(vi)). Until
+2016, retirement contributions counted as excluded expenditure unless included in employment
+income under that provision; the paragraph was deleted by the Income Tax (Amendment) (No. 2) Act,
+2016 (Act 924) [@gh-income-tax-act-896-consolidated, s. 130, annotation].
+
+No section of the Income Tax Act read here states in terms that the worker's 5.5% is deducted
+from pay before Pay-As-You-Earn is withheld (@sec-ssc-revenue). The only figure of deductibility
+in these texts, 16.5% of monthly income, belongs to the voluntary third tier and is set by the
+Pensions Act, not by the Income Tax Act (@sec-ssc-voluntary). The schedule applied to chargeable
+income is described in the
+[income tax volume](../income-tax/index.html#sec-pit-overview).
+
+## 2008: the National Pensions Act and three tiers {#sec-ssc-2008}
+
+The National Pensions Act, assented to on 4 December 2008, replaced the single scheme of 1991
+with the contributory three-tier pension scheme
+[@gh-act-766-2008, s. 1]: a compulsory basic scheme run by the Trust, a compulsory occupational
+scheme, and a voluntary [third tier](#g-third-tier) of provident funds and personal pension
+schemes [@gh-act-766-2008, ss. 3(3) and 112]. It created a regulator, the National Pensions
+Regulatory Authority [@gh-act-766-2008, s. 5], and brought a new beneficiary into the
+contribution: the National Health Insurance Fund, which receives 2.5 points of the first tier
+[@gh-act-766-2008, s. 63(4)].
+
+The rates rose by one point in total. The worker's share went from 5% to 5.5% and the employer's
+from 12.5% to 13%, so that the total moved from 17.5% to 18.5% (@tbl-ssc-steps). The money no
+longer went to one fund: 13.5% stayed with the Trust, of which 2.5 points were passed on for health
+insurance, and 5% went to the second tier. For the first time, a floor and a ceiling were written
+into the law (@sec-ssc-limits). The other changes made by the Act are set out below.
+
+| Element | Social Security Law, 1991 (PNDCL 247) | National Pensions Act, 2008 (Act 766) |
+|---|---|---|
+| Structure | one scheme run by the Trust | three tiers: two compulsory, one voluntary |
+| Destination of the contribution | the Trust only | first tier, second tier, and a share for the National Health Insurance Fund |
+| Self-employed | compulsory, 17.5% of monthly income | voluntary, 13.5% of declared income (s. 58) |
+| Floor | none on contributions | 18.5% of the monthly equivalent of the daily minimum wage (ss. 3(4), 63(2)) |
+| Ceiling | none on contributions | first-tier remittance capped at 13.5% of an amount set by the Trust (s. 63(3)) |
+| Regulator | — | National Pensions Regulatory Authority (s. 5) |
+| Assets of the 1991 scheme | — | transferred to the Trust (s. 212(4)) |
+| Earlier public schemes | — | four years of transition (s. 213) |
+| Second-tier money before trustees are approved | — | temporary account at the Bank of Ghana (s. 218) |
+
+: What the 2008 Act changed besides the rates, compared with the 1991 Law {#tbl-ssc-rates}
+
+Source: [@gh-pndcl-247-1991, ss. 20 and 22]; [@gh-act-766-2008, ss. 1, 3, 5, 58, 63, 212, 213
+and 218].
+
+The Act carried the past into the new structure. The assets and liabilities of the scheme of the
+1991 Law, which the Act calls the "Social Security Act, 1991", were transferred to the Trust
+[@gh-act-766-2008, s. 212(4)]. Members of older schemes, among them the one under
+Cap 30, were given a transition of four years [@gh-act-766-2008, s. 213], and second-tier
+contributions were to be held in a temporary account at the Bank of Ghana until the trustees of
+the occupational schemes were approved [@gh-act-766-2008, s. 218].
+
+**Between 2008 and 2026**, the rates and their split did not change. The National Pensions
+(Amendment) Act, 2014 (Act 883), assented to and gazetted on 31 December 2014, describes itself as
+an Act "to reduce the age for exemption from the first-tier Scheme and to provide for related
+matters" [@gh-act-883-2014]. It amends thirteen sections of the 2008 Act and inserts one, but
+neither section 3 (the rates) nor section 63 (the split, floor and ceiling) is among them. On the
+contribution itself it makes one change: the administrative cost of transferring "two and a half
+per centum of the social security contributions" to the National Health Insurance Scheme is borne
+by the National Health Insurance Authority, under a formula to be agreed with the Trust
+[@gh-act-883-2014, s. 1]. Its other provisions lower the age of exemption and the basic pension
+(@sec-ssc-other). From 2022 at least, the ceiling and floor are revised each January
+(@sec-ssc-2026).
+
+::: {.chronologie-repliable titre="National Pensions (Amendment) Act, 2014 (Act 883): the sections of Act 766 it amends"}
+| Section of Act 883 | Section of Act 766 | Subject |
+|---|---|---|
+| s. 1 | s. 55(3) | cost of transferring the 2.5% health share, borne by the National Health Insurance Authority |
+| s. 2 | s. 60 | exemption from the first tier from age 50 instead of 55; refund of second-tier contributions to the Trust |
+| s. 5 | s. 77(2)–(3) | basic pension rate and its increase per additional year |
+| remaining sections | ss. 64(1)(b), 81(1), 83(1), 91, 94(1)(b), 100(2), 108(1)(a), 109(1), 120, 147(1); new s. 73A | other provisions, including the insertion of s. 73A on non-Ghanaians |
+
+: Sections of Act 766 amended by Act 883 (assent and Gazette notification 31 December 2014) {#tbl-ssc-883}
+
+Source: [@gh-act-883-2014, ss. 1–14]. The content of the new s. 73A is not described in this
+chapter.
+:::
+
+## The law in 2026: ceilings and floors {#sec-ssc-2026}
+
+On 1 January 2026, a worker covered by the Act contributed 5.5% of monthly salary and the
+employer 13%, of which 13.5% went to the Trust, with 2.5 points passed on to the National Health
+Insurance Fund, and 5% to the second tier (@sec-ssc-split). The Trust's notice of
+13 January 2026, issued under section 63(3) of the Act, set the monthly maximum insurable earnings
+at GH¢69,000 and the monthly minimum at GH¢587.80; it gave the maximum contribution payable to the
+Trust as GH¢9,315 and the minimum contribution as GH¢79.40 [@gh-ssnit-notice-mie-2026].
+
+The ceiling has risen every year since 2022. The notices of 2023, 2024 and 2026 each give the new
+amounts and the ones they replace; the 2022 and 2025 amounts are known only as the figures "from"
+which the following notice raised them.
+
+| Year | Maximum insurable earnings<br>(GH¢ per month) | Minimum insurable earnings<br>(GH¢ per month) | Maximum contribution to the Trust<br>(GH¢ per month) | Source |
+|---|---|---|---|---|
+| 2022 | 35,000 | 365.33 | not published | reported by the 2023 notice ("from GHS 35,000") |
+| 2023 | 42,000 | 401.76 | 5,670.00 | notice of 11 January 2023 |
+| 2024 | 52,000 | 490.05 | 7,020.00 | notice of 17 January 2024 |
+| 2025 | 61,000 | 539.19 | not published | reported by the 2026 notice ("from GHS 61,000.00") |
+| 2026 | 69,000 | 587.80 | 9,315.00 | notice of 13 January 2026 |
+
+: Monthly maximum and minimum insurable earnings set by the Trust, 2022–2026, current GH¢ {#tbl-ssc-ceilings}
+
+Source: [@gh-ssnit-notice-mie-2023]; [@gh-ssnit-notice-mie-2024]; [@gh-ssnit-notice-mie-2026].
+The maximum contribution is 13.5% of the maximum insurable earnings, as printed in each notice.
+Amounts in current cedis.
+<!-- TODO (rédacteur, données) : figure en escalier fig-ssc-ceiling, plafond mensuel en GH¢ courants et constants (IPC de la GSS absent de data/ ; série data/ssnit-ceilings.csv à créer depuis la note §4), avis de janvier 2023-2026 marqués. -->
+<!-- RECHERCHE R-GH-COT-03 : plafonds avant 2022 et avis 2025 lui-même (voir docs/notes/note-documentaire-cotisations.md, « Recherches infructueuses ») -->
+
+**Fact.** Between 2022 and 2026 the monthly ceiling rose from GH¢35,000 to GH¢69,000, by 20% in
+2023, 24% in 2024, 17% in 2025 and 13% in 2026 (@tbl-ssc-ceilings). The floor rose from GH¢365.33
+to GH¢587.80 over the same years. The two limits are set by different rules: the floor follows the
+national daily minimum wage, as the Act requires (@sec-ssc-limits), while the ceiling is fixed by
+the Trust after consulting the regulator, with no formula in the law. The amounts above are in
+current cedis.
+
+The number of workers and employers who pay the contribution is not yet documented in this
+chapter.
+
+## Who is exempt, voluntary schemes and benefits {#sec-ssc-other}
+
+Since 2014, a worker aged 50 or more who already held rights under an earlier scheme is exempt
+from the first tier, against 55 under the 2008 wording, which takes older workers out of the
+Trust's contributors. Beside the compulsory tiers, contributions to the voluntary third tier are
+deductible up to 16.5% of the contributor's monthly income. The three subsections below set out
+these rules and the benefits the contributions finance.
+
+### Age of entry and exemption {#sec-ssc-age}
+
+In its 2008 wording, the Act sets the age of entry into the scheme at 15 to 45
+[@gh-act-766-2008, s. 59]. It exempts from the first tier a worker who already holds rights in an
+earlier scheme once he or she reaches a given age: 55 in 2008 [@gh-act-766-2008, s. 60], lowered to
+50 by the 2014 amendment [@gh-act-883-2014, s. 2]. A worker outside the first tier does not escape
+the contribution: the whole 18.5% then goes to the second tier.
+
+::: {.chronologie-repliable titre="Exemption from the first tier and related rules, Act 766 (2008) and Act 883 (2014)"}
+- **Age of exemption.** Section 60 of the 2008 Act exempted a worker of 55 or more covered by an
+  earlier scheme; Act 883 substitutes a new section 60, with an age of 50
+  [@gh-act-883-2014, s. 2].
+- **Refund.** Under the new section 60(4), contributions already paid to the second tier by an
+  exempt worker are refunded to the Trust [@gh-act-883-2014, s. 2].
+- **Workers outside the social security scheme.** Their 18.5% is paid to the second tier
+  [@gh-act-766-2008, s. 63(8)].
+- **Non-Ghanaians.** Act 883 inserts a section 73A on non-Ghanaian workers
+  [@gh-act-883-2014]; its content is not described in this chapter.
+:::
+
+### The voluntary third tier and the self-employed {#sec-ssc-voluntary}
+
+The third tier gathers provident funds and personal pension schemes, joined
+voluntarily. The Act encourages it through the income tax: contributions not exceeding 16.5% of
+the contributor's monthly income, paid by the worker, the employer or both, are deductible for
+each of them up to their respective contributions [@gh-act-766-2008, s. 112(2)]. A self-employed
+person, who has no employer to withhold the contribution, may also join the first tier
+voluntarily, at 13.5% of declared income [@gh-act-766-2008, s. 58].
+
+::: {.chronologie-repliable titre="Third tier and self-employed: deductions and withdrawals, Act 766 (2008)"}
+- **Employer's contributions to a provident fund** are deductible for the employer
+  [@gh-act-766-2008, s. 112(1)].
+- **Formal sector.** Contributions up to 16.5% of monthly income are deductible income for the
+  worker and the employer, each up to their own contributions [@gh-act-766-2008, s. 112(2)].
+- **Informal sector.** Up to 35% of declared income is deductible [@gh-act-766-2008, s. 112(3)].
+- **Withdrawals.** Withdrawals after retirement are exempt; in the formal sector, withdrawals made
+  before ten years of contributions and before retirement are taxable
+  [@gh-act-766-2008, s. 112(5)].
+- **Self-employed in the first tier.** Voluntary membership at 13.5% of declared income
+  [@gh-act-766-2008, s. 58].
+:::
+
+### Benefits {#sec-ssc-benefits}
+
+The first-tier contribution finances a basic pension whose rate depends on the length of
+contribution. The 2014 amendment reduced it: the basic rate went from "fifty per centum" to
+"thirty-seven and half per centum", the increase for each additional twelve months of
+contribution from 1.5% to 1.125%, and the maximum from 80% to 60% [@gh-act-766-2008, s. 77;
+@gh-act-883-2014, s. 5]. The rates of contribution were left unchanged by the same Act, so the
+amendment lowered the basic pension for a given length of contribution. The detailed conditions of
+entitlement fall outside the scope of this chapter, which deals with contributions.
+
+::: {.chronologie-repliable titre="Basic pension rate, Act 766 (2008) and Act 883 (2014)"}
+| Element | Act 766 (2008), s. 77 | Act 883 (2014), s. 5 |
+|---|---|---|
+| Basic pension rate | 50% | 37.5% |
+| Increase per additional 12 months | 1.5% | 1.125% |
+| Maximum | 80% | 60% |
+
+: Basic pension rate under the 2008 and 2014 texts {#tbl-ssc-pension}
+
+Source: [@gh-act-766-2008, s. 77(2)–(3)]; [@gh-act-883-2014, s. 5].
+:::
+
+## Revenue {#sec-ssc-revenue}
+
+The total of contributions collected each year, by the Trust for the first tier and by the
+trustees for the second, is not yet established in this chapter. Its weight cannot therefore be
+expressed as a share of public revenue or of GDP. The Ministry of Finance's fiscal data contain a
+related line, which measures only a part of the contribution and must be read with care.
+<!-- TODO (bibliographe) : clé des classeurs MoF Fiscal Data dans references.json du volume avant toute citation de la ligne « SSNIT Contribution to NHIL ». -->
+<!-- RECHERCHE R-GH-COT-06 : rapports annuels SSNIT/NPRA (cotisations encaissées) et sens de la ligne MoF (voir docs/notes/note-documentaire-cotisations.md, « Recherches infructueuses ») -->
+
+::: {.callout-note title="Limits of this series"}
+- The revenue tables of the Ministry of Finance's fiscal data include a line labelled "SSNIT
+  Contribution to NHIL". Going by its label, it records the share of the social security
+  contribution passed on for health insurance, not the 18.5% contribution; its correspondence with
+  the 2.5 points of section 63(4) of the Act is not established.
+- Despite its label, this line is not the National Health Insurance Levy charged on supplies of
+  goods and services, described in the [VAT volume](../vat/index.html#sec-vat-earmarks); the two
+  must not be added together.
+- The line is identified in the workbooks for 2019, 2020, 2021, 2024 and 2026; for the other years
+  its presence, possibly under another label, is not established, so it does not yet form a
+  continuous series.
+- The expenditure tables carry a separate "Social Security" line, which relates to the
+  government's own contributions as an employer; it is not analysed here.
+:::
+
+::: {.callout-note title="What is not yet established"}
+- The date on which the National Pensions Act, 2008 came into force: the Act contains no
+  commencement clause, and no commencement notice is identified.
+- Whether the ceiling set under section 63(3) applies to the 5.5% and 13% rates of section 3, and
+  so to the second tier, or only to the 13.5% remittance to the Trust.
+- The basis on which the worker's contribution is withheld before Pay-As-You-Earn: no section of
+  the Income Tax Act read here states it, which may be set by the Income Tax Regulations, 2016
+  (L.I. 2244) or by the Ghana Revenue Authority's guidance; the reading of section 4(2)(a)(vi)
+  remains to be confirmed.
+- The origin of the 2.5 points for health insurance before 2008, possibly under the National
+  Health Insurance Act, 2003 (Act 650), and any amendment of the 1991 Law between 1991 and 2008.
+- The contribution rates under the Social Security Act, 1965 and the Social Security Decree, 1972.
+- The ceilings and floors before 2022, and the 2025 notice itself.
+- What the Ministry of Finance line "SSNIT Contribution to NHIL" measures, and the amount of
+  contributions actually collected.
+- The number of workers and employers covered.
+:::
+<!-- RECHERCHE R-GH-COT-04 : section ou circulaire sur la retenue avant PAYE, L.I. 2244 (voir docs/notes/note-documentaire-cotisations.md, « Recherches infructueuses ») -->
+<!-- RECHERCHE R-GH-COT-05 : Act 650 (2003), origine des 2,5 points ; modifications de PNDCL 247 (voir docs/notes/note-documentaire-cotisations.md, « Recherches infructueuses ») -->

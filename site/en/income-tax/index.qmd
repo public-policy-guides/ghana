@@ -1,5 +1,9 @@
 <!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _income_tax.qmd. -->
 
+---
+title: "Personal income tax"
+---
+
 {{< include _income_tax.qmd >}}
 
 {{< include _gen/overview-adjacent.md >}}

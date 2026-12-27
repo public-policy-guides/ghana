@@ -1,0 +1,201 @@
+[
+  {
+    "id": "gh-act-766-2008",
+    "type": "legislation",
+    "title": "National Pensions Act, 2008 (Act 766)",
+    "publisher": "Parliament of Ghana / National Pensions Regulatory Authority",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          12,
+          4
+        ]
+      ]
+    },
+    "note": "Date of assent 4 December 2008 (PDF header). Ss. 3, 58-63, 89, 96, 104, 112, 211, 212(4).",
+    "URL": "https://npra.gov.gh/assets/documents/NPRA_2008_Act_766.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-act-883-2014",
+    "type": "legislation",
+    "title": "National Pensions (Amendment) Act, 2014 (Act 883)",
+    "publisher": "Parliament of Ghana / National Pensions Regulatory Authority",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Date of assent and Gazette notification 31 December 2014. Scanned print, read by OCR. Amends ss. 55, 60, 64, 77, 81, 83, 91, 94, 100, 108, 109, 120, 147; does not amend ss. 3 or 63.",
+    "URL": "https://npra.gov.gh/assets/documents/National_Pensions-Amendment_Act2014_Act-_.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-pndcl-247-1991",
+    "type": "legislation",
+    "title": "Social Security Law, 1991 (P.N.D.C.L. 247)",
+    "publisher": "Provisional National Defence Council / Social Security and National Insurance Trust (copy)",
+    "issued": {
+      "date-parts": [
+        [
+          1991,
+          1,
+          1
+        ]
+      ]
+    },
+    "note": "Section 22: worker 5 per cent, employer 12.5 per cent, self-employed 17.5 per cent. Date from the text ('Made this 1st day of January, 1991'); date of Gazette publication not checked.",
+    "URL": "https://www.ssnit.org.gh/wp-content/uploads/2024/05/Social-Security-Law-1991-PNDCL-247.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-ssnit-notice-mie-2023",
+    "type": "report",
+    "title": "Maximum and Minimum Insurable Earnings for 2023 (Public Notice)",
+    "publisher": "Social Security and National Insurance Trust",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          11
+        ]
+      ]
+    },
+    "URL": "https://www.ssnit.org.gh/wp-content/uploads/2023/08/SSNIT-Public-Notice110123-1-1-1.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "Social Security and National Insurance Trust"
+      }
+    ]
+  },
+  {
+    "id": "gh-ssnit-notice-mie-2024",
+    "type": "report",
+    "title": "Maximum and Minimum Insurable Earnings for 2024 (Public Notice)",
+    "publisher": "Social Security and National Insurance Trust",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          17
+        ]
+      ]
+    },
+    "URL": "https://www.ssnit.org.gh/wp-content/uploads/2025/01/Public-Notice-print.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "Social Security and National Insurance Trust"
+      }
+    ]
+  },
+  {
+    "id": "gh-ssnit-notice-mie-2026",
+    "type": "report",
+    "title": "Maximum and Minimum Insurable Earnings for 2026 (Public Notice)",
+    "publisher": "Social Security and National Insurance Trust",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          13
+        ]
+      ]
+    },
+    "note": "Page of the notice dated 14 January 2026 on ssnit.org.gh; PDF dated 13 January 2026.",
+    "URL": "https://www.ssnit.org.gh/wp-content/uploads/2026/01/Public-Notice-Min-Max-Insurable.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "Social Security and National Insurance Trust"
+      }
+    ]
+  },
+  {
+    "id": "gh-ssnit-history",
+    "type": "webpage",
+    "title": "History of SSNIT",
+    "publisher": "Social Security and National Insurance Trust",
+    "URL": "https://www.ssnit.org.gh/history-of-ssnit/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-income-tax-act-896-consolidated",
+    "type": "legislation",
+    "title": "Income Tax Act, 2015 (Act 896), as amended by Acts 902, 907, 915, 924, 941, 956, 967 and 973",
+    "publisher": "Parliament of Ghana",
+    "issued": {
+      "date-parts": [
+        [
+          2015
+        ]
+      ]
+    },
+    "note": "Consolidated text obtained from a Business Regulatory Reform secretariat mirror (brr.gov.gh); stops at Act 973, which it cites as the '(No. 2) Act, 2017' (Act 973 is in fact the Income Tax (Amendment) Act, 2018)."
+  }
+]
