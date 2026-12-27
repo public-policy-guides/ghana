@@ -636,6 +636,156 @@
     "note": "Archived 19 March 2015"
   },
   {
+    "id": "gh-mof-fiscal-data-2013",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2013 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          5,
+          2
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “2013 Prov Outturn” (provisional outturn, January–December 2013); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2013_Fiscal-Dta-Provisional.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2014",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2014 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          7,
+          28
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “2014 Prov Outturn” (provisional outturn, January–December 2014); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2014_PROVISIONAL%20FISCAL%20DATA_JAN-DEC.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2015",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2015 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          7,
+          25
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “2015 Prov Outturn” (provisional outturn, January–December 2015); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2015%20PROVISIONAL%20FISCAL%20DATA_JAN-DEC.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2016",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2016 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          1
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “2016 Prov Outturn” (provisional outturn, January–December 2016); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/PROVISIONAL%20FISCAL%20DATA%20JAN%20-%20DEC%202016.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2017",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2017 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          4,
+          16
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “2017 Prov Outturn” (provisional outturn, January–December 2017); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2017-Fiscal-Data-Jan-Dec.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    }
+  },
+  {
     "id": "gh-mof-fiscal-data-2018",
     "type": "dataset",
     "title": "Fiscal Data, January–December 2018 (Table 2: economic classification of central government revenue)",
