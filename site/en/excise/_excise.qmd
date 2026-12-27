@@ -3,8 +3,8 @@
 <!-- Matériau : docs/notes/note-documentaire-accises.md (son §10, contrôle juridique, prime sur les
 §2-4 et §8) ; plan : docs/notes/plan-accises.md. Barèmes relus sur les copies officielles (consolidé
 brr.gov.gh de l'Act 878 ; Gazette des Acts 1108, 1135, 1141, 1145).
-TODO (architecte) : dispositifs/excise.yml et registre des textes (ancres #r-…) non produits ; les
-dates de la prose seront liées au registre quand il existera (r. 18a). -->
+Dispositif : dispositifs/excise.yml (27/12). TODO : lier les dates de la prose aux ancres de registre
+#r-… (r. 18a). -->
 
 An [excise duty](#g-excise-duty) is a tax on a short list of goods, charged once, when the goods
 leave the factory or cross the border, whoever finally consumes them. In Ghana it is imposed by
