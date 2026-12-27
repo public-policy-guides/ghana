@@ -299,8 +299,11 @@ print(": VAT, NHIL and GETFund Levy receipts of central government, GH¢ billion
 - Each year is the provisional outturn printed in that year's workbook; later revisions are not
   carried back. The Ministry of Finance's annual report on tax revenue gives lower VAT figures:
   GH¢33.2 billion for 2024 and GH¢39.2 billion for 2025 [@gh-mof-tax-revenue-2025, pp. 29–31],
-  against GH¢33.7 billion and GH¢42.9 billion here. The gap is not yet explained (refunds,
-  coverage or closing date).
+  against GH¢33.7 billion and GH¢42.9 billion here. Its appendix uses the same 2025 budget
+  targets as the workbook, but different actual collections:
+  domestic VAT GH¢20.9 billion against GH¢23.7 billion, import VAT GH¢18.3 billion against
+  GH¢19.2 billion, total tax revenue GH¢181.7 billion against GH¢184.0 billion
+  [@gh-mof-tax-revenue-2025, Appendix Table 1]. The gap is not yet explained.
 - Until July 2018 the 2.5 points of the GETFund were part of the 15% VAT; the GETFund Levy line
   starts in August 2018 (@sec-vat-2018). The 2018 VAT figure therefore includes seven months of
   the GETFund share, and the 2018 levy only five months.
