@@ -262,6 +262,55 @@ fr.figure_escalier_csv(
     generated="{{< meta date >}}")
 ```
 
+## Revenue, 2018–2025 {#sec-vat-revenue}
+
+@tbl-vat-revenue gives the yield of VAT and of the two levies collected with it since 2018, as
+recorded in the Ministry of Finance's January–December fiscal data for each year
+[@gh-mof-fiscal-data-2018; @gh-mof-fiscal-data-2019; @gh-mof-fiscal-data-2020;
+@gh-mof-fiscal-data-2021; @gh-mof-fiscal-data-2022; @gh-mof-fiscal-data-2023;
+@gh-mof-fiscal-data-2024; @gh-mof-fiscal-data-2025], set against nominal GDP
+[@gh-gss-agdp-production]. VAT alone brought between 2.3% of GDP (2020) and 3.0% (2025), and
+between a fifth and a quarter of tax revenue. It reached 2.9% of GDP in 2023, the first year at
+the 15% rate. With the NHIL and the GETFund Levy, the three taxes rose from 3.5% of GDP in 2018 to
+4.4% in 2025, and from 29% to 34% of tax revenue.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = list(csv.DictReader(open(racine() / "data" / "revenue-yield.csv", encoding="utf-8")))
+def b(x): return f"{float(x) / 1000:.1f}"
+def pc(x, y): return f"{100 * float(x) / float(y):.1f}"
+print("| Year | VAT | of which domestic | of which imports | NHIL | GETFund Levy "
+      "| VAT, % of tax revenue | VAT, % of GDP | VAT and levies, % of GDP |")
+print("|---|--:|--:|--:|--:|--:|--:|--:|--:|")
+for r in rows:
+    tot = float(r["vat"]) + float(r["nhil"]) + float(r["getfund"])
+    print(f"| {r['annee']} | {b(r['vat'])} | {b(r['vat_domestic'])} | {b(r['vat_external'])} "
+          f"| {b(r['nhil'])} | {b(r['getfund'])} | {pc(r['vat'], r['tax_revenue'])} "
+          f"| {pc(r['vat'], r['gdp'])} | {pc(tot, r['gdp'])} |")
+print()
+print(": VAT, NHIL and GETFund Levy receipts of central government, GH¢ billion, "
+      "provisional outturn of each year {#tbl-vat-revenue}")
+```
+
+::: {.callout-note title="Limits of this series"}
+- Each year is the provisional outturn printed in that year's workbook; later revisions are not
+  carried back. The Ministry of Finance's annual report on tax revenue gives lower VAT figures:
+  GH¢33.2 billion for 2024 and GH¢39.2 billion for 2025 [@gh-mof-tax-revenue-2025, pp. 29–31],
+  against GH¢33.7 billion and GH¢42.9 billion here. The gap is not yet explained (refunds,
+  coverage or closing date).
+- Until July 2018 the 2.5 points of the GETFund were part of the 15% VAT; the GETFund Levy line
+  starts in August 2018 (@sec-vat-2018). The 2018 VAT figure therefore includes seven months of
+  the GETFund share, and the 2018 levy only five months.
+- VAT and the levies are shown gross; total tax revenue, the denominator of the share, is net of
+  tax refunds (GH¢8.8 billion in 2025). Imports are the workbooks' "External" line. The COVID-19
+  Health Levy (2021–2025), recorded on its own line, is not included.
+- GDP for 2024 is revised and for 2025 provisional [@gh-gss-agdp-production]. Years before
+  2018 are not covered here.
+:::
+
 **For 2027**, the Budget presented to Parliament on 12 November 2026 proposes no change to the VAT or to
 the levies. It records that Act 1151 has applied since the beginning of 2026 and announces
 compliance measures rather than new rates [@gh-budget-2027, paras. 646–652], along with
