@@ -1,0 +1,13 @@
+<!-- Généré par ppg-structure (volume_mono_chapitre: entree) — ne pas éditer ; le texte est dans _excise.qmd. -->
+
+---
+title: "Excise duties and product levies"
+---
+
+{{< include _excise.qmd >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
+```{=html}
+<style>#title-block-header { display: none; }</style>
+```

@@ -1,7 +1,66 @@
 {
  "format": 2,
- "n_pages": 11,
+ "n_pages": 14,
  "pages": {
+  "en/excise/_excise.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/excise/_glossaire.html": {
+   "empreinte": "3e7e68041125d05a3bef502f3c8ff620f32e5ac6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "44e77b4bf40209f4bac9cfcd5cf31ca1f6cd37e5",
+   "figures": 0,
+   "mots_prose": 847,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "Communications Service Tax",
+    "Energy Fund Levy",
+    "Energy sector levies",
+    "Energy Sector Shortfall and Debt Repayment Levy",
+    "Entered for home use",
+    "Ex-factory price",
+    "Excisable goods",
+    "Excise duty",
+    "Percentage use of local raw material",
+    "Plastic Waste Recycling Fund",
+    "Public Lighting Levy",
+    "Road Fund Levy",
+    "Specific duty",
+    "Warehouse"
+   ]
+  },
+  "en/excise/index.html": {
+   "empreinte": "2feb507289d6b83d90f934aa32c777688a8d1e29",
+   "empreinte_cellules": "5ba11fba2a62cde8236da843881c02718f06c1ee",
+   "empreinte_titres": "4708a3856f9a5b47e30aa2d779e859ce09a6f481",
+   "figures": 0,
+   "mots_prose": 5160,
+   "n_cellules": 390,
+   "titres": [
+    "Table of contents",
+    "Excise duties and product levies",
+    "1 Excise duties and product levies",
+    "1.1 Overview",
+    "1.2 2014: the Excise Duty Act",
+    "1.3 How the duty is computed",
+    "1.4 Amendments to the schedule, 2015–2023",
+    "1.5 The schedule since December 2023",
+    "1.6 Levies on petroleum products and electricity",
+    "1.6.1 The Energy Sector Levies Act, 2025",
+    "1.6.2 The petroleum tax",
+    "1.7 Communications Service Tax",
+    "1.8 Revenue, 2013–2025",
+    "1.9 Related topics"
+   ]
+  },
   "en/income-tax/_glossaire.html": {
    "empreinte": "cbd425d7927f014314799d6ff87bda35693dfcda",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -42,15 +101,16 @@
    ]
   },
   "en/index.html": {
-   "empreinte": "1aabbf0c7f8d46b8f0d9de860b01f4a403cb00f1",
+   "empreinte": "8403b856b469eb6ad07c9760c7b681f9b8652407",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "9b6d9277ae41de342a7f11f77882590446298717",
+   "empreinte_titres": "147dc737889e2775c73312401d1111fa5e11ad11",
    "figures": 0,
-   "mots_prose": 143,
+   "mots_prose": 197,
    "n_cellules": 0,
    "titres": [
     "Ghana policy guide",
     "Parts",
+    "III. Generation and allocation of primary income",
     "IV. Secondary distribution of income"
    ]
   },

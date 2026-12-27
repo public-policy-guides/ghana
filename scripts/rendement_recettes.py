@@ -1,4 +1,4 @@
-"""Rendement de la TVA, des prélèvements associés et de l'IR, 2013-2025.
+"""Rendement de la TVA, des prélèvements associés, de l'IR et des accises, 2013-2025.
 
 Lit, pour chaque année, la colonne « Prov. Outturn » (à défaut « Prov. Q1-Q4 ») du tableau 2
 (« Revenue ») du classeur Fiscal Data janvier-décembre du ministère des Finances, et le PIB nominal
@@ -38,6 +38,14 @@ LIGNES = {
     "TAXES ON INCOME & PROPERTY": "taxes_income_property",
     "TAXES ON DOMESTIC GOODS AND SERVICES": "taxes_domestic_goods_services",
     "TAXES ON INTERNATIONAL TRADE": "taxes_international_trade",
+    # accises et prélèvements sur produits (volume excise, GUI-51) ; « Excises » = Excise Duty +
+    # Petroleum Tax ; « ESLA Proceeds » est rangée par le MoF en « Other revenue », hors
+    # « TAX REVENUE » (ligne absente des classeurs 2013-2015)
+    "Excises": "excises",
+    "Excise Duty": "excise_duty",
+    "Petroleum Tax": "petroleum_tax",
+    "ESLA Proceeds": "esla",
+    "Communication Service Tax": "cst",
 }
 
 
@@ -116,7 +124,9 @@ def main() -> None:
     champs = ["annee", "tax_revenue", "tax_refunds", "vat", "vat_domestic", "vat_external", "nhil",
               "getfund", "import_exemptions", "personal", "paye", "self_employed",
               "taxes_income_property", "taxes_domestic_goods_services", "taxes_international_trade",
-              "gdp", "fichier", "paye_note"]
+              "gdp", "fichier", "paye_note",
+              # colonnes ajoutées en fin de fichier (GUI-51) : les colonnes antérieures ne bougent pas
+              "excises", "excise_duty", "petroleum_tax", "esla", "cst"]
     SORTIE.parent.mkdir(exist_ok=True)
     with open(SORTIE, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=champs, extrasaction="ignore")
