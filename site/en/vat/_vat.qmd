@@ -49,6 +49,45 @@ fiscal figures are central government receipts; each tax is shown gross, while t
 is net of tax refunds (GH¢8.8 billion in 2025).
 :::
 
+::: {.callout-note collapse="true" title="How the revenue series compare with other official sources"}
+The yields in this guide come from the Ministry of Finance workbooks
+[@gh-mof-fiscal-data-2024; @gh-mof-fiscal-data-2025]. Three other official publications give tax
+figures for 2024 or 2025: the IMF's 2026 Article IV report, whose Table 3b covers budgetary
+central government on a commitment basis [@imf-cr-26-212, Table 3b]; the Whole of Government
+Accounts for 2024 [@cagd-wga-2024, Statement of Comparison of Budget and Actual Amounts]; and the
+Ministry of Finance's annual report on the revenue collected by the Ghana Revenue Authority (GRA)
+[@gh-mof-tax-revenue-2025, p. 30 and Appendix Table 1]. None of them publishes a reconciliation
+table with the workbooks.
+
+| Line (workbook / other source) | Year | Workbook | Other source | Difference |
+|---|---|--:|--:|--:|
+| Taxes on income and property / IMF direct taxes | 2024 | 78,742.0 | 78,742 | none |
+| Taxes on income and property / IMF direct taxes | 2025 | 95,238.5 | 95,238 | none |
+| Taxes on international trade / IMF trade taxes | 2024 | 19,917.5 | 19,917 | none |
+| Taxes on international trade / IMF trade taxes | 2025 | 23,304.5 | 23,305 | none |
+| Taxes on domestic goods and services / IMF indirect taxes | 2024 | 60,499.2 | 57,424 | −3,075 |
+| Taxes on domestic goods and services / IMF indirect taxes | 2025 | 74,202.1 | 75,780 | +1,578 |
+| Taxes on income and property / direct taxes, Whole of Government Accounts | 2024 | 78,742.0 | 73,042.7 | −5,699.3 |
+| NHIL / Whole of Government Accounts | 2024 | 7,160.3 | 7,167.7 | +7.4 |
+| VAT and taxes on international trade / general taxes on goods and services and customs duties, Whole of Government Accounts | 2024 | 53,601.3 | 53,726.5 | +125.2 |
+| VAT / VAT collected by the GRA | 2024 | 33,683.8 | 33,220 | −464 |
+| VAT / VAT collected by the GRA | 2025 | 42,904.2 | 39,155 | −3,749 |
+
+: Tax revenue in the Ministry of Finance workbooks and in other official sources, GH¢ million {#tbl-vat-cross-check}
+
+The difference is the other source minus the workbook; the IMF figures for 2025 are preliminary.
+Taxes on income and property and taxes on international trade match the IMF figures to the
+million in both years. The IMF has no VAT line, and its indirect taxes differ from the workbook's
+taxes on domestic goods and services; the gap is not explained. The IMF total for taxes is the
+sum of its three lines; the workbook deducts tax refunds from its total, the IMF does not. The
+Whole of Government Accounts have no VAT line either. Their direct taxes are 7% below the
+workbook's taxes on income and property, their NHIL differs by 0.1%, and the sum of their general
+taxes on goods and services and customs duties by 0.2%; none of these gaps is explained. The GRA
+figure for 2025 is the sum of domestic VAT (GH¢20,898 million) and import VAT (GH¢18,257
+million); the gap with the workbook is not explained either (see @tbl-vat-revenue and the limits
+that follow it).
+:::
+
 ## Before 2013: two earmarked shares {#sec-vat-earmarks}
 
 The Ghana Education Trust Fund Act, 2000 (Act 581), gazetted on 1 September 2000, gave the Fund
@@ -303,7 +342,7 @@ print(": VAT, NHIL and GETFund Levy receipts of central government, GH¢ billion
 ::: {.callout-note title="Limits of this series"}
 - Each year is the provisional outturn printed in that year's workbook; later revisions are not
   carried back. The Ministry of Finance's annual report on tax revenue gives lower VAT figures:
-  GH¢33.2 billion for 2024 and GH¢39.2 billion for 2025 [@gh-mof-tax-revenue-2025, pp. 29–31],
+  GH¢33.2 billion for 2024 and GH¢39.2 billion for 2025 [@gh-mof-tax-revenue-2025, pp. 30–31],
   against GH¢33.7 billion and GH¢42.9 billion here. Its appendix uses the same 2025 budget
   targets as the workbook, but different actual collections:
   domestic VAT GH¢20.9 billion against GH¢23.7 billion, import VAT GH¢18.3 billion against

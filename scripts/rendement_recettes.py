@@ -34,6 +34,10 @@ LIGNES = {
     "Tax Refunds": "tax_refunds",
     # 2013-2015 : ligne comptée dans « TAX REVENUE » (taxes on international trade)
     "Import Exemptions": "import_exemptions",
+    # agrégats du tableau, pour le recoupement avec le FMI (tests/test_recoupements.py)
+    "TAXES ON INCOME & PROPERTY": "taxes_income_property",
+    "TAXES ON DOMESTIC GOODS AND SERVICES": "taxes_domestic_goods_services",
+    "TAXES ON INTERNATIONAL TRADE": "taxes_international_trade",
 }
 
 
@@ -110,7 +114,9 @@ def main() -> None:
         d["gdp"] = gdp.get(an)
         rangs.append(d)
     champs = ["annee", "tax_revenue", "tax_refunds", "vat", "vat_domestic", "vat_external", "nhil",
-              "getfund", "import_exemptions", "personal", "paye", "self_employed", "gdp", "fichier", "paye_note"]
+              "getfund", "import_exemptions", "personal", "paye", "self_employed",
+              "taxes_income_property", "taxes_domestic_goods_services", "taxes_international_trade",
+              "gdp", "fichier", "paye_note"]
     SORTIE.parent.mkdir(exist_ok=True)
     with open(SORTIE, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=champs, extrasaction="ignore")

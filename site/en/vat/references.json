@@ -1021,5 +1021,64 @@
         ]
       ]
     }
+  },
+  {
+    "id": "imf-cr-26-212",
+    "type": "report",
+    "title": "Ghana: 2026 Article IV Consultation and Sixth Review under the Arrangement under the Extended Credit Facility",
+    "author": [
+      {
+        "literal": "International Monetary Fund"
+      }
+    ],
+    "collection-title": "IMF Country Report",
+    "number": "26/212",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "note": "Table 3b: summary of budgetary central government operations (GFS 2001, commitment basis, GH¢ millions).",
+    "URL": "https://www.imf.org/-/media/files/publications/cr/2026/english/1ghaea2026001.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cagd-wga-2024",
+    "type": "report",
+    "title": "Whole of Government Accounts: Annual Report for the year ended 31 December 2024",
+    "author": [
+      {
+        "literal": "Controller and Accountant-General's Department, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "note": "Statement of Comparison of Budget and Actual Amounts.",
+    "URL": "https://www.cagd.gov.gh/download/whole-of-government-accounts-annual-report-31-dec-2024/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    }
   }
 ]

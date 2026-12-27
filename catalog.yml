@@ -1,0 +1,142 @@
+# Catalogue des séries du Ghana (convention du socle : docs/conventions/catalogue-et-series.md).
+# Pour l'instant, les seules séries en cache (data/seriescache/) : agrégats du MoF comparés aux autres
+# sources officielles et relevés documentaires de contrôle (data/releves/). GUI-50, 28/12/2026.
+#
+# Recoupements bloquants (`controle_de`, contrôle `cross-checks` de ppg-verify-all) : seulement les
+# concordances exactes. Tolérance = arrondi : le FMI imprime au million (demi-unité 0,5 M), le CSV du MoF au
+# dixième (0,05 M), soit 0,55 M rapporté à la plus petite valeur comparée de la série.
+# Les écarts non expliqués (impôts indirects du FMI, WGA, rapport annuel du MoF) ne sont PAS déclarés
+# bloquants : ils sont figés, valeur par valeur, par tests/test_recoupements.py et dits dans les caveats.
+
+# --- Séries du MoF (classeurs Fiscal Data, scripts/rendement_recettes.py -> scripts/cache_recettes_mof.py)
+- id: gh-mof-impots-directs
+  titre: Impôts sur le revenu et le patrimoine (MoF, Fiscal Data)
+  unite: millions de GH¢
+  perimetre: administration centrale, recettes (classeurs Fiscal Data, exécution provisoire de chaque année)
+  frequence: annuelle
+  sources: [MoF, Fiscal Data 2013-2025, feuille Revenue, ligne « TAXES ON INCOME & PROPERTY »]
+  caveats:
+    - Série comparée par les contrôles de recoupement (gh-fmi-impots-directs).
+- id: gh-mof-biens-services
+  titre: Impôts sur les biens et services intérieurs (MoF, Fiscal Data)
+  unite: millions de GH¢
+  perimetre: administration centrale, recettes (classeurs Fiscal Data, exécution provisoire de chaque année)
+  frequence: annuelle
+  sources: [MoF, Fiscal Data 2013-2025, feuille Revenue, ligne « TAXES ON DOMESTIC GOODS AND SERVICES »]
+  caveats:
+    - Série comparée par les contrôles de recoupement (gh-fmi-impots-indirects, écart non expliqué).
+- id: gh-mof-taxes-echanges
+  titre: Taxes sur le commerce extérieur (MoF, Fiscal Data)
+  unite: millions de GH¢
+  perimetre: administration centrale, recettes (classeurs Fiscal Data, exécution provisoire de chaque année)
+  frequence: annuelle
+  sources: [MoF, Fiscal Data 2013-2025, feuille Revenue, ligne « TAXES ON INTERNATIONAL TRADE »]
+  caveats:
+    - Série comparée par les contrôles de recoupement (gh-fmi-taxes-echanges).
+- id: gh-mof-tva
+  titre: TVA (MoF, Fiscal Data)
+  unite: millions de GH¢
+  perimetre: administration centrale, recettes brutes des remboursements (classeurs Fiscal Data)
+  frequence: annuelle
+  sources: [MoF, Fiscal Data 2013-2025, feuille Revenue, ligne « VAT »]
+  caveats:
+    - Série comparée par les contrôles de recoupement (gh-gra-tva, écart non expliqué).
+- id: gh-mof-nhil
+  titre: NHIL (MoF, Fiscal Data)
+  unite: millions de GH¢
+  perimetre: administration centrale, recettes (classeurs Fiscal Data)
+  frequence: annuelle
+  sources: [MoF, Fiscal Data 2013-2025, feuille Revenue, ligne « National Health Insurance Levy (NHIL) »]
+  caveats:
+    - Série comparée par les contrôles de recoupement (gh-wga-nhil, écart non expliqué).
+
+# --- FMI, Country Report No. 26/212, tableau 3b (relevés)
+- id: gh-fmi-impots-directs
+  titre: Impôts directs (FMI, tableau 3b), série de contrôle
+  unite: millions de GH¢
+  perimetre: administration centrale budgétaire, GFSM 2001, base engagements
+  frequence: annuelle
+  cle: imf-cr-26-212, Table 3b
+  controle_de: gh-mof-impots-directs
+  tolerance: 0.001     # 0,55 M / 78 742 M = 0,0007 % : arrondi seul
+  caveats:
+    - Concordance au million en 2024 et 2025 (tableau 3b, p. PDF 53).
+- id: gh-fmi-taxes-echanges
+  titre: Taxes sur le commerce extérieur (FMI, tableau 3b), série de contrôle
+  unite: millions de GH¢
+  perimetre: administration centrale budgétaire, GFSM 2001, base engagements
+  frequence: annuelle
+  cle: imf-cr-26-212, Table 3b
+  controle_de: gh-mof-taxes-echanges
+  tolerance: 0.003     # 0,55 M / 19 917,5 M = 0,0028 % : arrondi seul
+  caveats:
+    - Concordance au million en 2024 et 2025 (tableau 3b, p. PDF 53).
+- id: gh-fmi-impots-indirects
+  titre: Impôts indirects (FMI, tableau 3b), série de contrôle non bloquante
+  unite: millions de GH¢
+  perimetre: administration centrale budgétaire, GFSM 2001, base engagements
+  frequence: annuelle
+  cle: imf-cr-26-212, Table 3b
+  caveats:
+    - >-
+      Écart non expliqué avec gh-mof-biens-services : −3 075 M en 2024, +1 578 M en 2025 (aucune table de
+      passage publiée) ; figé par tests/test_recoupements.py, pas de controle_de.
+- id: gh-fmi-impots-total
+  titre: Recettes fiscales (FMI, tableau 3b), série de contrôle non bloquante
+  unite: millions de GH¢
+  perimetre: administration centrale budgétaire, GFSM 2001, base engagements ; brut des remboursements
+  frequence: annuelle
+  cle: imf-cr-26-212, Table 3b
+  caveats:
+    - >-
+      Somme des impôts directs, indirects et sur le commerce extérieur ; le MoF déduit les remboursements
+      (« Tax Refunds ») de son total. L'écart avec le total brut du MoF est celui des impôts indirects.
+
+# --- CAGD, Whole of Government Accounts 2024, Statement of Comparison of Budget and Actual Amounts (relevés)
+- id: gh-wga-impots-directs
+  titre: Impôts directs, total (WGA 2024), série de contrôle non bloquante
+  unite: millions de GH¢
+  perimetre: comptes consolidés de l'État (Whole of Government), réalisé
+  frequence: annuelle
+  cle: cagd-wga-2024, Statement of Comparison of Budget and Actual Amounts
+  caveats:
+    - Écart non expliqué avec gh-mof-impots-directs (−5 699 M en 2024) ; figé par tests/test_recoupements.py.
+- id: gh-wga-taxes-generales-biens-services
+  titre: Taxes générales sur les biens et services (WGA 2024), série de contrôle non bloquante
+  unite: millions de GH¢
+  perimetre: comptes consolidés de l'État (Whole of Government), réalisé
+  frequence: annuelle
+  cle: cagd-wga-2024, Statement of Comparison of Budget and Actual Amounts
+  caveats:
+    - >-
+      Pas de ligne TVA : avec gh-wga-droits-douane, 53 726 M contre TVA + droits d'importation du MoF
+      53 601 M en 2024 (+0,23 %) ; écart non expliqué, figé par tests/test_recoupements.py.
+- id: gh-wga-droits-douane
+  titre: Droits de douane et autres droits à l'importation (WGA 2024), série de contrôle non bloquante
+  unite: millions de GH¢
+  perimetre: comptes consolidés de l'État (Whole of Government), réalisé
+  frequence: annuelle
+  cle: cagd-wga-2024, Statement of Comparison of Budget and Actual Amounts
+  caveats:
+    - Voir gh-wga-taxes-generales-biens-services.
+- id: gh-wga-nhil
+  titre: NHIL (WGA 2024), série de contrôle non bloquante
+  unite: millions de GH¢
+  perimetre: comptes consolidés de l'État (Whole of Government), réalisé
+  frequence: annuelle
+  cle: cagd-wga-2024, Statement of Comparison of Budget and Actual Amounts
+  caveats:
+    - Écart non expliqué avec gh-mof-nhil (+7,4 M en 2024, 0,1 %) ; figé par tests/test_recoupements.py.
+
+# --- MoF, 2025 Annual Tax Revenue Performance Report (données de la GRA, relevé)
+- id: gh-gra-tva
+  titre: TVA collectée par la GRA (rapport annuel du MoF), série de contrôle non bloquante
+  unite: millions de GH¢
+  perimetre: recettes collectées par la Ghana Revenue Authority ; le rapport ne dit ni brut ni net
+  frequence: annuelle
+  cle: gh-mof-tax-revenue-2025
+  caveats:
+    - >-
+      Écart non expliqué avec gh-mof-tva : −464 M en 2024 (−1,4 %), −3 749 M en 2025 (−8,7 %) ; aucune table
+      de passage ; deux comptages probables, indécidable sur les documents publiés. Figé par
+      tests/test_recoupements.py.

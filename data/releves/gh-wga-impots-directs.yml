@@ -1,0 +1,15 @@
+serie: gh-wga-impots-directs
+titre: Impôts directs, total (WGA 2024)
+unite: millions de GH¢
+perimetre: comptes consolidés de l'État (Whole of Government), réalisé 2024 (CAGD)
+valeurs:
+- periode: '2024'
+  valeur: 73042.7
+  document: CAGD, Whole of Government Accounts 2024
+  cle: cagd-whole-of-government-accounts-2024
+  page: 58
+  tableau: Statement of Comparison of Budget and Actual Amounts
+  lecture: couche_texte
+  releve_le: '2026-12-28'
+  note: 'ligne « Total (DIRECT TAX) »  colonne 2024 Actual : 73 042 739 071 GH¢  converti en millions (arrondi à
+    0 1)'
