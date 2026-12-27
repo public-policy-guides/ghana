@@ -23,12 +23,12 @@
    "titres": []
   },
   "en/income-tax/index.html": {
-   "empreinte": "049ee22dca56e904e0be7f77bd5a3d6f0c8a9164",
-   "empreinte_cellules": "d52b86b2f68a9f5703fafd1fd350f6ea37c43aae",
-   "empreinte_titres": "0f2172a99c93f86947bd30a81dffa2093ac81c87",
+   "empreinte": "799855f58e2b7b265da0ee1de95d4a7978c0d063",
+   "empreinte_cellules": "76696dcd65d655abe88ab8ea1ce7166c6b8b2753",
+   "empreinte_titres": "896b662abfb5bc1a3aebab302c961fb2ecebab83",
    "figures": 0,
-   "mots_prose": 2104,
-   "n_cellules": 215,
+   "mots_prose": 2194,
+   "n_cellules": 245,
    "titres": [
     "Table of contents",
     "Personal income tax",
@@ -37,7 +37,7 @@
     "1.2 2015–2018: Act 896 and its five bands",
     "1.3 2018–2023: a top band above GH¢120,000, then GH¢240,000",
     "1.4 Since 2023: a 35% band above GH¢600,000",
-    "1.5 Revenue, 2018–2025",
+    "1.5 Revenue, 2013–2025",
     "1.6 Related topics"
    ]
   },
@@ -74,12 +74,12 @@
    "titres": []
   },
   "en/vat/index.html": {
-   "empreinte": "1c3e8a576001e04d0559c11d877e73e5a54653da",
-   "empreinte_cellules": "2bcaf064adc29780ae84cd857a6b6ed7936e9ece",
-   "empreinte_titres": "172a31c7de644a9604cc7c2f02b0cb89d66034a7",
+   "empreinte": "5bd1f55d859e7ecc2a6ce4c473d2c064bf5de02b",
+   "empreinte_cellules": "e81e070868d42d69d119ee9f50dd95f6c7d696dc",
+   "empreinte_titres": "e0a311e9a148b547d92396ab241c7622979699d9",
    "figures": 0,
-   "mots_prose": 3645,
-   "n_cellules": 219,
+   "mots_prose": 3778,
+   "n_cellules": 264,
    "titres": [
     "Table of contents",
     "Value added tax",
@@ -92,7 +92,7 @@
     "1.6 2021–2023: a new levy and narrower schemes",
     "1.7 2025–2026: a new VAT Act and its first amendment",
     "1.8 The combined rate, 2013–2026",
-    "1.9 Revenue, 2018–2025",
+    "1.9 Revenue, 2013–2025",
     "1.10 Related topics"
    ]
   },

@@ -262,17 +262,20 @@ fr.figure_escalier_csv(
     generated="{{< meta date >}}")
 ```
 
-## Revenue, 2018–2025 {#sec-vat-revenue}
+## Revenue, 2013–2025 {#sec-vat-revenue}
 
-@tbl-vat-revenue gives the yield of VAT and of the two levies collected with it since 2018, as
+@tbl-vat-revenue gives the yield of VAT and of the levies collected with it since 2013, as
 recorded in the Ministry of Finance's January–December fiscal data for each year
-[@gh-mof-fiscal-data-2018; @gh-mof-fiscal-data-2019; @gh-mof-fiscal-data-2020;
-@gh-mof-fiscal-data-2021; @gh-mof-fiscal-data-2022; @gh-mof-fiscal-data-2023;
-@gh-mof-fiscal-data-2024; @gh-mof-fiscal-data-2025], set against nominal GDP
-[@gh-gss-agdp-production]. VAT alone brought between 2.3% of GDP (2020) and 3.0% (2025), and
-between a fifth and a quarter of tax revenue. It reached 2.9% of GDP in 2023, the first year at
-the 15% rate. With the NHIL and the GETFund Levy, the three taxes rose from 3.5% of GDP in 2018 to
-4.4% in 2025, and from 29% to 34% of tax revenue.
+[@gh-mof-fiscal-data-2013; @gh-mof-fiscal-data-2014; @gh-mof-fiscal-data-2015;
+@gh-mof-fiscal-data-2016; @gh-mof-fiscal-data-2017; @gh-mof-fiscal-data-2018;
+@gh-mof-fiscal-data-2019; @gh-mof-fiscal-data-2020; @gh-mof-fiscal-data-2021;
+@gh-mof-fiscal-data-2022; @gh-mof-fiscal-data-2023; @gh-mof-fiscal-data-2024;
+@gh-mof-fiscal-data-2025], set against nominal GDP [@gh-gss-agdp-production]. Taken together,
+VAT and its levies rose from 3.2% of GDP in 2013 to 4.0% in 2015, the first full year under
+Act 870, fell back to 3.5% in 2018, the year the GETFund share left the VAT, and reached 4.4% in
+2025. VAT alone, which until July 2018 included the GETFund's 2.5 points, brought between 2.3% of
+GDP (2020) and 3.4% (2015). Since 2018 it has brought between a fifth and a quarter of tax
+revenue, and 2.9% of GDP in 2023, the first year back at the 15% rate.
 
 ```{python}
 #| echo: false
@@ -286,9 +289,11 @@ print("| Year | VAT | of which domestic | of which imports | NHIL | GETFund Levy
       "| VAT, % of tax revenue | VAT, % of GDP | VAT and levies, % of GDP |")
 print("|---|--:|--:|--:|--:|--:|--:|--:|--:|")
 for r in rows:
-    tot = float(r["vat"]) + float(r["nhil"]) + float(r["getfund"])
+    # avant août 2018, la part du GETFund est dans la TVA : pas de ligne propre
+    gf = b(r["getfund"]) if r["getfund"] else "in VAT"
+    tot = float(r["vat"]) + float(r["nhil"]) + float(r["getfund"] or 0)
     print(f"| {r['annee']} | {b(r['vat'])} | {b(r['vat_domestic'])} | {b(r['vat_external'])} "
-          f"| {b(r['nhil'])} | {b(r['getfund'])} | {pc(r['vat'], r['tax_revenue'])} "
+          f"| {b(r['nhil'])} | {gf} | {pc(r['vat'], r['tax_revenue'])} "
           f"| {pc(r['vat'], r['gdp'])} | {pc(tot, r['gdp'])} |")
 print()
 print(": VAT, NHIL and GETFund Levy receipts of central government, GH¢ billion, "
@@ -305,13 +310,19 @@ print(": VAT, NHIL and GETFund Levy receipts of central government, GH¢ billion
   GH¢19.2 billion, total tax revenue GH¢181.7 billion against GH¢184.0 billion
   [@gh-mof-tax-revenue-2025, Appendix Table 1]. The gap is not yet explained.
 - Until July 2018 the 2.5 points of the GETFund were part of the 15% VAT; the GETFund Levy line
-  starts in August 2018 (@sec-vat-2018). The 2018 VAT figure therefore includes seven months of
-  the GETFund share, and the 2018 levy only five months.
+  starts in August 2018 (@sec-vat-2018). The VAT figures for 2013–2017 therefore include the
+  GETFund share, the 2018 figure seven months of it, and the 2018 levy only five months.
+- The 2013 workbook covers the last year before Act 870, under Act 546, whose rate this guide does
+  not document.
 - VAT and the levies are shown gross; total tax revenue, the denominator of the share, is net of
-  tax refunds (GH¢8.8 billion in 2025). Imports are the workbooks' "External" line. The COVID-19
+  tax refunds (GH¢8.8 billion in 2025) from 2018 only: the 2013–2017 workbooks print no refund
+  line. In 2013–2015 it also counts the workbooks' "Import Exemptions" line, under taxes on
+  international trade (GH¢0.8 billion in 2013, GH¢1.2 billion in 2014, GH¢2.1 billion in 2015),
+  which disappears from 2016. The shares before and after 2018 are therefore not strictly
+  comparable. Imports are the workbooks' "External" line. The COVID-19
   Health Levy (2021–2025), recorded on its own line, is not included.
 - GDP for 2024 is revised and for 2025 provisional [@gh-gss-agdp-production]. Years before
-  2018 are not covered here.
+  2013 are not covered here.
 :::
 
 **For 2027**, the Budget presented to Parliament on 12 November 2026 proposes no change to the VAT or to

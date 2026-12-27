@@ -172,16 +172,18 @@ commencement clause, so it took effect on its Gazette notification, 26 August 20
 notice applies the schedule from 1 September 2026 and gives the monthly equivalent used for PAYE
 (first GH¢588 at 0%, up to GH¢50,000 a month at 35%) [@gh-act-1178-2026-gra-notice].
 
-## Revenue, 2018–2025 {#sec-pit-revenue}
+## Revenue, 2013–2025 {#sec-pit-revenue}
 
-@tbl-pit-revenue gives the yield of the personal income tax since 2018, as recorded in the
-Ministry of Finance's January–December fiscal data for each year [@gh-mof-fiscal-data-2018;
-@gh-mof-fiscal-data-2019; @gh-mof-fiscal-data-2020; @gh-mof-fiscal-data-2021;
-@gh-mof-fiscal-data-2022; @gh-mof-fiscal-data-2023; @gh-mof-fiscal-data-2024;
-@gh-mof-fiscal-data-2025], set against nominal GDP [@gh-gss-agdp-production]. PAYE, withheld
-on employment income, makes up about 94% of it. The tax brought about 2% of GDP each
-year (between 1.9% and 2.2%), but its share of tax revenue fell from 17–18% in 2018–2021 to 14.6%
-in 2025.
+@tbl-pit-revenue gives the yield of the personal income tax since 2013, as recorded in the
+Ministry of Finance's January–December fiscal data for each year [@gh-mof-fiscal-data-2013;
+@gh-mof-fiscal-data-2014; @gh-mof-fiscal-data-2015; @gh-mof-fiscal-data-2016;
+@gh-mof-fiscal-data-2017; @gh-mof-fiscal-data-2018; @gh-mof-fiscal-data-2019;
+@gh-mof-fiscal-data-2020; @gh-mof-fiscal-data-2021; @gh-mof-fiscal-data-2022;
+@gh-mof-fiscal-data-2023; @gh-mof-fiscal-data-2024; @gh-mof-fiscal-data-2025], set against
+nominal GDP [@gh-gss-agdp-production]. PAYE, withheld on employment income, makes up 93–95% of
+it. The tax brought about 2% of GDP each year (between 1.7% in 2016 and 2.2% in 2018–2019).
+Its share of tax revenue moved between 14% and 18%: 17.8% in 2013, 14.4% in 2016, 17–18% in
+2018–2021, then down to 14.6% in 2025.
 
 ```{python}
 #| echo: false
@@ -210,8 +212,12 @@ print(": Personal income tax receipts of central government, GH¢ billion, "
 - Until 2021 the workbooks show PAYE (line "Personal") and the self-employed on two lines of the
   same rank; from 2022 "Personal" is their total, with PAYE beneath it. The total here is the sum
   of the two in every year.
-- PAYE and the tax on the self-employed are shown gross, while total tax revenue, the denominator of the share, is net of tax
-  refunds. GDP for 2024 is revised and for 2025 provisional [@gh-gss-agdp-production].
+- PAYE and the tax on the self-employed are shown gross, while total tax revenue, the denominator
+  of the share, is net of tax refunds from 2018 only: the 2013–2017 workbooks print no refund
+  line. In 2013–2015 it also counts the workbooks' "Import Exemptions" line (GH¢0.8 billion to
+  GH¢2.1 billion), which disappears from 2016. The shares before and after 2018 are therefore not
+  strictly comparable. GDP for 2024 is revised and for 2025 provisional
+  [@gh-gss-agdp-production]. Years before 2013 are not covered here.
 :::
 
 **For 2027**, the Budget presented to Parliament on 12 November 2026 changes no rate and no band:
