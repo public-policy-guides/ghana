@@ -172,6 +172,45 @@ commencement clause, so it took effect on its Gazette notification, 26 August 20
 notice applies the schedule from 1 September 2026 and gives the monthly equivalent used for PAYE
 (first GH¢588 at 0%, up to GH¢50,000 a month at 35%) [@gh-act-1178-2026-gra-notice].
 
+## Revenue, 2018–2025 {#sec-pit-revenue}
+
+@tbl-pit-revenue gives the yield of the personal income tax since 2018, as recorded in the
+Ministry of Finance's January–December fiscal data for each year [@gh-mof-fiscal-data-2018;
+@gh-mof-fiscal-data-2019; @gh-mof-fiscal-data-2020; @gh-mof-fiscal-data-2021;
+@gh-mof-fiscal-data-2022; @gh-mof-fiscal-data-2023; @gh-mof-fiscal-data-2024;
+@gh-mof-fiscal-data-2025], set against nominal GDP [@gh-gss-agdp-production]. PAYE, withheld
+on employment income, makes up about 94% of it. The tax brought about 2% of GDP each
+year (between 1.9% and 2.2%), but its share of tax revenue fell from 17–18% in 2018–2021 to 14.6%
+in 2025.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = list(csv.DictReader(open(racine() / "data" / "revenue-yield.csv", encoding="utf-8")))
+def b(x): return f"{float(x) / 1000:.1f}"
+def pc(x, y): return f"{100 * float(x) / float(y):.1f}"
+print("| Year | PAYE | Self-employed | Total | % of tax revenue | % of GDP |")
+print("|---|--:|--:|--:|--:|--:|")
+for r in rows:
+    print(f"| {r['annee']} | {b(r['paye'])} | {b(r['self_employed'])} | {b(r['personal'])} "
+          f"| {pc(r['personal'], r['tax_revenue'])} | {pc(r['personal'], r['gdp'])} |")
+print()
+print(": Personal income tax receipts of central government, GH¢ billion, "
+      "provisional outturn of each year {#tbl-pit-revenue}")
+```
+
+::: {.callout-note title="Limits of this series"}
+- Each year is the provisional outturn printed in that year's workbook; later revisions are not
+  carried back.
+- Until 2021 the workbooks show PAYE (line "Personal") and the self-employed on two lines of the
+  same rank; from 2022 "Personal" is their total, with PAYE beneath it. The total here is the sum
+  of the two in every year.
+- PAYE and the tax on the self-employed are shown gross, while total tax revenue, the denominator of the share, is net of tax
+  refunds. GDP for 2024 is revised and for 2025 provisional [@gh-gss-agdp-production].
+:::
+
 **For 2027**, the Budget presented to Parliament on 12 November 2026 changes no rate and no band:
 the Act 1178 schedule is the one in force on 1 January 2027. The Budget reports that a
 comprehensive review of Act 896 has been completed and that drafting instructions for a new Income

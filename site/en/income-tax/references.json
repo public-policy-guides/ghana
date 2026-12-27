@@ -510,5 +510,242 @@
         ]
       ]
     }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2018",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2018 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          3,
+          1
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “Prov. Outturn” (provisional outturn, January–December 2018); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2018-Fiscal-Data-Jan-Dec.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2019",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2019 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          5,
+          26
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “Prov. Outturn” (“Prov. Q1-Q4”) (provisional outturn, January–December 2019); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2019-Fiscal-Data-Jan-Dec.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2020",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2020 (Table 2: economic classification of central government revenue), version 3",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8,
+          5
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “Prov. Outturn” (provisional outturn, January–December 2020); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2020-Fiscal-Data-Jan-Dec_v3.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2021",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2021 (Table 2: economic classification of central government revenue), version 2",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          4,
+          22
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “Prov. Outturn” (provisional outturn, January–December 2021); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2021-Fiscal-Data-Jan-Dec_v2.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2022",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2022 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          8,
+          18
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “Prov. Outturn” (provisional outturn, January–December 2022); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2022-Fiscal-Data-Jan-Dec.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2023",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2023 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          2
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “Prov. Outturn” (provisional outturn, January–December 2023); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2023-Fiscal-Data-Jan-Dec.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-fiscal-data-2024",
+    "type": "dataset",
+    "title": "Fiscal Data, January–December 2024 (Table 2: economic classification of central government revenue)",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          29
+        ]
+      ]
+    },
+    "note": "Excel workbook, sheet “Revenue”, column “Prov. Outturn” (provisional outturn, January–December 2024); date printed in the workbook. Central government, Ghana cedis.",
+    "URL": "https://www.mofep.gov.gh/sites/default/files/fiscal-data/2024-Fiscal-Data-Jan-Dec.xlsx",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-mof-tax-revenue-2025",
+    "type": "report",
+    "title": "Annual Tax Revenue Performance Report: 2025",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://www.mofep.gov.gh/sites/default/files/reports/revenue/2025%20Annual%20Tax%20Revenue%20Performance%20Report.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    }
   }
 ]
