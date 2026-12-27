@@ -1,144 +1,152 @@
 # Glossaire du recueil (socle.glossaire) : source des annexes `_glossaire.qmd` et des infobulles.
-# Entrées du volume social-contributions (GUI-49, passe 1 : termes). Clés `gh-act-766-2008`,
-# `gh-act-883-2014`, `gh-pndcl-247-1991`, `gh-ssnit-notice-mie-2026` : références candidates de
-# docs/notes/note-documentaire-cotisations.md §7, pas encore dans un references.json.
+# Entrées du volume social-contributions (GUI-49, passe 2 : définitions). Édition anglaise seule ;
+# les termes sont ceux du texte ghanéen (Act 766, tel que modifié par Act 883, qui ne touche pas
+# aux ss. 3 et 63 ; avis SSNIT). Les clés citées figurent dans
+# site/en/social-contributions/references.json. Entrées en `valide` : terme et définition lus
+# sur le texte officiel.
 entries:
 - id: three-tier-pension-scheme
   acronyme: null
-  statut: provisoire
-  source_definition: {ref: gh-act-766-2008, locator: "ss. 1, 3, 211"}
+  statut: valide
+  source_definition: {ref: gh-act-766-2008, locator: "s. 1"}
   references: []
   voir_aussi: [first-tier, second-tier, third-tier, npra]
   en:
-    terme: Contributory Three-Tier Pension Scheme
+    terme: Contributory three-tier pension scheme
     definition: >
-      The pension system established by the National Pensions Act, 2008 (Act 766): a mandatory
-      basic national social security scheme, a mandatory occupational pension scheme and
-      voluntary provident fund and personal pension schemes.
+      The pension system established by the National Pensions Act, 2008 (Act 766), made up of a
+      mandatory basic national social security scheme, a mandatory occupational pension scheme
+      and voluntary provident fund and personal pension schemes.
     synonymes: []
 - id: first-tier
   acronyme: null
-  statut: provisoire
-  source_definition: {ref: gh-act-766-2008, locator: "s. 3(3)(a), s. 63"}
-  source_traduction: {ref: gh-act-766-2008}
+  statut: valide
+  source_definition: {ref: gh-act-766-2008, locator: "ss. 1(a), 3(3)(a), 63(1), 63(4)"}
   references: [gh-pndcl-247-1991]
   voir_aussi: [ssnit, second-tier, minimum-contribution, maximum-insurable-earnings]
   en:
-    terme: Basic national social security scheme (first tier)
+    terme: First tier mandatory basic national social security scheme
     definition: >
-      The mandatory first tier of the pension scheme, managed by SSNIT, to which the worker and
-      the employer contribute 13.5 per cent of the worker's salary, of which 2.5 percentage
-      points are transferred to the National Health Insurance Fund.
-    synonymes: [first tier]
+      The mandatory first tier of the pension scheme, operated by the Trust (SSNIT), to which the
+      employer remits 13.5 per cent of the worker's salary out of the total contribution of 18.5
+      per cent; 2.5 percentage points of it are transferred to the National Health Insurance Fund.
+    synonymes: [first tier, basic national social security scheme]
 - id: second-tier
   acronyme: null
-  statut: provisoire
-  source_definition: {ref: gh-act-766-2008, locator: "ss. 3(3)(b), 96"}
+  statut: valide
+  source_definition: {ref: gh-act-766-2008, locator: "ss. 1(b), 3(3)(b), 96(1)"}
   references: []
   voir_aussi: [first-tier, third-tier, approved-scheme]
   en:
-    terme: Mandatory occupational pension scheme (second tier)
+    terme: Second tier mandatory occupational pension scheme
     definition: >
-      The mandatory second tier, privately managed, financed by a contribution of 5 per cent of
-      the worker's salary.
-    synonymes: [second tier]
+      The mandatory second tier, fully funded and privately managed, to which the employer
+      remits 5 per cent of the worker's salary, out of the total contribution of 18.5 per cent,
+      to approved trustees of occupational pension schemes.
+    synonymes: [second tier, mandatory occupational pension scheme]
 - id: third-tier
   acronyme: null
-  statut: provisoire
-  source_definition: {ref: gh-act-766-2008, locator: "s. 112"}
+  statut: valide
+  source_definition: {ref: gh-act-766-2008, locator: "ss. 1(c), 112(2)"}
   references: []
   voir_aussi: [second-tier, approved-scheme]
   en:
-    terme: Voluntary provident fund and personal pension scheme (third tier)
+    terme: Voluntary provident fund and personal pension scheme
     definition: >
-      The voluntary third tier, in which workers save for retirement through provident funds or
-      personal pension schemes, with contributions deductible up to 16.5 per cent of salary.
-    synonymes: [third tier, provident fund]
+      The voluntary third tier, fully funded and privately managed, made up of provident fund and
+      personal pension schemes; contributions not exceeding 16.5 per cent of the contributor's
+      monthly income are treated as deductible income for income tax.
+    synonymes: [third tier, provident fund scheme, personal pension scheme]
 - id: ssnit
   acronyme: SSNIT
-  statut: provisoire
-  source_definition: {ref: gh-pndcl-247-1991, locator: "s. 1"}
-  references: [gh-act-766-2008]
+  statut: valide
+  source_definition: {ref: gh-act-766-2008, locator: "ss. 30(1), 32(1), 211 (\"Trust\")"}
+  references: [gh-pndcl-247-1991]
   voir_aussi: [first-tier, npra]
   en:
     terme: Social Security and National Insurance Trust
     definition: >
-      The public body, called the Trust in the legislation, that manages the first tier; the
-      National Pensions Act, 2008 (s. 212(4)) provides for the transfer of the existing scheme to it.
+      The body corporate, called the Trust in the legislation, under which the basic national
+      social security scheme (first tier) operates; Act 766 (s. 212(4)) transfers to it the assets
+      and liabilities of the scheme run under the Social Security Law, 1991 (P.N.D.C.L. 247).
     synonymes: [the Trust]
 - id: npra
   acronyme: NPRA
-  statut: provisoire
-  source_definition: {ref: gh-act-766-2008, locator: "s. 5"}
+  statut: valide
+  source_definition: {ref: gh-act-766-2008, locator: "ss. 5(1), 211 (\"Authority\")"}
   references: []
   voir_aussi: [ssnit, maximum-insurable-earnings]
   en:
     terme: National Pensions Regulatory Authority
     definition: >
-      The authority created by the National Pensions Act, 2008 to regulate and supervise the
-      pension schemes; SSNIT consults its Board to set the ceiling on insurable earnings.
+      The body corporate established by section 5 of the National Pensions Act, 2008, called the
+      Authority in the Act; the Trust consults its Board when it determines the maximum amount on
+      which the first-tier contribution is computed.
     synonymes: [the Authority]
 - id: salary
   acronyme: null
-  statut: provisoire
-  source_definition: {ref: gh-act-766-2008, locator: "s. 211"}
+  statut: valide
+  source_definition: {ref: gh-act-766-2008, locator: "s. 211 (\"salary\")"}
   references: []
   voir_aussi: [maximum-insurable-earnings, minimum-contribution]
   en:
     terme: Salary
     definition: >
-      The contribution base under the National Pensions Act, 2008: emoluments earned in service
-      and paid in cash at fixed intervals, including paid leave and a prescribed cost-of-living
-      allowance, but excluding gifts, food concessions, rent and transport allowances, overtime,
-      bonuses and commissions.
+      The base on which the worker's and the employer's contributions are computed (ss. 3(1)-(2)):
+      the emoluments earned while on duty and paid or payable in cash at fixed or determinable
+      intervals, including paid leave and any prescribed cost-of-living allowance, but not
+      presents from the employer, food concessions, house rent, overtime or travelling
+      allowances, bonuses, commissions or similar allowances.
     synonymes: []
 - id: maximum-insurable-earnings
   acronyme: null
-  statut: provisoire
+  statut: valide
   source_definition: {ref: gh-act-766-2008, locator: "s. 63(3)"}
-  references: [gh-ssnit-notice-mie-2026]
+  references: [gh-ssnit-notice-mie-2023, gh-ssnit-notice-mie-2024, gh-ssnit-notice-mie-2026]
   voir_aussi: [minimum-contribution, salary, ssnit, npra]
   en:
     terme: Maximum insurable earnings
     definition: >
-      The monthly ceiling on the earnings used to compute the first-tier contribution, set
-      periodically by SSNIT in consultation with the Board of the NPRA and published in a
-      public notice.
-    synonymes: [ceiling]
+      The monthly amount, determined periodically by the Trust in consultation with the Board of
+      the Authority and published in a SSNIT public notice, above which the first-tier
+      contribution cannot rise: it may not exceed 13.5 per cent of this amount.
+    synonymes: [maximum amount]
 - id: minimum-contribution
   acronyme: null
-  statut: provisoire
+  statut: valide
   source_definition: {ref: gh-act-766-2008, locator: "ss. 3(4), 63(2)"}
   references: [gh-ssnit-notice-mie-2026]
   voir_aussi: [maximum-insurable-earnings, salary]
   en:
     terme: Minimum contribution
     definition: >
-      The contribution due at least, equal to 18.5 per cent of the monthly equivalent of the
-      national daily minimum wage (first tier 13.5 per cent, second tier 5 per cent).
-    synonymes: [minimum insurable earnings]
+      The floor on contributions, set by reference to the approved monthly equivalent of the
+      national daily minimum wage: 18.5 per cent of it for the total contribution (s. 3(4)) and
+      13.5 per cent of it for the first tier (s. 63(2)).
+    synonymes: []
 - id: national-health-insurance-fund
-  acronyme: NHIF
-  statut: provisoire
+  acronyme: null
+  statut: valide
   source_definition: {ref: gh-act-766-2008, locator: "s. 63(4)"}
   references: []
   voir_aussi: [first-tier]
   en:
     terme: National Health Insurance Fund
     definition: >
-      The fund that receives 2.5 percentage points of the 13.5 per cent first-tier contribution;
-      it is financed from social contributions and is distinct from the National Health Insurance
-      Levy charged on consumption.
-    synonymes: [NHIS share]
+      The fund to which 2.5 percentage points of the 13.5 per cent first-tier contribution are
+      deducted and transferred.
+    synonymes: []
 - id: approved-scheme
   acronyme: null
-  statut: provisoire
-  source_definition: {ref: gh-income-tax-act-896-consolidated, locator: "s. 96"}
-  references: [gh-act-766-2008]
+  statut: valide
+  source_definition: {ref: gh-act-766-2008, locator: "s. 89(3)"}
+  references: [gh-income-tax-act-896-consolidated]
   voir_aussi: [first-tier, second-tier, third-tier]
   en:
-    terme: Approved retirement fund
+    terme: Approved scheme
     definition: >
-      A retirement fund whose contributions are exempt from tax: SSNIT, or any occupational
-      scheme, provident fund or personal pension scheme registered under the National Pensions Act.
-    synonymes: [approved scheme]
+      Under the National Pensions Act, the social security scheme and any existing scheme under
+      the Act, which count as approved for ascertaining chargeable income under the income tax
+      law; the Income Tax Act, 2015 (s. 96) speaks of an "approved retirement fund", that is the
+      Trust or a registered occupational, provident fund or personal pension scheme.
+    synonymes: [approved retirement fund]

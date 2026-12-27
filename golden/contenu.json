@@ -55,26 +55,26 @@
    ]
   },
   "en/social-contributions/_glossaire.html": {
-   "empreinte": "437b305814d3560d39bc642dfc4a7dbbe7a708c4",
+   "empreinte": "9e8178855b2c9070b19d2f5def25160be813b59a",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "0c37fb9d92802b736ab83a207f1d307b03a666d3",
+   "empreinte_titres": "c446fbb737d786e98732297313d9913c83cf7290",
    "figures": 0,
-   "mots_prose": 757,
+   "mots_prose": 885,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
     "Glossary",
-    "Approved retirement fund",
-    "Basic national social security scheme (first tier)",
-    "Contributory Three-Tier Pension Scheme",
-    "Mandatory occupational pension scheme (second tier)",
+    "Approved scheme",
+    "Contributory three-tier pension scheme",
+    "First tier mandatory basic national social security scheme",
     "Maximum insurable earnings",
     "Minimum contribution",
-    "National Health Insurance Fund (NHIF)",
+    "National Health Insurance Fund",
     "National Pensions Regulatory Authority (NPRA)",
     "Salary",
+    "Second tier mandatory occupational pension scheme",
     "Social Security and National Insurance Trust (SSNIT)",
-    "Voluntary provident fund and personal pension scheme (third tier)"
+    "Voluntary provident fund and personal pension scheme"
    ]
   },
   "en/social-contributions/_social_contributions.html": {
