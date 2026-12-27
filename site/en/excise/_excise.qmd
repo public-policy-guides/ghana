@@ -225,20 +225,15 @@ Minister for Finance on 27 November 2015, explains the change in its memorandum.
 sliding scale had been introduced "to provide an incentive for brewery companies to use local raw
 materials", and reducing the bands from four to three was meant "to improve the efficiency of
 excise duty administration". Cider had been left untaxed "to promote the manufacture of cider
-beer locally", and the Government considered that "the industry can now compete effectively".
+beer locally", and the Government considered that "the industry can now compete effectively" [@gh-excise-bill-2015-no2].
 The date on which Act 903 was assented to is not established.
-<!-- TODO (bibliographe) : clés des deux projets de loi de 2015 (statut V, Parlement du Ghana) :
-gh-excise-bill-2015, https://repository.parliament.gh/items/454196ac-0225-48e5-912e-1abb0b096b1a
-(Gazette 16/06/2015) ; gh-excise-bill-2015-no2,
-https://repository.parliament.gh/items/29126aef-ec63-4f56-904e-a4a70bf6ce8a (27/11/2015). Les
-citer ici et au paragraphe suivant une fois versées. Date d'assentiment de l'Act 903 au
-documentaliste. -->
+<!-- TODO (documentaliste) : date d'assentiment de l'Act 903. -->
 
 The "No. 2" in that title implies an earlier amending Act of 2015. An Excise Duty (Amendment)
 Bill, 2015, notified in the Gazette on 16 June 2015, proposed raising the duty on cigarettes and
 cigars from 150% to 175% of the ex-factory price. Its memorandum argued that excise tax was about
 14% of the retail price of cigarettes in Ghana, against an African average of 33%, and that "to
-reduce the consumption of tobacco and its related health hazards", it should reach 70%. The
+reduce the consumption of tobacco and its related health hazards", it should reach 70% [@gh-excise-bill-2015]. The
 consolidated text published by the government still shows 150% for cigarettes and cigars
 [@gh-act-878-2014, First Schedule, Tariff 6]. Whether the proposal became law is not established;
 this chapter therefore keeps 150% as the rate of the 2015 schedule.
