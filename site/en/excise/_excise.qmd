@@ -1,0 +1,544 @@
+# Excise duties and product levies {#sec-excise}
+
+<!-- Matériau : docs/notes/note-documentaire-accises.md (son §10, contrôle juridique, prime sur les
+§2-4 et §8) ; plan : docs/notes/plan-accises.md. Barèmes relus sur les copies officielles (consolidé
+brr.gov.gh de l'Act 878 ; Gazette des Acts 1108, 1135, 1141, 1145).
+Dispositif : dispositifs/excise.yml (27/12). TODO : lier les dates de la prose aux ancres de registre
+#r-… (r. 18a). -->
+
+An [excise duty](#g-excise-duty) is a tax on a short list of goods, charged once, when the goods
+leave the factory or cross the border, whoever finally consumes them. In Ghana it is imposed by
+the Excise Duty Act, 2014 (Act 878), whose long title states its purpose: "to provide for the
+imposition and collection of excise duty on selected imported and locally manufactured goods"
+[@gh-act-878-2014]. The duty is payable on the goods listed in the First Schedule to the Act,
+whether they are manufactured in the country or imported, "at the rates specified in the First
+Schedule" [@gh-act-878-2014, s. 1]. Those goods are drinks, alcohol, tobacco and plastics. Since
+the Act was passed the schedule has been rewritten twice, most completely in December 2023.
+
+Beside the excise duty proper, the State charges fixed amounts per litre on petroleum products
+and a percentage on electricity bills. These [energy sector levies](#g-energy-sector-levies) are
+imposed by a separate Act, consolidated in 2025, and recorded apart in the budget; the chapter
+describes them in their own section, together with the
+[Communications Service Tax](#g-communications-service-tax) on telephone and data charges, which
+its amending Act's memorandum presents as an excise. The Growth and Sustainability Levy of 2023,
+charged on company profits or gross production, is not an excise and is not covered here.
+
+::: {.callout-note title="How dates are read in this chapter"}
+- The Excise Duty Act, 2014 (Act 878) was assented to on 7 November 2014 and notified in the
+  Gazette on 12 November 2014 [@gh-act-878-2014].
+- The Excise Duty (Amendment) (No. 2) Act, 2023 (Act 1108) was assented to and notified in the
+  Gazette on [29 December 2023]{.insecable}; it contains no commencement clause
+  [@gh-act-1108-2023]. The Ghana Revenue Authority (GRA) applied it from
+  [1 January 2024]{.insecable}, according to its public notice of 31 January 2024
+  [@gra-notice-new-tax-laws-2024]. Both dates are given wherever the 2023 schedule is discussed.
+- The Energy Sector Levies Act, 2025 (Act 1135) was assented to and notified in the Gazette on
+  [2 April 2025]{.insecable}, without a commencement clause [@gh-act-1135-2025]; its two
+  amendments, Acts 1141 and 1145, on [4 June 2025]{.insecable} and
+  [29 July 2025]{.insecable} [@gh-act-1141-2025; @gh-act-1145-2025].
+- An Act without a commencement clause takes effect on its notification in the Gazette, under
+  the Interpretation Act, 2009, as set out in the
+  [VAT volume](../vat/index.html#sec-vat-overview).
+:::
+
+## Overview {#sec-exc-overview}
+
+**Weight.** In 2025 the lines that the Ministry of Finance groups as "Excises" brought central
+government GH¢5,655.9 million, 3.1% of tax revenue and 0.39% of GDP
+[@gh-mof-fiscal-data-2025; @gh-gss-agdp-production]. Of that total, the "Excise Duty" line, the
+one that matches the duty described in this chapter, brought GH¢1,701.6 million, 0.9% of tax
+revenue; its share has stayed between 0.7% and 1.2% of tax revenue in every year since 2013. The
+rest of the "Excises" is the "Petroleum Tax" line, which includes the Road Fund and Energy Fund
+levies. The other energy sector levies are recorded as "ESLA Proceeds" under other revenue,
+outside tax revenue: GH¢10,335.6 million in 2025, more than all the "Excises" together
+(@sec-exc-revenue).
+
+**Principle.** The duty is charged at a single stage: on locally made goods when the manufacturer
+removes them from its approved warehouse for sale in Ghana, on imports when they are entered at
+the border [@gh-act-878-2014, ss. 6–8]. Most rates are a percentage of value, the
+[ex-factory price](#g-ex-factory-price) for local goods and the customs value for imports. The
+schedule substituted in 2023 adds, for cigarettes, cigars and electronic cigarette liquids, a
+[specific duty](#g-specific-duty), a fixed amount per stick or per millilitre
+[@gh-act-1108-2023].
+
+**Products.** The schedule lists waters and soft drinks, fruit juices, malt drinks, beer, cider,
+wine, spirits, tobacco products and electronic cigarettes, and plastics. Textiles and
+pharmaceuticals appear at a zero rate. For malt drinks and beer, the rate falls as the share of
+local raw material in the product rises.
+
+| Date | Act | What changed | Basis |
+|---|---|---|---|
+| [7 November 2014]{.insecable} (assent; Gazette 12 November 2014) | Excise Duty Act, 2014 (Act 878), founding law | single excise duty on the goods of the First Schedule, ad valorem on the ex-factory price or the customs value; earmarking of half the duty on plastics | text of the Act |
+| 2015 (date not established) | Excise Duty (Amendment) (No. 2) Act, 2015 (Act 903) | malt drink and beer lines substituted, three bands of local raw material; cider beer taxed at 17.5% | consolidated text of Act 878 |
+| April 2023 | Excise Duty (Amendment) Act, 2023 (Act 1093) | content not established | — |
+| [29 December 2023]{.insecable} (Gazette; applied from 1 January 2024 by the GRA) | Excise Duty (Amendment) (No. 2) Act, 2023 (Act 1108) | whole First Schedule substituted: higher rates on wine, spirits and cider, specific duty on tobacco, new lines for juices and electronic cigarettes, plastics at 5% | text of the Act; GRA notice |
+
+: Excise Duty Act: founding law and main steps {#tbl-exc-steps}
+
+<!-- TODO (architecte) : lier chaque date du tableau à son ancre de registre #r-… (r. 18a) quand
+dispositifs/excise.yml existera. -->
+
+The chapter first describes the regime that the 2014 Act replaced and the Act itself
+(@sec-exc-2014), then how the duty is computed and paid (@sec-exc-calcul), the amendments to the
+schedule between 2015 and 2023 (@sec-exc-amendments), and the schedule in force since December
+2023 (@sec-exc-schedule). Two shorter sections cover the levies on petroleum products and
+electricity (@sec-exc-energy) and the Communications Service Tax (@sec-exc-cst). The last
+section sets out what these charges have yielded since 2013 (@sec-exc-revenue).
+
+## 2014: the Excise Duty Act {#sec-exc-2014}
+
+Excise duties existed in Ghana before 2014. They were administered under the Customs, Excise and
+Preventive Service (Management) Act, 1993 (PNDCL 330), the customs law, and the 2014 Act took
+over the manufacturers already in that system: a person licensed to manufacture excisable goods
+under PNDCL 330 before the commencement of the new Act "is deemed to have been registered"
+[@gh-act-878-2014, s. 38(3)]. The rates and the list of goods taxed under that earlier regime are
+not set out in any text identified here, so the chapter cannot say which rates the 2014 schedule
+kept and which it changed.
+<!-- RECHERCHE R-GH-EXC-01 : régime d'accises avant 2014, sous PNDCL 330 (voir docs/notes/note-documentaire-accises.md, §8 et §9) -->
+
+The 2014 Act gives the excise duty a statute of its own. It defines the duty, the
+[excisable goods](#g-excisable-goods), which are "the goods specified in the First Schedule", and
+the moment at which goods become taxable [@gh-act-878-2014, s. 37]. It organises the
+registration of manufacturers and the approval of their warehouses (ss. 14–24), sets offences and
+penalties (ss. 25–32) and keeps a link with the customs law: for imported goods, PNDCL 330 applies
+"as if excise duty were an import duty" [@gh-act-878-2014, s. 33(1)]. The Second Schedule lists
+the exempt purchases.
+
+The First Schedule, in the consolidated text published by the government, has nine tariff
+numbers [@gh-act-878-2014, First Schedule]. Bottled and mineral waters bear 17.5% of the
+ex-factory price and sachet water 0%. Malt drinks and beer are taxed on a sliding scale according
+to their [local raw material content](#g-local-raw-material-content). Wine bears 22.5%, distilled
+and blended spirits 25%, "Akpeteshie", the local spirit, 20%, and denatured spirits 10%.
+Cigarettes and cigars bear 150% of the ex-factory price, snuff and other tobacco 170.65%, and
+negrohead tobacco ¢12.00 per kilogramme. Plastics of chapters 39 and 63 of the Harmonised System
+bear 10%, and textiles and pharmaceuticals 0%. Notes to the schedule direct that the duty on
+plastics be computed on the cost, insurance and freight (CIF) value at the point of entry, and
+that "not less than fifty percent of the revenue" from it be paid into a fund designated as the
+[Plastic Waste Recycling Fund](#g-plastic-waste-recycling-fund)
+[@gh-act-878-2014, First Schedule, notes 1–3].
+
+That consolidated text already carries the amendments of 2015: its malt, beer and cider lines are
+marked "as substituted" by Act 903 (@sec-exc-amendments). The rates of those three lines as
+assented to in November 2014 are therefore not given here; the full schedule appears once, in
+@tbl-exc-schedule.
+<!-- TODO (documentaliste) : texte non consolidé de l'Act 878 (Gazette du 12/11/2014), valeurs d'origine des lignes malt, bière et cider. -->
+
+## How the duty is computed {#sec-exc-calcul}
+
+**Who pays, and when.** The duty falls on the manufacturer and on the importer, not on the
+retailer. On goods manufactured in Ghana it becomes due when the manufacturer enters them for
+home use from its warehouse; on imports, it is due from the person who enters the goods for home
+use [@gh-act-878-2014, s. 6]. Goods are [entered for home use](#g-entered-for-home-use), for a
+local product, at their first removal "other than a removal of those goods from a warehouse", and,
+for an import, when they are declared for consumption under the customs law
+[@gh-act-878-2014, s. 37]. An [excise warehouse](#g-excise-warehouse) is a place approved by the
+Commissioner-General of the GRA for the deposit, keeping, manufacture or securing of excisable
+goods (s. 37), and a manufacturer may store untaxed goods only there (s. 23). The manufacturer
+pays the duty on the goods entered for home use during a calendar month by the twenty-first day
+of the following month [@gh-act-878-2014, s. 7(1)(a)], and files a monthly return by the same
+date, whether or not any duty is payable (s. 9(1)). The importer pays at the time of entry
+(s. 8(1)).
+
+**What is taxed: the value.** When the rate is a percentage, the value of the goods depends on
+their origin [@gh-act-878-2014, s. 5(2)–(4)]:
+
+- for an import, the customs value used to assess import duty, plus the taxes, duties, fees and
+  charges payable at entry other than the excise duty and VAT;
+- for a local product sold when it is entered for home use, the price paid or payable; if it is
+  not sold, or is sold between related persons, its open market value.
+
+In every case the value of a local product is "at least the ex-factory price", and it never
+includes the excise duty or the VAT themselves (s. 5(3)–(4)). The Act defines the ex-factory price
+as the sum of
+
+- all costs of manufacturing the goods, and
+- all profits that the manufacturer takes or would expect to take on them in a comparable sale
+  between unrelated parties on the open market,
+
+"as is considered appropriate by the Commissioner-General" [@gh-act-878-2014, s. 37]. When a
+rate is set per unit rather than on value, a container sold at retail and marked as holding a
+given number of units is taken to hold that number (s. 5(1)).
+
+::: {.callout-note title="The duty on one product"}
+For a product of the schedule, the duty $D$ is
+
+$$D = t \times V + s \times Q$$
+
+where $V$ is the value defined in s. 5 of the Act, $t$ the ad valorem rate of the schedule,
+$s$ the specific duty per unit and $Q$ the number of units (sticks, millilitres or kilogrammes).
+Most lines have only an ad valorem rate ($s = 0$); negrohead, snuff and other tobacco have only a
+specific duty ($t = 0$).
+
+Under the schedule substituted by Act 1108 ([29 December 2023]{.insecable}; applied by the GRA
+from 1 January 2024), for cigarettes $t = 50\%$ of the ex-factory price and $s$ = 28 pesewas per
+stick; for electronic cigarette liquids $t = 50\%$ and $s$ = 50 pesewas per millilitre
+[@gh-act-1108-2023]. Several rates have changed since 2014; all of them are in
+@tbl-exc-schedule.
+:::
+
+**Local raw material.** For malt drinks and beer, the rate depends on the share of local raw
+material used: under 50%, from 50% to 70%, and above 70%. The rate falls as the local share
+rises. Under the schedule in force since December 2023, a beer made with less than half local
+raw material bears 47.5% of the ex-factory price, and one made with more than 70% bears 10%
+[@gh-act-1108-2023]. The schedule itself does not say how the share is measured.
+
+**Alcohol.** The Act draws the line between categories by strength: liquor of more than 24.5% of
+pure alcohol by volume is not wine, liquor other than wine of more than 10% is not beer, cider,
+perry or stout, and liquors above these thresholds, or any other liquor above 1%, are spirits
+[@gh-act-878-2014, s. 35].
+
+**Credits and refunds.** A manufacturer who uses duty-paid excisable goods as raw materials for
+other excisable goods may credit the duty paid on them against the duty due for the month
+[@gh-act-878-2014, s. 11(1)–(2)]. An excess credit is carried forward, and refunded when it comes
+from goods made for export and more than a quarter of the month's entries were for export
+(s. 11(3)–(4)). An importer recovers the duty on goods that qualify for the customs drawback, and
+a manufacturer the duty on goods exported in the state in which they were entered
+(s. 12(1)–(2)); a refund is claimed within twelve months (ss. 12(3), 13(1)).
+
+**Earmarking.** The 2014 schedule earmarked at least half of the duty on plastics for the Plastic
+Waste Recycling Fund (@sec-exc-2014). The First Schedule substituted in 2023 ends with its ninth
+tariff line and prints no notes [@gh-act-1108-2023]. The earmark is therefore no longer written
+in the schedule, and no other provision establishing it has been identified.
+<!-- RECHERCHE R-GH-EXC-06 : base de l'affectation au Plastic Waste Recycling Fund depuis 2024 (voir docs/notes/note-documentaire-accises.md, §3.1) -->
+
+**Exemptions.** No duty is payable on goods that are exported, re-exported or delivered as ship
+or aircraft stores, on goods moved between warehouses of registered manufacturers, or on goods
+destroyed or damaged in a warehouse [@gh-act-878-2014, s. 2]. The Second Schedule adds five
+classes of exempt purchases [@gh-act-878-2014, Second Schedule, items 2.1–2.5]:
+
+- goods bought from a manufacturer for the use of the President of the Republic;
+- goods bought under a government contract approved by Parliament whose terms include the
+  exemption;
+- goods bought by a licensed manufacturer to manufacture excisable goods;
+- goods bought for diplomatic missions and their permanent staff, on condition of reciprocity,
+  and for staff of international agencies whose agreement with the Government, approved by
+  Parliament, provides for it;
+- goods re-exported.
+
+## Amendments to the schedule, 2015–2023 {#sec-exc-amendments}
+
+**2015.** The first change to the schedule touched malt drinks, beer and cider. The consolidated
+text of Act 878 shows the malt and beer lines "as substituted by the Excise Duty (Amendment)
+(No. 2) Act, 2015 (Act 903)", each with three bands of local raw material, and a new tariff
+number 9 taxing cider beer at 17.5% of the ex-factory price, inserted by the same Act
+[@gh-act-878-2014, First Schedule, Tariffs 2, 3 and 9]. The Bill that preceded it, signed by the
+Minister for Finance on 27 November 2015, explains the change in its memorandum. The four-band
+sliding scale had been introduced "to provide an incentive for brewery companies to use local raw
+materials", and reducing the bands from four to three was meant "to improve the efficiency of
+excise duty administration". Cider had been left untaxed "to promote the manufacture of cider
+beer locally", and the Government considered that "the industry can now compete effectively".
+The date on which Act 903 was assented to is not established.
+<!-- TODO (bibliographe) : clés des deux projets de loi de 2015 (statut V, Parlement du Ghana) :
+gh-excise-bill-2015, https://repository.parliament.gh/items/454196ac-0225-48e5-912e-1abb0b096b1a
+(Gazette 16/06/2015) ; gh-excise-bill-2015-no2,
+https://repository.parliament.gh/items/29126aef-ec63-4f56-904e-a4a70bf6ce8a (27/11/2015). Les
+citer ici et au paragraphe suivant une fois versées. Date d'assentiment de l'Act 903 au
+documentaliste. -->
+
+The "No. 2" in that title implies an earlier amending Act of 2015. An Excise Duty (Amendment)
+Bill, 2015, notified in the Gazette on 16 June 2015, proposed raising the duty on cigarettes and
+cigars from 150% to 175% of the ex-factory price. Its memorandum argued that excise tax was about
+14% of the retail price of cigarettes in Ghana, against an African average of 33%, and that "to
+reduce the consumption of tobacco and its related health hazards", it should reach 70%. The
+consolidated text published by the government still shows 150% for cigarettes and cigars
+[@gh-act-878-2014, First Schedule, Tariff 6]. Whether the proposal became law is not established;
+this chapter therefore keeps 150% as the rate of the 2015 schedule.
+<!-- RECHERCHE R-GH-EXC-05 : sort du projet de 2015 (175 %), numéro et texte de l'Act « No. 1 » de 2015 (voir docs/notes/note-documentaire-accises.md, §10) -->
+
+**Between 2015 and 2023**, no amending Act has been identified. The schedule read in its 2015
+form is therefore the last established state of the law before 2023.
+<!-- RECHERCHE R-GH-EXC-02 : amendements de l'Act 878 entre 2016 et 2022, dont le projet de loi de 2022 (voir docs/notes/note-documentaire-accises.md, §8 et §10) -->
+
+**2023.** Two amending Acts were passed in 2023. The first, the Excise Duty (Amendment) Act, 2023
+(Act 1093), dates from April 2023; its existence follows from the "(No. 2)" in the title of the
+second. Its text is not identified here, so none of the rates below is attributed to it.
+
+The second, the Excise Duty (Amendment) (No. 2) Act, 2023 (Act 1108), was assented to and
+notified in the Gazette on 29 December 2023. Its long title states its object: "to increase the
+excise duty rate on cider beer to align with the excise duty rate on beer, reduce the excise duty
+on plastics and expand the coverage of the excise duty on plastics to imported plastic packaging"
+[@gh-act-1108-2023]. Its single section does more than its title announces: it replaces the whole
+First Schedule. The GRA's notice of 31 January 2024 presents it among the "new tax laws and
+amendments" implemented from 1 January 2024 [@gra-notice-new-tax-laws-2024].
+
+Set against the 2015 schedule, the schedule substituted by Act 1108 contains the following
+changes, which may have been made in part by Act 1093 [@gh-act-878-2014; @gh-act-1108-2023]:
+
+- wine rises from 22.5% to 45% of the ex-factory price, and distilled and blended spirits from 25%
+  to 50%;
+- cider beer rises from 17.5% to 47.5%, the rate on beer made with less than half local raw
+  material;
+- cigarettes and cigars move from 150% of the ex-factory price to 50% plus a specific duty of 28
+  pesewas per stick, and snuff, other tobacco and negrohead to GH¢280 per kilogramme;
+- waters, soft drinks, energy drinks and non-alcoholic beer rise from 17.5% to 20%, malt drinks
+  from 17.5%, 10% and 7.5% to 20%, 12.5% and 10% according to their local content;
+- new lines tax fruit and vegetable juices at 20%, electronic cigarettes and smoking devices at
+  50%, and electronic cigarette liquids at 50% plus 50 pesewas per millilitre;
+- plastics fall from 10% to 5%.
+
+Each line, before and after, is set out in @tbl-exc-schedule.
+
+::: {.chronologie-repliable titre="Excise Duty Act: amending Acts and Bills, 2014–2023, with what is established of each"}
+| Date | Text | Effect | Content established |
+|---|---|---|---|
+| [7 November 2014]{.insecable} (assent); [12 November 2014]{.insecable} (Gazette) | Excise Duty Act, 2014 (Act 878) | founding law | text read (consolidated to Act 903) |
+| [16 June 2015]{.insecable} (Gazette of the Bill) | Excise Duty (Amendment) Bill, 2015 | proposed: cigarettes and cigars 150% → 175% | Bill only; Act, if any, not identified |
+| [27 November 2015]{.insecable} (memorandum) | Excise Duty (Amendment) (No. 2) Bill, 2015 | proposed: malt and beer in three bands; cider 17.5% | Bill read |
+| 2015 | Excise Duty (Amendment) (No. 2) Act, 2015 (Act 903) | malt, beer and cider lines substituted | through the consolidated text only; date not established |
+| 2016 | Excise Duty Regulations, 2016 (L.I. 2242) | regulations under s. 36 | title only |
+| 2022 | Excise Duty (Amendment) Bill, 2022 | — | title only |
+| April 2023 | Excise Duty (Amendment) Act, 2023 (Act 1093) | — | existence only |
+| [29 December 2023]{.insecable} | Excise Duty (Amendment) (No. 2) Act, 2023 (Act 1108) | First Schedule substituted; applied from 1 January 2024 (GRA notice) | text read |
+
+: Amending Acts, Bills and regulations of the Excise Duty Act, 2014–2023 {#tbl-exc-register}
+
+Source: [@gh-act-878-2014; @gh-act-1108-2023; @gra-notice-new-tax-laws-2024]. The Excise Tax
+Stamp Act (Act 873), which governs tax stamps on excisable goods, is not covered.
+:::
+
+## The schedule since December 2023 {#sec-exc-schedule}
+
+Since the schedule substituted by Act 1108 (Gazette of 29 December 2023; applied by the GRA from
+1 January 2024), no later amendment of the Excise Duty Act has been identified, and the rates
+below are those of that schedule [@gh-act-1108-2023].
+<!-- RECHERCHE R-GH-EXC-02 : amendements postérieurs à l'Act 1108 (voir docs/notes/note-documentaire-accises.md, §2 et §10) -->
+
+| Tariff (2023) | Product | Act 878 as amended by Act 903 (2015) | Act 1108 (2023) |
+|---|---|---|---|
+| 1(a) | Waters, mineral and aerated waters, non-alcoholic beer, energy drinks and other non-alcoholic drinks (headings 22.01 and 22.02) | 17.5% (waters) | 20% |
+| 1(b) | Distilled, bottled water | 17.5% | 17.5% |
+| 1(c) | Sachet water | 0% | 0% |
+| 1(d) | Fruit and vegetable juices, unfermented (heading 20.09) | — | 20% |
+| 2(a) | Malt drink, less than 50% local raw material | 17.5% | 20% |
+| 2(b) | Malt drink, 50% to 70% local raw material | 10% | 12.5% |
+| 2(c) | Malt drink, above 70% local raw material | 7.5% | 10% |
+| 3(a) | Beer and stout other than indigenous beer, less than 50% local raw material | 47.5% | 47.5% |
+| 3(b) | Beer and stout, 50% to 70% local raw material | 32.5% | 32.5% |
+| 3(c) | Beer and stout, above 70% local raw material | 10% | 10% |
+| 4 | Cider beer | 17.5% | 47.5% |
+| 5 | Wines, including sparkling wine | 22.5% | 45% |
+| 6(a)–(b) | Spirits, distilled or rectified; blended or compounded | 25% | 50% |
+| 6(c)(i) | Spirits for laboratories or the compounding of drugs | 0% | 0% |
+| 6(c)(ii) | Denatured spirits | 10% | 10% |
+| 6(c)(iii) | "Akpeteshie" | 20% | 20% |
+| 7(a)–(b) | Cigarettes; cigars | 150% | 50% + 28 pesewas per stick |
+| 7(c) | Negrohead | ¢12.00 per kg | GH¢280 per kg |
+| 7(d) | Snuff and other tobacco | 170.65% | GH¢280 per kg |
+| 7(e) | Electronic cigarette liquids (heading 24.03) | — | 50% + 50 pesewas per ml |
+| 7(f) | Electronic cigarettes; electronic smoking devices (heading 85.43) | — | 50% |
+| 8 | Plastics and plastic products (chapters 39 and 63, Harmonised System 2012) | 10% | 5% |
+| 9 | Textiles; pharmaceuticals | 0% | 0% |
+
+: Excise duty rates by product: Act 878 as amended to 2015, and the schedule substituted by Act 1108 {#tbl-exc-schedule}
+
+Source: [@gh-act-878-2014, First Schedule; @gh-act-1108-2023]. Percentages are of the
+ex-factory price, or, for imports, of the value defined in s. 5 of Act 878; "—" means that the
+2015 schedule had no such line. Tariff numbers are those of 2023: in 2015 wine was tariff 4,
+spirits 5, tobacco 6, plastics 7, other products 8 and cider beer 9. The 2015 column is the
+consolidated text, not the schedule as assented to in November 2014.
+
+The duty falls on registered manufacturers of excisable goods and on importers. The number of
+manufacturers registered with the GRA is not established here.
+<!-- TODO (documentaliste) : nombre de fabricants enregistrés (GRA, rapports annuels). -->
+
+## Levies on petroleum products and electricity {#sec-exc-energy}
+
+The energy sector levies are fixed amounts per litre or per kilogramme on petroleum products, and
+percentages of the electricity charged to consumers. They are not excise duties under Act 878,
+whose schedule has no line for petroleum products. In the budget, part of them, the Road Fund and
+Energy Fund levies, appear within "Excises", under "Petroleum Tax"; the rest form the "ESLA
+Proceeds", recorded under other revenue, outside tax revenue (@sec-exc-revenue).
+
+### The Energy Sector Levies Act, 2025 {#sec-exc-esla}
+
+The levies on fuel and power date back at least to the Energy Sector Levies Act, 2015 (Act 899),
+amended in 2017, 2019 and 2021. Those four Acts were repealed by the Energy Sector Levies Act,
+2025 (Act 1135), which preserves the rights and obligations existing under them
+[@gh-act-1135-2025, s. 7]. The texts of Act 899 and its amendments are not identified here, so the
+rates that the 2025 Act replaced are not known. Act 1135 states its purpose in its long title: "to
+consolidate existing energy sector levies to promote prudent and efficient utilisation of
+proceeds generated from the levies to address energy sector shortfall payments, energy sector
+legacy debts" [@gh-act-1135-2025]. It transfers to a new Energy Sector Support Account the money
+collected under four earlier levies, the Energy Debt Recovery Levy, the Energy Sector Recovery
+Levy, the Sanitation and Pollution Levy and the Price Stabilisation and Recovery Levy
+(ss. 3 and 8). The Minister for Finance reports to Parliament on that account each year by 31 March
+(s. 4), and may amend the rates in the Schedule by legislative instrument (s. 5).
+
+The Schedule of the Act sets five levies, each with its purpose, its collecting agency and the
+account it is paid into [@gh-act-1135-2025, Schedule]. The
+[Energy Sector Shortfall and Debt Repayment Levy](#g-energy-sector-shortfall-and-debt-repayment-levy)
+pays for "energy sector shortfalls and energy sector legacy debts"; the
+[Road Fund Levy](#g-road-fund-levy) supports road maintenance; the
+[Energy Fund Levy](#g-energy-fund-levy) supports the activities of the Energy Commission. All
+three are collected by the GRA. The [Public Lighting Levy](#g-public-lighting-levy), collected by
+the electricity companies, pays for street, traffic and public lighting, and the National
+Electrification Scheme Levy funds the national electrification programme.
+
+Two months after its passage, the Energy Sector Levies (Amendment) Act, 2025 (Act 1141) raised
+the first of these levies by GHp 100 per litre on petrol, diesel and naphtha and by GHp 20 on fuel
+oil and marine gas oil. Its long title gives the reason: "to raise additional revenue to support
+the payment of energy sector shortfalls, reduce energy sector legacy debts and stabilise power
+supply" [@gh-act-1141-2025]. Act 1145, in July 2025, raised the levy on marine gas oil again, to
+the level of diesel, and extended the Road Fund and Energy Fund levies to marine gas oil
+[@gh-act-1145-2025].
+
+| Levy | Product | Act 1135 ([2 April 2025]{.insecable}) | Act 1141 ([4 June 2025]{.insecable}) | Act 1145 ([29 July 2025]{.insecable}) |
+|---|---|---|---|---|
+| Energy Sector Shortfall and Debt Repayment Levy | petrol (per litre) | GHp 95 | GHp 195 | unchanged |
+| | diesel (per litre) | GHp 93 | GHp 193 | unchanged |
+| | naphtha (per litre) | GHp 95 | GHp 195 | unchanged |
+| | fuel oil (per litre) | GHp 4 | GHp 24 | unchanged |
+| | marine gas oil (per litre) | GHp 3 | GHp 23 | GHp 193 |
+| | liquefied petroleum gas (per kg) | GHp 73 | GHp 73 | unchanged |
+| Road Fund Levy | petrol, diesel, naphtha (per litre) | GHp 48 | unchanged | GHp 48, extended to marine gas oil |
+| Energy Fund Levy | petrol, diesel, fuel oil, naphtha (per litre) | GHp 1 | unchanged | GHp 1, extended to marine gas oil |
+| | kerosene (per kg) | GHp 1 | unchanged | 1 per kg (printed "GH 1") |
+| Public Lighting Levy | electricity, all consumers | 3% per kWh | unchanged | unchanged |
+| National Electrification Scheme Levy | electricity, all consumers | 2% per kWh | unchanged | unchanged |
+
+: Energy sector levies by product: Act 1135 and its amendments of 2025, pesewas (GHp) per unit or percentage {#tbl-exc-energy}
+
+Source: [@gh-act-1135-2025, Schedule; @gh-act-1141-2025; @gh-act-1145-2025]. "Unchanged": row not
+amended by that Act. GHp 100 = GH¢1. The three Acts were notified in the Gazette on the dates
+shown; none contains a commencement clause.
+
+### The petroleum tax {#sec-exc-petroleum}
+
+The budget line "Petroleum Tax" contains, as sub-lines, the Energy Fund levy and the Road Fund
+levy [@gh-mof-fiscal-data-2025]. A Special Petroleum Tax Act, 2014 (Act 879) exists, but its text
+is not identified here, and the legal basis of the rest of the line is therefore not established.
+<!-- RECHERCHE R-GH-EXC-03 : Act 879 et base juridique de la ligne « Petroleum Tax » (voir docs/notes/note-documentaire-accises.md, §4.1 et §8) -->
+
+::: {.chronologie-repliable titre="Energy sector levies: repealed Acts and budget lines, 2015–2025"}
+| Text or line | Date | What is established |
+|---|---|---|
+| Energy Sector Levies Act, 2015 (Act 899) | 2015 | repealed by Act 1135, s. 7(1)(a); text not identified |
+| Energy Sector Levies (Amendment) Act, 2017 (Act 946) | 2017 | repealed by Act 1135, s. 7(1)(b) |
+| Energy Sector Levies (Amendment) Act, 2019 (Act 997) | 2019 | repealed by Act 1135, s. 7(1)(c) |
+| Energy Sector Levies (Amendment) Act, 2021 (Act 1064) | 2021 | repealed by Act 1135, s. 7(1)(d) |
+| Special Petroleum Tax Act, 2014 (Act 879) | 2014 | known by its title only |
+| Budget sub-lines of "ESLA Proceeds" | 2016–2025 | "Energy Debt Recovery Levy", "Price Stabilisation and Recovery Levy", "Public Lighting", "National Electrification", and from 2021 "Delta Fund" and "Pollution and Sanitation"; in 2025, "Energy Debt Recovery Levy (Energy Sector Shortfall and Debt Repayment Levy)" |
+
+: Energy sector levies: repealed Acts and the budget lines that record them {#tbl-exc-energy-register}
+
+Source: [@gh-act-1135-2025, s. 7; @gh-mof-fiscal-data-2016; @gh-mof-fiscal-data-2021;
+@gh-mof-fiscal-data-2025]. The budget lines are quoted as printed; they are not matched here to
+any section of the repealed Acts.
+:::
+
+## Communications Service Tax {#sec-exc-cst}
+
+The Communications Service Tax is "levied on charges payable by a user of an electronic
+communications service other than private electronic communications services"; airtime
+recharges count as charges for use [@gh-act-864-2013, s. 1]. It was created by the Communications
+Service Tax Act, 2008 (Act 754), whose charging section the Amendment Act of 2013 (Act 864)
+replaced. The memorandum to the 2013 Bill describes the origin of the tax: it "was introduced in
+2008 at a rate of 6% of the charge" and "was intended as an excise tax to raise additional revenue
+from communications services rendered by mobile operators to their customers"
+[@gh-act-864-2013]. That is the description given by the Government in 2013; the tax is a charge
+on a service, and the budget records it on its own line, outside "Excises".
+
+The rate in force after 2013 is not set out in any text identified here, and the chapter gives no
+current rate.
+<!-- RECHERCHE R-GH-EXC-04 : Acts d'amendement de la CST (2019, 2020) et taux en vigueur (voir docs/notes/note-documentaire-accises.md, §4.3) -->
+Its yield, GH¢1,984.3 million in 2025, 1.1% of tax revenue, is given with the series in
+@tbl-exc-revenue.
+
+## Revenue, 2013–2025 {#sec-exc-revenue}
+
+The yield of these charges comes from the Ministry of Finance's January–December fiscal data for
+each year, which record "Excises" as the sum of two lines, "Excise Duty" and "Petroleum Tax"
+[@gh-mof-fiscal-data-2013; @gh-mof-fiscal-data-2014; @gh-mof-fiscal-data-2015;
+@gh-mof-fiscal-data-2016; @gh-mof-fiscal-data-2017; @gh-mof-fiscal-data-2018;
+@gh-mof-fiscal-data-2019; @gh-mof-fiscal-data-2020; @gh-mof-fiscal-data-2021;
+@gh-mof-fiscal-data-2022; @gh-mof-fiscal-data-2023; @gh-mof-fiscal-data-2024;
+@gh-mof-fiscal-data-2025], set against nominal GDP [@gh-gss-agdp-production].
+
+**The excise duty is a small and stable share of tax revenue.** The "Excise Duty" line brought
+between 0.7% (2022) and 1.2% (2013 and 2016) of tax revenue, and about 0.1% of GDP, throughout
+2013–2025 (@tbl-exc-revenue). In cedis it more than tripled between 2022 and 2025, from GH¢540.2
+million to GH¢1,701.6 million, a period that includes the two amending Acts of 2023.
+
+**The "Excises" rose and fell with the petroleum line.** "Petroleum Tax" made up three quarters
+of "Excises" in 2013 and between 84% and 92% from 2015 to 2023, then 70% in 2025. It rose from
+GH¢617.5 million in 2014 to GH¢2,163.4 million in 2015, and fell from GH¢5,507.7 million in 2024
+to GH¢3,954.4 million in 2025. "Excises" reached 14.2% of tax revenue and 1.66% of GDP in 2016,
+then declined to 3.1% of tax revenue and 0.39% of GDP in 2025.
+
+**The energy sector levies outside tax revenue doubled in 2025.** The "ESLA Proceeds" ranged
+between GH¢1.6 billion and GH¢5.1 billion a year from 2016 to 2024, between 0.4% and 0.8% of GDP,
+and reached GH¢10,335.6 million, 0.72% of GDP, in 2025, the year of Act 1135 and of the increases
+of June and July (@tbl-exc-esla). Of that amount, the sub-line for the Energy Sector Shortfall and
+Debt Repayment Levy brought GH¢8,083.3 million [@gh-mof-fiscal-data-2025].
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = list(csv.DictReader(open(racine() / "data" / "revenue-yield.csv", encoding="utf-8")))
+def m(x): return f"{float(x):,.1f}"
+def pc(x, y): return f"{100 * float(x) / float(y):.1f}"
+def pg(x, y): return f"{100 * float(x) / float(y):.2f}"
+print("| Year | Excise Duty | Petroleum Tax | Excises | Excise Duty,<br>% of tax revenue "
+      "| Excises,<br>% of tax revenue | Excises,<br>% of GDP | Communications Service Tax "
+      "| Communications Service Tax,<br>% of tax revenue |")
+print("|---|--:|--:|--:|--:|--:|--:|--:|--:|")
+for r in rows:
+    print(f"| {r['annee']} | {m(r['excise_duty'])} | {m(r['petroleum_tax'])} | {m(r['excises'])} "
+          f"| {pc(r['excise_duty'], r['tax_revenue'])} | {pc(r['excises'], r['tax_revenue'])} "
+          f"| {pg(r['excises'], r['gdp'])} | {m(r['cst'])} | {pc(r['cst'], r['tax_revenue'])} |")
+print()
+print(": Excise Duty, Petroleum Tax and Communications Service Tax receipts of central government, "
+      "GH¢ million, provisional outturn of each year, 2013–2025 {#tbl-exc-revenue}")
+```
+
+Shares are of the workbooks' total tax revenue and of nominal GDP (current prices, 2013 base).
+"Excises" is the workbooks' own line, equal to Excise Duty plus Petroleum Tax up to rounding. Act
+878 was notified in the Gazette in November 2014; the 2013 and 2014 figures precede it.
+
+```{python}
+#| echo: false
+#| output: asis
+import csv
+from ppg_core.quarto import racine
+rows = list(csv.DictReader(open(racine() / "data" / "revenue-yield.csv", encoding="utf-8")))
+print("| Year | ESLA Proceeds | ESLA Proceeds,<br>% of GDP |")
+print("|---|--:|--:|")
+for r in rows:
+    if r["esla"]:
+        print(f"| {r['annee']} | {float(r['esla']):,.1f} | {100 * float(r['esla']) / float(r['gdp']):.2f} |")
+print()
+print(": Energy sector levies recorded as \"ESLA Proceeds\" (other revenue, outside tax revenue), "
+      "central government, GH¢ million, provisional outturn of each year, 2016–2025 {#tbl-exc-esla}")
+```
+
+The line first appears in the 2016 workbook. It is recorded under other revenue and is not part of
+tax revenue; it is therefore not expressed as a share of tax revenue and is never added to the
+"Excises" of @tbl-exc-revenue.
+
+::: {.callout-note title="Limits of these series"}
+- Each year is the provisional outturn printed in that year's workbook; later revisions are not
+  carried back.
+- The workbooks do not say whether the "Excise Duty" line covers both imported and locally
+  manufactured goods, and give no breakdown by product (drinks, tobacco, plastics). The line is
+  therefore not attributed to particular rates of the schedule.
+- "Petroleum Tax" includes the Road Fund and Energy Fund levies as sub-lines; the legal basis of
+  the remainder is not established (@sec-exc-petroleum). The movements of 2015 and 2025 are given
+  as recorded, without explanation.
+- The Ministry of Finance classifies the Road Fund and Energy Fund levies within "Excises" and the
+  other energy sector levies within other revenue. The two sets are shown separately here.
+- Total tax revenue, the denominator of the shares, is net of tax refunds from 2018 only, as
+  explained in the [VAT volume](../vat/index.html#sec-vat-revenue). GDP for 2024 is revised and
+  for 2025 provisional [@gh-gss-agdp-production].
+:::
+
+::: {.callout-note title="What is not yet established"}
+- The text of Act 1093 (April 2023) and its commencement clause: which of the changes listed in
+  @sec-exc-amendments it made, and from when they applied, cannot be stated.
+- The fate of the 2015 proposal to tax cigarettes and cigars at 175%, and the date of Act 903.
+- The rates of the excise regime under PNDCL 330 before 2014, and those of the malt, beer and
+  cider lines as assented to in November 2014.
+- The texts of the Energy Sector Levies Act, 2015 (Act 899) and of the Special Petroleum Tax Act,
+  2014 (Act 879), and so the rates before April 2025.
+- The rate of the Communications Service Tax after 2013.
+:::

@@ -4,6 +4,13 @@
 # aux ss. 3 et 63 ; avis SSNIT). Les clés citées figurent dans
 # site/en/social-contributions/references.json. Entrées en `valide` : terme et définition lus
 # sur le texte officiel.
+# Entrées du volume excise (GUI-51, passe 2 : définitions). Édition anglaise seule ; termes et définitions lus
+# sur les copies officielles : Excise Duty Act, 2014 (Act 878, texte consolidé du registre BRR, avec les
+# modifications de l'Act 903 ; s. 1, 5, 37 et First Schedule), Act 1108 (2023, First Schedule substituée),
+# Energy Sector Levies Act, 2025 (Act 1135) modifié par les Acts 1141 et 1145, et Act 864 (2013, avec son
+# exposé des motifs). Les clés citées (gh-act-878-2014, gh-act-1108-2023, gh-act-1135-2025, gh-act-1141-2025,
+# gh-act-1145-2025, gh-act-864-2013) figurent dans site/en/excise/references.json. Entrées en `valide` :
+# terme et définition lus au texte officiel. Aucune entrée du volume excise n'est laissée `provisoire`.
 entries:
 - id: three-tier-pension-scheme
   acronyme: null
@@ -150,3 +157,157 @@ entries:
       law; the Income Tax Act, 2015 (s. 96) speaks of an "approved retirement fund", that is the
       Trust or a registered occupational, provident fund or personal pension scheme.
     synonymes: [approved retirement fund]
+- id: excise-duty
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-878-2014, locator: "ss. 1, 37 (“excise duty”)"}
+  references: []
+  voir_aussi: [excisable-goods, specific-duty, ex-factory-price]
+  en:
+    terme: Excise duty
+    definition: >
+      The duty imposed by the Excise Duty Act, 2014 (Act 878) on the goods specified in the First Schedule, whether manufactured in Ghana or imported, at the rates specified there, together with any amount required to be brought to account as excise duty or otherwise considered to be excise duty under the Act.
+    synonymes: []
+- id: excisable-goods
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-878-2014, locator: "s. 37 (“excisable goods”)"}
+  references: []
+  voir_aussi: [excise-duty]
+  en:
+    terme: Excisable goods
+    definition: >
+      The goods specified in the First Schedule to the Excise Duty Act, 2014 (Act 878), which Act 1108 of 2023 substituted.
+    synonymes: []
+- id: ex-factory-price
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-878-2014, locator: "ss. 5(3), 37 (“ex factory price”)"}
+  references: []
+  voir_aussi: [excise-duty, excisable-goods]
+  en:
+    terme: Ex-factory price
+    definition: >
+      The sum of all costs to manufacture the goods and all profits that the manufacturer takes or is expected to take if the goods are sold in comparable circumstances between unrelated parties in the open market, as the Commissioner-General considers appropriate. The value of locally manufactured goods for excise duty is at least that price.
+    synonymes: []
+- id: entered-for-home-use
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-878-2014, locator: "s. 37 (“entered for home use”)"}
+  references: []
+  voir_aussi: [excise-warehouse, excise-duty]
+  en:
+    terme: Entered for home use
+    definition: >
+      For imported excisable goods, their entry for home use under the customs law (PNDCL 330), or an import considered under either Act to have been so entered; for goods manufactured in Ghana, their first removal, other than a removal of those goods from a warehouse.
+    synonymes: []
+- id: excise-warehouse
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-878-2014, locator: "s. 37 (“warehouse”)"}
+  references: []
+  voir_aussi: [entered-for-home-use, excisable-goods]
+  en:
+    terme: Warehouse
+    definition: >
+      A place approved by the Commissioner-General for the deposit, keeping, manufacture or securing of excisable goods.
+    synonymes: [excise warehouse]
+- id: local-raw-material-content
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-1108-2023, locator: "First Schedule as substituted, malt drink and beer, stout other than indigenous beer"}
+  references: [gh-act-878-2014]
+  voir_aussi: [excise-duty]
+  en:
+    terme: Percentage use of local raw material
+    definition: >
+      The heading under which the First Schedule sets the duty rate on malt drink, and on beer and stout other than indigenous beer, in three tiers: less than 50 per cent, 50 to 70 per cent and above 70 per cent of local raw material.
+    synonymes: []
+- id: specific-duty
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-1108-2023, locator: "First Schedule as substituted, cigarettes, cigars and electronic cigarette liquids"}
+  references: [gh-act-878-2014]
+  voir_aussi: [excise-duty]
+  en:
+    terme: Specific duty
+    definition: >
+      A fixed amount of duty per unit of measurement other than value, as opposed to a percentage of value: the First Schedule as substituted by Act 1108 adds one to the percentage duty, 28 pesewas per stick on cigarettes and cigars and 50 pesewas per millilitre on electronic cigarette liquids. Under s. 5(1) of Act 878, a retail container marked, labelled or commonly sold as holding a number of units is taken to hold that number.
+    synonymes: [duty by reference to a unit of measurement]
+- id: plastic-waste-recycling-fund
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-878-2014, locator: "First Schedule, note 2 (text of 2014)"}
+  references: [gh-act-1108-2023]
+  voir_aussi: [excise-duty]
+  en:
+    terme: Plastic Waste Recycling Fund
+    definition: >
+      The fund into which, under note 2 to the First Schedule of Act 878 as enacted in 2014, not less than fifty percent of the revenue from the duty on plastics (Tariff No. 7) was to be paid. The First Schedule substituted by Act 1108 (2023) contains no such note.
+    synonymes: []
+- id: energy-sector-levies
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-1135-2025, locator: "ss. 1, 2, 7; Schedule"}
+  references: [gh-act-1141-2025, gh-act-1145-2025]
+  voir_aussi: [energy-sector-shortfall-and-debt-repayment-levy, road-fund-levy, energy-fund-levy, public-lighting-levy]
+  en:
+    terme: Energy sector levies
+    definition: >
+      The levies imposed by section 1 of the Energy Sector Levies Act, 2025 (Act 1135) at the rates and for the purposes set out in its Schedule, which the Act consolidates; it repeals the Energy Sector Levies Acts of 2015, 2017, 2019 and 2021 (Acts 899, 946, 997 and 1064). The Schedule lists five levies, collected by the Ghana Revenue Authority or by electricity suppliers.
+    synonymes: [ESLA]
+- id: energy-sector-shortfall-and-debt-repayment-levy
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-1135-2025, locator: "ss. 1, 3; Schedule, row 1"}
+  references: [gh-act-1141-2025, gh-act-1145-2025]
+  voir_aussi: [energy-sector-levies]
+  en:
+    terme: Energy Sector Shortfall and Debt Repayment Levy
+    definition: >
+      A levy in the Schedule to the Energy Sector Levies Act, 2025, charged per litre on petrol, diesel, naphtha, fuel oil and marine gas oil and per kilogramme on liquefied petroleum gas, for the payment of energy sector shortfalls and energy sector legacy debts; its proceeds go to the Energy Sector Support Account. Acts 1141 and 1145 of 2025 raised its rates.
+    synonymes: []
+- id: road-fund-levy
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-1135-2025, locator: "Schedule, row 2"}
+  references: [gh-act-1145-2025]
+  voir_aussi: [energy-sector-levies, energy-fund-levy]
+  en:
+    terme: Road Fund Levy
+    definition: >
+      A levy in the Schedule to the Energy Sector Levies Act, 2025, of GHp 48 per litre on petrol, diesel and naphtha, and on marine gas oil since Act 1145, to support the maintenance of roads.
+    synonymes: []
+- id: energy-fund-levy
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-1135-2025, locator: "Schedule, row 3"}
+  references: [gh-act-1145-2025]
+  voir_aussi: [energy-sector-levies, road-fund-levy]
+  en:
+    terme: Energy Fund Levy
+    definition: >
+      A levy in the Schedule to the Energy Sector Levies Act, 2025, of GHp 1 per litre on petrol, diesel, fuel oil and naphtha, and on marine gas oil since Act 1145, and of GHp 1 per kilogramme on kerosene, to support the activities of the Energy Commission.
+    synonymes: []
+- id: public-lighting-levy
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-1135-2025, locator: "Schedule, row 4"}
+  references: []
+  voir_aussi: [energy-sector-levies]
+  en:
+    terme: Public Lighting Levy
+    definition: >
+      A levy in the Schedule to the Energy Sector Levies Act, 2025, of three per cent per kWh of electricity charged on all categories of consumers, collected by the electricity suppliers, to support the cost of traffic lights, street lights, public lights and highways.
+    synonymes: []
+- id: communications-service-tax
+  acronyme: null
+  statut: valide
+  source_definition: {ref: gh-act-864-2013, locator: "s. 1 (substituting s. 1(1) of Act 754); explanatory memorandum"}
+  references: []
+  voir_aussi: [excise-duty]
+  en:
+    terme: Communications Service Tax
+    definition: >
+      A tax imposed by section 1 of the Communications Service Tax Act, 2008 (Act 754), as substituted by Act 864 of 2013, and levied on charges payable by a user of an electronic communications service, other than private electronic communications services; recharges count as charges for usage. The memorandum to Act 864 says the tax was intended as an excise tax.
+    synonymes: []

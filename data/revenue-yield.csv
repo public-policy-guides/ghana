@@ -1,14 +1,14 @@
-annee,tax_revenue,tax_refunds,vat,vat_domestic,vat_external,nhil,getfund,import_exemptions,personal,paye,self_employed,taxes_income_property,taxes_domestic_goods_services,taxes_international_trade,gdp,fichier,paye_note
-2013,14307.7,,3317.1,1333.7,1983.4,647.7,,842.0,2549.0,2367.5,181.6,6301.7,4833.0,3173.0,124477.6,2013-fiscal-data-provisional.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2014,19229.8,,4671.6,1915.1,2756.6,781.7,,1217.7,3219.2,2999.8,219.4,8486.6,6434.3,4308.9,158684.0,2014-fiscal-data-jan-dec-provisional.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2015,24140.9,,6254.4,2765.5,3488.9,1018.7,,2058.7,3570.2,3309.9,260.4,8706.5,9926.8,5507.6,183525.6,2015-fiscal-data-jan-dec-provisional.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2016,25728.7,,7129.7,3021.9,4107.8,1119.5,,,3702.4,3465.6,236.8,9106.9,12231.3,4390.4,219594.6,2016-fiscal-data-jan-dec-provisional.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2017,32227.6,,8549.4,3557.1,4992.3,1376.2,,,5191.3,4859.0,332.2,13398.1,13344.8,5484.7,262798.0,2017-fiscal-data-jan-dec.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2018,37784.2,-2124.7,8892.7,3980.3,4912.4,1501.0,555.4,,6648.6,6269.9,378.7,18776.4,15030.4,6102.1,308587.4,2018-fiscal-data-jan-dec.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2019,45639.4,-2470.2,9330.1,5208.7,4121.4,1745.2,1744.8,,7734.2,7313.1,421.1,22683.1,17151.7,5410.0,356544.3,2019-fiscal-data-jan-dec.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2020,44447.8,-2586.7,9207.5,5301.5,3906.0,1804.5,1816.8,,7901.3,7507.1,394.2,23728.6,17792.1,5513.8,391940.7,2020-fiscal-data-jan-dec-v3.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2021,56533.1,-3116.7,12480.1,7178.7,5301.4,2494.7,2496.4,,9724.6,9250.3,474.4,27971.4,24733.5,6944.9,461694.9,2021-fiscal-data-jan-dec-v2.xlsx,PAYE = line Personal; personal = Personal + Self Employed
-2022,75548.2,-4116.2,15950.8,8941.0,7009.8,3775.4,3776.5,,12648.9,11994.6,654.3,38424.5,31391.8,9848.2,614336.3,2022-fiscal-data-jan-dec.xlsx,
-2023,110019.3,-6160.3,25547.2,14382.3,11164.9,5334.3,5335.8,,16966.8,16009.7,957.1,56519.9,45726.4,13933.2,887748.1,2023-fiscal-data-jan-dec.xlsx,
-2024,151155.0,-8003.7,33683.8,16745.3,16938.4,7160.3,7160.6,,23604.5,22147.4,1457.1,78742.0,60499.2,19917.5,1182799.3,2024-fiscal-data-jan-dec.xlsx,
-2025,183987.2,-8757.9,42904.2,23656.8,19247.4,9897.6,9838.9,,26889.3,25361.6,1527.7,95238.5,74202.1,23304.5,1434114.7,2025-fiscal-data-jan-dec-v2.xlsx,
+annee,tax_revenue,tax_refunds,vat,vat_domestic,vat_external,nhil,getfund,import_exemptions,personal,paye,self_employed,taxes_income_property,taxes_domestic_goods_services,taxes_international_trade,gdp,fichier,paye_note,excises,excise_duty,petroleum_tax,esla,cst
+2013,14307.7,,3317.1,1333.7,1983.4,647.7,,842.0,2549.0,2367.5,181.6,6301.7,4833.0,3173.0,124477.6,2013-fiscal-data-provisional.xlsx,PAYE = line Personal; personal = Personal + Self Employed,694.2,169.2,525.1,,174.0
+2014,19229.8,,4671.6,1915.1,2756.6,781.7,,1217.7,3219.2,2999.8,219.4,8486.6,6434.3,4308.9,158684.0,2014-fiscal-data-jan-dec-provisional.xlsx,PAYE = line Personal; personal = Personal + Self Employed,764.3,146.8,617.5,,216.6
+2015,24140.9,,6254.4,2765.5,3488.9,1018.7,,2058.7,3570.2,3309.9,260.4,8706.5,9926.8,5507.6,183525.6,2015-fiscal-data-jan-dec-provisional.xlsx,PAYE = line Personal; personal = Personal + Self Employed,2401.9,238.6,2163.4,,251.8
+2016,25728.7,,7129.7,3021.9,4107.8,1119.5,,,3702.4,3465.6,236.8,9106.9,12231.3,4390.4,219594.6,2016-fiscal-data-jan-dec-provisional.xlsx,PAYE = line Personal; personal = Personal + Self Employed,3643.3,297.3,3346.1,1646.0,338.8
+2017,32227.6,,8549.4,3557.1,4992.3,1376.2,,,5191.3,4859.0,332.2,13398.1,13344.8,5484.7,262798.0,2017-fiscal-data-jan-dec.xlsx,PAYE = line Personal; personal = Personal + Self Employed,3090.3,339.0,2751.3,1969.7,328.9
+2018,37784.2,-2124.7,8892.7,3980.3,4912.4,1501.0,555.4,,6648.6,6269.9,378.7,18776.4,15030.4,6102.1,308587.4,2018-fiscal-data-jan-dec.xlsx,PAYE = line Personal; personal = Personal + Self Employed,3661.2,319.3,3341.9,1816.7,420.0
+2019,45639.4,-2470.2,9330.1,5208.7,4121.4,1745.2,1744.8,,7734.2,7313.1,421.1,22683.1,17151.7,5410.0,356544.3,2019-fiscal-data-jan-dec.xlsx,PAYE = line Personal; personal = Personal + Self Employed,3919.2,387.2,3532.0,1898.1,412.3
+2020,44447.8,-2586.7,9207.5,5301.5,3906.0,1804.5,1816.8,,7901.3,7507.1,394.2,23728.6,17792.1,5513.8,391940.7,2020-fiscal-data-jan-dec-v3.xlsx,PAYE = line Personal; personal = Personal + Self Employed,4403.8,415.2,3988.6,2748.7,559.4
+2021,56533.1,-3116.7,12480.1,7178.7,5301.4,2494.7,2496.4,,9724.6,9250.3,474.4,27971.4,24733.5,6944.9,461694.9,2021-fiscal-data-jan-dec-v2.xlsx,PAYE = line Personal; personal = Personal + Self Employed,5958.1,543.3,5414.8,3193.0,528.4
+2022,75548.2,-4116.2,15950.8,8941.0,7009.8,3775.4,3776.5,,12648.9,11994.6,654.3,38424.5,31391.8,9848.2,614336.3,2022-fiscal-data-jan-dec.xlsx,,5019.7,540.2,4479.5,5073.4,712.6
+2023,110019.3,-6160.3,25547.2,14382.3,11164.9,5334.3,5335.8,,16966.8,16009.7,957.1,56519.9,45726.4,13933.2,887748.1,2023-fiscal-data-jan-dec.xlsx,,5586.8,900.2,4686.6,5059.6,663.2
+2024,151155.0,-8003.7,33683.8,16745.3,16938.4,7160.3,7160.6,,23604.5,22147.4,1457.1,78742.0,60499.2,19917.5,1182799.3,2024-fiscal-data-jan-dec.xlsx,,6799.9,1292.2,5507.7,4928.5,931.1
+2025,183987.2,-8757.9,42904.2,23656.8,19247.4,9897.6,9838.9,,26889.3,25361.6,1527.7,95238.5,74202.1,23304.5,1434114.7,2025-fiscal-data-jan-dec-v2.xlsx,,5655.9,1701.6,3954.4,10335.6,1984.3

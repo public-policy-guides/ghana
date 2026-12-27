@@ -19,8 +19,8 @@ site:
   bibliography:
   - references.json
   - ../references.json
-  objet: Ghana's value added tax since 2013, its personal income tax schedule since 2015 and its pension contributions
-    since 2008, each value dated and tied to the Act that set it.
+  objet: Ghana's value added tax since 2013, its excise duties since 2014, its personal income tax schedule since 2015
+    and its pension contributions since 2008, each value dated and tied to the Act that set it.
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
   volume_mono_chapitre: entree
@@ -44,6 +44,18 @@ parties:
     adjacent_topics:
     - {topic: The personal income tax schedule, volume: income-tax}
     - {topic: Social security contributions, volume: social-contributions}
+  - slug: excise
+    titre: Excise duties and product levies
+    resume: The excise duty on drinks, tobacco and plastics under the Excise Duty Act, 2014, its schedule
+      as substituted in December 2023, and the levies on petroleum products and electricity consolidated
+      in 2025.
+    chapitres:
+    - index.qmd
+    - _excise.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: The value added tax and its levies, volume: vat}
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
   resume: Current taxes on income and social contributions paid by households.

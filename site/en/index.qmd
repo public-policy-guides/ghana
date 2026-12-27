@@ -7,18 +7,26 @@ format:
 ---
 
 ::: {.objet-precis}
-Ghana's value added tax since 2013, its personal income tax schedule since 2015 and its pension contributions since 2008, each value dated and tied to the Act that set it.
+Ghana's value added tax since 2013, its excise duties since 2014, its personal income tax schedule since 2015 and its pension contributions since 2008, each value dated and tied to the Act that set it.
 :::
 
 ## Parts
 
 ::: {.sommaire-parties}
 
+### III. Generation and allocation of primary income {#partie-1}
+
+[Generation and allocation of primary income accounts]{.etiquette-compte}
+
+Taxes on products, levied on sales and imports of goods and services.
+
 - [Value added tax](./vat/)
 
   The VAT rate, the NHIL, the GETFund and COVID-19 levies, the flat rate schemes and the registration threshold, Act by Act since 2013.
 
-  [Generation and allocation of primary income accounts]{.etiquette-compte}
+- [Excise duties and product levies](./excise/)
+
+  The excise duty on drinks, tobacco and plastics under the Excise Duty Act, 2014, its schedule as substituted in December 2023, and the levies on petroleum products and electricity consolidated in 2025.
 
 ### IV. Secondary distribution of income {#partie-2}
 

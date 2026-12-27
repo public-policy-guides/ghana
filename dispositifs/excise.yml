@@ -1,0 +1,150 @@
+# Dispositif « droits d'accise et prélèvements sur produits » (Ghana).
+# Établi à partir des textes lus (2026-12-27) : docs/notes/note-documentaire-accises.md, §10 (contrôle
+# juridique) ; chapitre site/en/excise/_excise.qmd.
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert. Statut : verifie (texte primaire lu) |
+# a_reconstituer (texte primaire non lu, ou lu sous forme de projet de loi).
+# Date d'effet : une loi sans clause de commencement entre en vigueur à sa publication au Gazette
+# (Interpretation Act, 2009 (Act 792), s. 17(1), 18(1), comme dans dispositifs/vat.yml). Les Acts
+# 1108, 1135, 1141 et 1145 n'ont pas de clause de commencement ; la GRA a appliqué l'Act 1108 au
+# 1er janvier 2024 (avis du 31/01/2024) : date administrative, notée à part.
+# Paramètres suivis : barème de la First Schedule de l'Act 878 (boissons, alcools, tabac, plastiques) ;
+# prélèvements de l'Act 1135 (Energy Sector Shortfall and Debt Repayment Levy, Road Fund, Energy Fund,
+# Public Lighting, National Electrification Scheme) ; Communications Service Tax.
+
+id: excise
+titre: Excise duties and product levies
+etapes:
+  - id: act-878-2014
+    periode: "12 novembre 2014 — en vigueur (barème substitué en 2015 et 2023)"
+    date_assentiment: 2014-11-07
+    date_journal_officiel: 2014-11-12
+    date_effet: "2014-11-12 (publication au Gazette)"
+    nature: >
+      Excise Duty Act, 2014 (Act 878), s. 1: excise duty on the goods of the First Schedule,
+      manufactured in Ghana or imported, at the rates of that Schedule; value at least the ex-factory
+      price (s. 5); duty due on entry for home use (ss. 6-8). Original schedule (consolidated copy):
+      wine 22.5%, spirits 25%, cigarettes and cigars 150%, plastics 10% with at least half of the
+      revenue paid into the Plastic Waste Recycling Fund.
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Excise Duty Act, 2014 (Act 878), consolidated copy"
+        article: "ss. 1, 5-8, 35, 37 ; First Schedule"
+        url: "https://brr.gov.gh/acc/registry/docs/EXCISE%20DUTY%20ACT,%202014%20(ACT%20878).pdf"
+
+  - id: amendement-tabac-2015
+    periode: "2015 (date et numéro d'Act non établis)"
+    nature: >
+      Excise Duty (Amendment) Bill, 2015: cigarettes and cigars from 150% to 175% (Gazette notification
+      of the Bill, 16 June 2015). Act not found; the consolidated copy of Act 878 still shows 150%.
+    portee: ajustement
+    statut: a_reconstituer
+    textes:
+      - titre: "Excise Duty (Amendment) Bill, 2015"
+        article: "dépôt du Parlement, item 454196ac… (UUID complet à relever)"
+
+  - id: act-903-2015
+    periode: "2015 (date non établie) — 31 décembre 2023"
+    nature: >
+      Excise Duty (Amendment) (No. 2) Act, 2015 (Act 903), known through the footnotes of the
+      consolidated Act 878 and its Bill of 27 November 2015: malt drink and beer lines substituted
+      (three bands of local raw material content), cider beer at 17.5%. Act text not read.
+    portee: ajustement
+    statut: a_reconstituer
+    textes:
+      - titre: "Excise Duty (Amendment) (No. 2) Bill, 2015"
+        article: "dépôt du Parlement, item 29126aef… (UUID complet à relever)"
+
+  - id: act-1093-2023
+    periode: "avril 2023 — 31 décembre 2023"
+    date_journal_officiel: 2023-04-03
+    nature: >
+      Excise Duty (Amendment) Act, 2023 (Act 1093). Official text not found; content not established
+      (the chapter cites its existence only).
+    portee: ajustement
+    statut: a_reconstituer
+    textes: []
+
+  - id: act-1108-2023
+    periode: "29 décembre 2023 — en vigueur"
+    date_assentiment: 2023-12-29
+    date_journal_officiel: 2023-12-29
+    date_effet: "2023-12-29 (publication au Gazette) ; appliqué par la GRA au 2024-01-01 (avis du 31/01/2024)"
+    nature: >
+      Excise Duty (Amendment) (No. 2) Act, 2023 (Act 1108): whole First Schedule substituted. Waters,
+      soft drinks and juices 20%; malt drink 20 / 12.5 / 10%; beer 47.5 / 32.5 / 10%; cider beer 47.5%;
+      wine 45%; spirits 50%; akpeteshie 20%; cigarettes and cigars 50% plus 28 pesewas per stick;
+      other tobacco GH¢280 per kg; e-cigarette liquids 50% plus 50 pesewas per ml; e-cigarettes 50%;
+      plastics 5%; textiles and pharmaceuticals 0%.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Excise Duty (Amendment) (No. 2) Act, 2023 (Act 1108)"
+        article: "s. 1 ; First Schedule"
+        url: "https://ir.parliament.gh/handle/123456789/3972"
+      - titre: "GRA, Implementation of New Tax Laws and Amendments (public notice, 31 January 2024)"
+        url: "https://gra.gov.gh/implementation-of-new-tax-laws-and-amendments/"
+
+  - id: act-864-2013
+    periode: "15 juillet 2013 — en vigueur"
+    date_assentiment: 2013-07-12
+    date_journal_officiel: 2013-07-15
+    date_effet: "2013-07-15 (publication au Gazette)"
+    nature: >
+      Communications Service Tax (Amendment) Act, 2013 (Act 864), s. 1: tax levied on charges payable
+      by a user of an electronic communications service; top-ups count as charges (s. 1(3)). The
+      memorandum states that the tax "was intended as an excise tax". Current rate not read in an Act.
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Communications Service Tax (Amendment) Act, 2013 (Act 864)"
+        article: "s. 1 ; memorandum"
+        url: "https://gra.gov.gh/wp-content/uploads/2022/02/Communications-Service-Tax-Amendment.-Act-2013..pdf"
+
+  - id: act-1135-2025
+    periode: "2 avril 2025 — en vigueur"
+    date_assentiment: 2025-04-02
+    date_journal_officiel: 2025-04-02
+    date_effet: "2025-04-02 (publication au Gazette)"
+    nature: >
+      Energy Sector Levies Act, 2025 (Act 1135): consolidates the energy sector levies; s. 7 repeals
+      Acts 899, 946, 997 and 1064. Schedule: Energy Sector Shortfall and Debt Repayment Levy GHp 95 /
+      93 / 95 / 4 / 3 per litre (petrol, diesel, naphtha, fuel oil, marine gas oil), GHp 73 per kg of
+      LPG; Road Fund Levy GHp 48 per litre; Energy Fund Levy GHp 1 per litre (and per kg of kerosene);
+      Public Lighting Levy 3% per kWh; National Electrification Scheme Levy 2% per kWh.
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Energy Sector Levies Act, 2025 (Act 1135)"
+        article: "ss. 1-3, 7, 8 ; Schedule"
+        url: "https://repository.parliament.gh/items/5824a39c-5f78-4bee-8285-9479ffd20f01"
+
+  - id: act-1141-2025
+    periode: "4 juin 2025 — en vigueur (gasoil marin modifié le 29/07/2025)"
+    date_assentiment: 2025-06-04
+    date_journal_officiel: 2025-06-04
+    date_effet: "2025-06-04 (publication au Gazette)"
+    nature: >
+      Energy Sector Levies (Amendment) Act, 2025 (Act 1141): Shortfall and Debt Repayment Levy raised to
+      GHp 195 / 193 / 195 / 24 / 23 per litre, LPG GHp 73 per kg (read on the page image).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Act 1141 (2025)"
+        article: "Schedule"
+        url: "https://repository.parliament.gh/items/7e52ec22-a1ba-4450-a371-4c057f031b3e"
+
+  - id: act-1145-2025
+    periode: "29 juillet 2025 — en vigueur"
+    date_assentiment: 2025-07-29
+    date_journal_officiel: 2025-07-29
+    date_effet: "2025-07-29 (publication au Gazette)"
+    nature: >
+      Act 1145 (2025): marine gas oil under the Shortfall and Debt Repayment Levy at GHp 193 per litre;
+      marine gas oil added to the Road Fund Levy (48) and the Energy Fund Levy (1).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Act 1145 (2025)"
+        article: "Schedule"
+        url: "https://repository.parliament.gh/items/f42c3c35-9ca1-4cf0-8007-3c32a3a048f3"
