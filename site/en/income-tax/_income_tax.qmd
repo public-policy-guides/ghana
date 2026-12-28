@@ -26,20 +26,21 @@ the Gazette [@gh-act-792-2009, ss. 17(1) and 18(1)]; that date is printed at the
 [@gh-act-792-2009, s. 18(4)]. The dates of effect below follow that rule. For 2026, the Ghana
 Revenue Authority (GRA) applies the new schedule from the first day of the following month.
 
-| Act | Gazette notification | 0% band up to (GH¢) | Top rate | Top rate above (GH¢) | Basis |
+| Act | Gazette notification | Bands | Top rate | Bands and thresholds | Basis |
 |---|---|---|---|---|---|
-| Act 896 (2015), original | 1 Sep 2015 | 1,584 | 25% | 31,680 | text of the Act |
-| Act 902 (2015) | 30 Dec 2015 | 2,592 | 25% | 38,880 | text of the Act |
-| Act 956 (2017) | 29 Dec 2017 | 3,132 | 25% | 38,892 | text of the Act |
-| Act 973 (2018) | 1 Aug 2018 | 3,132 | 35% | 120,000 | text of the Act |
-| Act 979 (2018) | 31 Dec 2018 | 3,456 | 30% | 240,000 | text of the Act |
-| Act 1007 (2019) | 30 Dec 2019 | 3,828 | 30% | 240,000 | text of the Act |
-| Act 1071 (2021) | 31 Dec 2021 | 4,380 | 30% | 240,000 | text of the Act |
-| Act 1094 (2023) | 3 Apr 2023 | 4,824 | 35% | 600,000 | text of the Act |
-| Act 1111 (2023) | 29 Dec 2023 | 5,880 | 35% | 600,000 | text of the Act (bands inconsistent) |
-| Act 1178 (2026) | 26 Aug 2026 | 7,056 | 35% | 600,000 | text of the Act |
+| Act 896 (2015), original | 1 Sep 2015 | 5 | 25% | @tbl-pit-2015 | text of the Act |
+| Act 902 (2015) | 30 Dec 2015 | 5 | 25% | @tbl-pit-2015 | text of the Act |
+| Act 956 (2017) | 29 Dec 2017 | 5 | 25% | @tbl-pit-2015 | text of the Act |
+| Act 973 (2018) | 1 Aug 2018 | 6 | 35% | @tbl-pit-2018 | text of the Act |
+| Act 979 (2018) | 31 Dec 2018 | 6 | 30% | @tbl-pit-2018 | text of the Act |
+| Act 1007 (2019) | 30 Dec 2019 | 6 | 30% | @tbl-pit-2018 | text of the Act |
+| Act 1071 (2021) | 31 Dec 2021 | 6 | 30% | @tbl-pit-2018 | text of the Act |
+| Act 1094 (2023) | 3 Apr 2023 | 7 | 35% | @tbl-pit-2023 | text of the Act |
+| Act 1111 (2023) | 29 Dec 2023 | 7 | 35% | @tbl-pit-2023 | text of the Act (bands inconsistent) |
+| Act 1178 (2026) | 26 Aug 2026 | 7 | 35% | @tbl-pit-2023 | text of the Act |
 
-: Successive schedules for resident individuals {#tbl-pit-schedules}
+: Successive schedules for resident individuals (number of bands and top rate; the bands of each
+schedule are in the table of its period) {#tbl-pit-schedules}
 
 The chargeable income of a non-resident individual was taxed at a flat 20% under the original
 Act [@gh-act-896-2015, First Schedule, para. 1(2)], and at a flat 25% since Act 973
