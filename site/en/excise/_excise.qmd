@@ -272,21 +272,18 @@ changes, which may have been made in part by Act 1093 [@gh-act-878-2014; @gh-act
 
 Each line, before and after, is set out in @tbl-exc-schedule.
 
-::: {.chronologie-repliable titre="Excise Duty Act: amending Acts and Bills, 2014–2023, with what is established of each"}
+::: {.chronologie-repliable titre="Excise Duty Act: Bills and regulations, 2015–2022, with what is established of each"}
 | Date | Text | Effect | Content established |
 |---|---|---|---|
-| [7 November 2014]{.insecable} (assent); [12 November 2014]{.insecable} (Gazette) | Excise Duty Act, 2014 (Act 878) | founding law | text read (consolidated to Act 903) |
 | [16 June 2015]{.insecable} (Gazette of the Bill) | Excise Duty (Amendment) Bill, 2015 | proposed: cigarettes and cigars 150% → 175% | Bill only; Act, if any, not identified |
 | [27 November 2015]{.insecable} (memorandum) | Excise Duty (Amendment) (No. 2) Bill, 2015 | proposed: malt and beer in three bands; cider 17.5% | Bill read |
-| 2015 | Excise Duty (Amendment) (No. 2) Act, 2015 (Act 903) | malt, beer and cider lines substituted | through the consolidated text only; date not established |
 | 2016 | Excise Duty Regulations, 2016 (L.I. 2242) | regulations under s. 36 | title only |
 | 2022 | Excise Duty (Amendment) Bill, 2022 | — | title only |
-| April 2023 | Excise Duty (Amendment) Act, 2023 (Act 1093) | — | existence only |
-| [29 December 2023]{.insecable} | Excise Duty (Amendment) (No. 2) Act, 2023 (Act 1108) | First Schedule substituted; applied from 1 January 2024 (GRA notice) | text read |
 
-: Amending Acts, Bills and regulations of the Excise Duty Act, 2014–2023 {#tbl-exc-register}
+: Bills and regulations of the Excise Duty Act, 2015–2022; the Acts are in @tbl-exc-steps
+{#tbl-exc-register}
 
-Source: [@gh-act-878-2014; @gh-act-1108-2023; @gra-notice-new-tax-laws-2024]. The Excise Tax
+Source: [@gh-excise-bill-2015; @gh-excise-bill-2015-no2; @gh-act-878-2014, s. 36]. The Excise Tax
 Stamp Act (Act 873), which governs tax stamps on excisable goods, is not covered.
 :::
 
