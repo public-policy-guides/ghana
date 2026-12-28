@@ -10,7 +10,7 @@ sans copie ici.
 - **Sources et corpus** : `${POLICY_GUIDES_SOURCES}/ghana`, soit `~/data/policy-guides-sources/ghana` (dépôt privé `benjello/policy-guides-sources-ghana`).
 - **Agents** : génériques du socle, câblés par `socle.toml` (`ppg-agents --configure .`) ; ne jamais éditer les fichiers
   générés (`.claude/agents/`, `opencode.json`, `.pi/settings.json`). Convention :
-  `../core/docs/conventions/socle-et-surcharges.md`.
+  `../core/docs/conventions/core-et-surcharges.md`.
 - **Structure** : `structure-en.yml` ; `ppg-structure` en tire les `_quarto.yml` (convention
   `../core/docs/conventions/structure-volume.md`).
 - **Données d'enquête** : aucune analyse de lot dans ce dépôt public ; fiche « données » du pays dans le dépôt privé
