@@ -16,7 +16,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "44e77b4bf40209f4bac9cfcd5cf31ca1f6cd37e5",
    "figures": 0,
-   "mots_prose": 847,
+   "mots_prose": 1288,
    "n_cellules": 0,
    "titres": [
     "Table of contents",
@@ -38,12 +38,12 @@
    ]
   },
   "en/excise/index.html": {
-   "empreinte": "2feb507289d6b83d90f934aa32c777688a8d1e29",
-   "empreinte_cellules": "5ba11fba2a62cde8236da843881c02718f06c1ee",
+   "empreinte": "bddf1d895c13b78811e01e00e6556fffc93c7c7c",
+   "empreinte_cellules": "b6dbbfda115e591cab29b69e8c459449c5eac786",
    "empreinte_titres": "4708a3856f9a5b47e30aa2d779e859ce09a6f481",
    "figures": 0,
-   "mots_prose": 5160,
-   "n_cellules": 390,
+   "mots_prose": 5180,
+   "n_cellules": 374,
    "titres": [
     "Table of contents",
     "Excise duties and product levies",
@@ -82,8 +82,8 @@
    "titres": []
   },
   "en/income-tax/index.html": {
-   "empreinte": "1559ccecad04f91fbc2db635bb7e68bb78b53830",
-   "empreinte_cellules": "d0d97a9a760d2d513753b56fb11bb4b83e0f0486",
+   "empreinte": "83749c94cdee485941cfc05ce52746252ec80c2a",
+   "empreinte_cellules": "f62dab7786a9f3747a9fb72da712848e1c241f1a",
    "empreinte_titres": "896b662abfb5bc1a3aebab302c961fb2ecebab83",
    "figures": 0,
    "mots_prose": 2298,
