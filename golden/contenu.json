@@ -1,7 +1,22 @@
 {
  "format": 2,
- "n_pages": 14,
+ "n_pages": 15,
  "pages": {
+  "en/a-propos.html": {
+   "empreinte": "8670b47d18e5b69d666a5632d8eab2f36060cb1d",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "1e9e5ae85f98505179593a69d6a3735f4b58729f",
+   "figures": 0,
+   "mots_prose": 359,
+   "n_cellules": 0,
+   "titres": [
+    "About this guide",
+    "What this guide is",
+    "How to contribute",
+    "Writing and artificial intelligence",
+    "Licence and citation"
+   ]
+  },
   "en/excise/_excise.html": {
    "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
@@ -101,17 +116,18 @@
    ]
   },
   "en/index.html": {
-   "empreinte": "8403b856b469eb6ad07c9760c7b681f9b8652407",
+   "empreinte": "0229dc57e3ee393946588a98769d2ba6ae7ca220",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "147dc737889e2775c73312401d1111fa5e11ad11",
+   "empreinte_titres": "a637935961cbbdaead4987a35a2b518209d05d98",
    "figures": 0,
-   "mots_prose": 197,
+   "mots_prose": 200,
    "n_cellules": 0,
    "titres": [
     "Ghana policy guide",
     "Parts",
     "III. Generation and allocation of primary income",
-    "IV. Secondary distribution of income"
+    "IV. Secondary distribution of income",
+    "Other pages"
    ]
   },
   "en/social-contributions/_glossaire.html": {

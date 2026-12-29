@@ -74,3 +74,5 @@ data/diagnostics/
 # Inventaire des dénominateurs des figures (ppg_core.figures_denominateurs), sortie locale
 figures-denominateurs.csv
 figures-denominateurs.csv.lock
+site/*/a-propos.html
+site/*/a-propos_files/
