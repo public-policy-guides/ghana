@@ -1,0 +1,53 @@
+---
+title: "About this guide"
+subtitle: "What it is, how to cite it, how to contribute"
+format:
+  html:
+    include-in-header: _socle_accueil.html
+---
+
+## What this guide is
+
+*Ghana policy guide* traces Ghana's value added tax since 2013, its excise duties since 2014, its
+personal income tax schedule since 2015 and its pension contributions since 2008: who pays, at what
+rate, on what base, since when, and under which Act, each value tied to the Act, Legislative
+Instrument or Gazette notice that set it. It is read online, in English.
+
+It is a work in progress: some volumes are complete, others are still drafts. No value and no date
+is retained without a verified source, and an empty cell marks what remains to be established.
+
+## How to contribute
+
+This guide improves through those who know the ground. **No technical skill is needed.** Comments
+are filed as issues on the repository's [tracker](https://github.com/public-policy-guides/ghana/issues):
+this requires a free account on GitHub, the site that hosts the project.
+
+- **Report an error**: a value, a date, a text miscited or misdated, an inaccurate rule. Give the
+  page concerned and, if possible, the authoritative text.
+- **Suggest a document**: any published document that contains data or sheds light on the history
+  of a scheme and is not in the Gazette — statistical yearbooks and bulletins, activity
+  reports and financial statements, circulars and instructions, studies, reports, theses and
+  dissertations. It is enough to say that it exists and where it can be found.
+
+All the comments already filed can be read on the same
+[tracker](https://github.com/public-policy-guides/ghana/issues).
+
+Comments can be written in English.
+
+## Writing and artificial intelligence
+
+This guide is written and programmed with the help of artificial intelligence agents, under the direction of its
+author. Figures and legal references point to kept sources. Texts not yet reviewed by a person are marked as first
+drafts. See the [AI use policy](https://github.com/public-policy-guides/core/blob/main/docs/conventions/politique-ia.md).
+
+## Licence and citation
+
+The text, tables and figures of this guide are made available under the terms of the
+[Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+licence (CC BY-SA 4.0): you may reproduce, distribute and adapt them, provided that you credit the
+author and distribute your adaptations under the same licence. The official texts quoted remain
+subject to their own terms.
+
+To cite this guide:
+
+> *Ghana policy guide*, <https://public-policy-guides.github.io/ghana/>, accessed [date].

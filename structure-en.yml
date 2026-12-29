@@ -27,6 +27,7 @@ site:
   parties_mono_volume: aplatir
   pages_generales:
   - index
+  - {id: a-propos, menu: true}
 parties:
 - titre: III. Generation and allocation of primary income
   compte: revenus_primaires
