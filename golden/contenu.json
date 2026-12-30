@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 15,
+ "n_pages": 16,
  "pages": {
   "en/a-propos.html": {
    "empreinte": "8670b47d18e5b69d666a5632d8eab2f36060cb1d",
@@ -120,7 +120,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "a637935961cbbdaead4987a35a2b518209d05d98",
    "figures": 0,
-   "mots_prose": 200,
+   "mots_prose": 205,
    "n_cellules": 0,
    "titres": [
     "Ghana policy guide",
@@ -231,6 +231,17 @@
     "1.8 The combined rate, 2013–2026",
     "1.9 Revenue, 2013–2025",
     "1.10 Related topics"
+   ]
+  },
+  "en/verification.html": {
+   "empreinte": "002e5c5c25c18d96714e13401ebea4b02973fea4",
+   "empreinte_cellules": "3381d1f16dc82e11925d8ddbb0b7953b1c6568d1",
+   "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 15,
+   "titres": [
+    "How this guide is verified"
    ]
   },
   "index.html": {
