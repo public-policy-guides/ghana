@@ -5,4 +5,4 @@
 | excise | [Excise duties and product levies](excise/_excise.html) | first draft, automatically compared with the texts (6/6) — agreement not measured |
 | income-tax | [Personal income tax](income-tax/_income_tax.html) | first draft — 8/10 dated provisions proven by a kept text |
 | social-contributions | [Social security contributions](social-contributions/_social_contributions.html) | first draft |
-| vat | [Value added tax](vat/_vat.html) | first draft — 16/18 dated provisions proven by a kept text |
+| vat | [Value added tax](vat/_vat.html) | first draft — 17/18 dated provisions proven by a kept text |
