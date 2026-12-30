@@ -1,0 +1,391 @@
+# Registre des citations : textes officiels conservés qui prouvent les étapes datées des dispositifs
+# (ppg-verification, niveau 2). Semé par --seed-citations, vérifié à la main le 2026-12-30.
+citations:
+- texte_cite: Excise Duty Act, 2014 (Act 878), consolidated copy
+  url: https://brr.gov.gh/acc/registry/docs/EXCISE%20DUTY%20ACT,%202014%20(ACT%20878).pdf
+  fichiers:
+  - dispositifs/excise.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/brr/act878-2014-consolidated.pdf
+  sha256: dd6bf6cdb73a2f584c00ee6fe06c95fdcc789f9fc23260280aa6ff65ac3f0d37
+  page_constatee: p. PDF 1 (titre, Act 878 as amended by Act 903)
+  verifie_le: '2026-12-30'
+- texte_cite: Excise Duty (Amendment) (No. 2) Act, 2023 (Act 1108)
+  url: https://ir.parliament.gh/handle/123456789/3972
+  fichiers:
+  - dispositifs/excise.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/parliament/act1108-2023.pdf
+  sha256: 8870db0aed68dc90d1d950b177f9af8fae3c21f01254bc4b8e21e0154fc90904
+  page_constatee: p. PDF 1 (titre, Act 1108)
+  verifie_le: '2026-12-30'
+- texte_cite: GRA, Implementation of New Tax Laws and Amendments (public notice, 31 January 2024)
+  url: https://gra.gov.gh/implementation-of-new-tax-laws-and-amendments/
+  fichiers:
+  - dispositifs/excise.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- texte_cite: Communications Service Tax (Amendment) Act, 2013 (Act 864)
+  url: https://gra.gov.gh/wp-content/uploads/2022/02/Communications-Service-Tax-Amendment.-Act-2013..pdf
+  fichiers:
+  - dispositifs/excise.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/gra/act864-2013.pdf
+  sha256: b8e381d352c2be0e3ce56f4384f84a071357c9f4179827add00fb1729a54fbed
+  page_constatee: p. PDF 1 (titre)
+  verifie_le: '2026-12-30'
+- texte_cite: Energy Sector Levies Act, 2025 (Act 1135)
+  url: https://repository.parliament.gh/items/5824a39c-5f78-4bee-8285-9479ffd20f01
+  fichiers:
+  - dispositifs/excise.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/parliament/act1135-2025.pdf
+  sha256: 8a1991e0bdd3b3e0d8a1a418d2ecfa762090dce127267728df17d74ef1ed747d
+  page_constatee: p. PDF 1 (titre, Act 1135)
+  verifie_le: '2026-12-30'
+- texte_cite: Act 1141 (2025)
+  url: https://repository.parliament.gh/items/7e52ec22-a1ba-4450-a371-4c057f031b3e
+  fichiers:
+  - dispositifs/excise.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/parliament/act1141-2025.pdf
+  sha256: d4c3c1c0b12e4934cbbd9076a4e34b223cfe1e9b487dd1fb8ebcaa5621bcc4f8
+  page_constatee: p. PDF 1 (Act 1141)
+  verifie_le: '2026-12-30'
+- texte_cite: Act 1145 (2025)
+  url: https://repository.parliament.gh/items/f42c3c35-9ca1-4cf0-8007-3c32a3a048f3
+  fichiers:
+  - dispositifs/excise.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/parliament/act1145-2025.pdf
+  sha256: 95449bd4b1dec7612dfde166f23cb0cdb1473adff8ca60ce57c32fffbc75391b
+  page_constatee: p. PDF 1 (Act 1145)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax Act, 2015 (Act 896)
+  url: https://gra.gov.gh/wp-content/uploads/2020/09/INCOME-TAX-ACT-2015-ACT-896.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/gra/income-tax-act-2015-act896.pdf
+  sha256: 9a3f9c91702e01eabd7e900d313baae38dad8f7b68dd034e1e8e5c29cea948b8
+  page_constatee: p. PDF 116 (First Schedule, barème d'origine)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax (Amendment) Act, 2015 (Act 902)
+  url: https://repository.parliament.gh/items/ab7a2cf9-749c-4797-a195-957eebbeac06
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/parliament-income-tax-amendment-2015-act902.pdf
+  sha256: 23c8fcf409a4e24b8c67e52f13be2f01a1a76277a189d4c7579f92dfe4e6c7eb
+  page_constatee: p. PDF 1 (titre, Act 902)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax (Amendment) (No. 2) Act, 2017 (Act 956)
+  url: https://www.brr.gov.gh/acc/registry/docs/Income%20Tax%20(Amendment)%20(No.%202)%20Act,%202017%20(Act%20956).pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/brr-income-tax-amendment-no2-2017-act956.pdf
+  sha256: b8d27586badd194d3432aa27676249b9c24e9e2cb102c9df9b3515966ee0cf01
+  page_constatee: p. PDF 1 (titre, Act 956)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax (Amendment) (No. 2) Act, 2018 (Act 979), printed edition (GPCL)
+  url: https://ghtaxclub.com/wp-content/uploads/2026/11/Income-Tax-AmendmentNo-2-Act-2018-Act-979.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- texte_cite: Income Tax (Amendment) Act, 2019 (Act 1007)
+  url: https://ghalii.org/akn/gh/act/2019/1007/eng@2019-12-30
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/ghalii-income-tax-amendment-2019-act1007.pdf
+  sha256: 37afcefb013f5e39de12f1aedd62fdf425c46c07f73b19b3c5403ca245c7d10c
+  page_constatee: p. PDF 1 (titre ; Act 1007)
+  verifie_le: '2026-12-30'
+- texte_cite: GRA, page « Pay As You Earn (PAYE) », barèmes mensuel et annuel « Year 2024 »
+  url: https://web.archive.org/web/20240317042940/https://gra.gov.gh/domestic-tax/tax-types/paye/
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- texte_cite: Ghana Education Trust Fund Act, 2000 (Act 581)
+  url: https://gra.gov.gh/wp-content/uploads/2020/09/ge_trust_fund_act.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/gra-getfund-act-2000-act581.pdf
+  sha256: caec7128ce41e2795bbe57284161fcf053e279739c2b47400e2c9882e0e3a3a0
+  page_constatee: p. PDF 1 (titre, Act 581)
+  verifie_le: '2026-12-30'
+- texte_cite: National Health Insurance Act, 2012 (Act 852)
+  url: https://www.nhis.gov.gh/files/ACT852.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/nhis-national-health-insurance-act-2012-act852.pdf
+  sha256: c7319ad60753335be29ea1ac81fbbf5727d78d8ea66f44ae2e48865f291eb8bc
+  page_constatee: p. PDF 1 (titre, Act 852)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax Act, 2013 (Act 870)
+  url: http://odekro.org/Images/Uploads/Value%20Added%20Tax,%202013.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/odekro-vat-act-870-2013.pdf
+  sha256: 231a52a7d207f5b1c85021c533465c9e3f297000e02a9acf937edc9f560456cb
+  page_constatee: p. PDF 1 (titre, Act 870)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax Bill, 2013 (Act 870), copy published by the GRA
+  url: https://gra.gov.gh/wp-content/uploads/2020/09/vat_act_870.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- texte_cite: Value Added Tax (Amendment) Act, 2015 (Act 890)
+  url: https://www.brr.gov.gh/acc/registry/docs/VALUE%20ADDED%20TAX%20(AMENDMENT)%20ACT,%202015%20(ACT%20890).pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/registry-vat-amendment-2015-act890.pdf
+  sha256: 054cf78c13da1fbd7a1d89043fc94765da234a49c38f35ef22bc162ddc3df2ff
+  page_constatee: p. PDF 1 (titre, Act 890)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) (No. 2) Act, 2015 (Act 904)
+  url: https://www.brr.gov.gh/acc/registry/docs/Value%20Added%20Tax%20(Amendment)%20(No.2)%20Act,%202015%20(Act%20904).pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/registry-vat-amendment-no2-2015-act904.pdf
+  sha256: 38ef902542866969f2a1ae2dbe4356657e15068a4e1e24e3be5e960eb0ff8157
+  page_constatee: p. PDF 1 (titre, Act 904)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) (No. 2) Act, 2015 (Act 904), édition imprimée
+  url: https://ghtaxclub.com/wp-content/uploads/2026/11/Value-Added-TaxAmendment-No.-2-Act-904-2015.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- texte_cite: Value Added Tax (Amendment) (No. 2) Act, 2017 (Act 954)
+  url: https://gra.gov.gh/wp-content/uploads/2020/09/VAT_AMENDMENT_ACT_954.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: sources/tiers/gra-vat-amendment-act-954.pdf
+  sha256: 47a318153e3d35e3824516ef662858a7b4238ca5308afcac35a3f552be45792d
+  page_constatee: p. PDF 1 (titre, Act 954)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) (No. 2) Act, 2018 (Act 980)
+  url: https://repository.parliament.gh/items/a57d4b0c-30f8-48de-a818-10f2f6f1c9ff
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/parliament-vat-amendment-no2-2018-act980.pdf
+  sha256: 65c483caa1b5174e906aaa651d3f38ee6839d34b5200e5fcd9ec9020191f6068
+  page_constatee: p. PDF 1 (titre, Act 980)
+  verifie_le: '2026-12-30'
+- texte_cite: COVID-19 Health Recovery Levy Act, 2021 (Act 1068)
+  url: https://gra.gov.gh/wp-content/uploads/2021/05/Covid-19-Health-Recovery-Levy-Act.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: sources/tiers/gra-covid-19-health-recovery-levy-act.pdf
+  sha256: 37bd45892b35e5f254326b3841da131152da738e2a82b71def98911fbf618dbd
+  page_constatee: p. PDF 1 (titre, Act 1068)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) Act, 2021 (Act 1072)
+  url: https://gra.gov.gh/wp-content/uploads/2022/01/VAT-Amendment-Act-2021-Act-1072.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: sources/tiers/gra-vat-amendment-act-2021-act-1072.pdf
+  sha256: eac3d3a399b14df7f8a3b9fc41caf1b58b955aee046a696ecc702672b7f1f3a2
+  page_constatee: p. PDF 1 (titre, Act 1072)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) Act, 2022 (Act 1082)
+  url: https://gra.gov.gh/wp-content/uploads/2022/10/Value-Added-Tax-Amendment-Act-2022-Act-1082.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/gra-value-added-tax-amendment-act-2022-act-1082.pdf
+  sha256: f7a526d949310b34adadb4c418d9ac99c5e24791676637a0ba6b69f4b38d52e1
+  page_constatee: p. PDF 1 (titre ; Act 1082)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) (No. 2) Act, 2022 (Act 1087)
+  url: https://gra.gov.gh/wp-content/uploads/2023/01/VAT-AMENDMENT-2022.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/gra-vat-amendment-2022.pdf
+  sha256: 9b2c446eb4114a2387812cfef4582b95616c854491dd6d8e13bda88ce798c620
+  page_constatee: p. PDF 1 (titre ; Act 1087)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) Act, 2023 (Act 1107)
+  url: https://gra.gov.gh/wp-content/uploads/2025/07/Value-Added-Tax-Amendment-Act-2023-Act-1107.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: sources/tiers/gra-value-added-tax-amendment-act-2023-act-1107.pdf
+  sha256: 9a80a87b6cb47af1a96c25d7fff96c42bc0549415b3390858426bd10f4c3f42a
+  page_constatee: p. PDF 1 (titre, Act 1107)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) Act, 2025 (Act 1133)
+  url: https://repository.parliament.gh/items/d9ec2283-dc3b-4ee4-bef5-8b0fda8ef280
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/parliament-vat-amendment-2025-act1133.pdf
+  sha256: 400d06de179ebb995fc565036b98bf837373c44bf834f14e89b039b779a5f82c
+  page_constatee: p. PDF 1 (Act 1133)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax Act, 2025 (Act 1151)
+  url: https://gra.gov.gh/wp-content/uploads/2026/01/VALUE-ADDED-TAX-ACT-2025-ACT-1151.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: sources/tiers/gra-value-added-tax-act-2025-act-1151.pdf
+  sha256: abd9a885575e3491e863aaa9d8ca5cebb1c087b5d739abb264f2c0c21b34afa3
+  page_constatee: p. PDF 1 (titre, Act 1151)
+  verifie_le: '2026-12-30'
+- texte_cite: GRA, « Notice to All VAT Registered Taxpayers » (Act 1151)
+  url: https://gra.gov.gh/news/portfolio/notice-to-all-vat-registered-taxpayers/
+  fichiers:
+  - dispositifs/vat.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- texte_cite: GRA, VAT Administrative Guidelines for the Value Added Tax Act, 2025 (Act 1151), GRA/AG/25/002
+  url: https://gra.gov.gh/wp-content/uploads/2026/01/VAT-Guidelines-for-VAT-ACT-1151.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- texte_cite: Value Added Tax (Amendment) Act, 2026 (Act 1177)
+  url: https://www.taxlawgh.com/s/Value-Added-Tax-Amendment-Act-2026-Act-1177.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/taxlawgh-vat-amendment-act-2026-act1177.pdf
+  sha256: 86203ca7877bc27bd490bbffa2bd3d345978a893129a6364f6ebe40f246d2b7e
+  page_constatee: p. PDF 1 (titre ; Act 1177)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) Bill, 2026
+  url: https://www.parliament.gh/epanel/docs/bills/VALUE%20ADDED%20TAX%20(AMENDMENT)%20BILL,%202026.pdf
+  fichiers:
+  - dispositifs/vat.yml
+  statut: a_verifier
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- texte_cite: Income Tax (Amendment) Act, 2018 (Act 973)
+  url: https://repository.parliament.gh/items/c7d9a457-c6c7-42cc-8f3c-8340601d600b
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/parliament-income-tax-amendment-2018-act973.pdf
+  sha256: 40d5f88e30a3c600a05f0a0605202b54ca2e18d873f8ea7efdc420da7df82b8e
+  page_constatee: p. PDF 1 (titre, Act 973)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax (Amendment) (No. 2) Act, 2018 (Act 979)
+  url: https://repository.parliament.gh/items/ea0004ca-477e-46bd-a718-70f152e13a1a
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/parliament-income-tax-amendment-no2-2018-act979.pdf
+  sha256: 9ae6e97c978c050c0e1236ff6de77c635a86ccb91782399b379f311ffdabc605
+  page_constatee: p. PDF 1 (titre, Act 979)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax (Amendment) (No. 2) Act, 2021 (Act 1071)
+  url: https://gra.gov.gh/wp-content/uploads/2022/01/Income-Tax-amendment-No-2-Act-2021-Act-1071.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: sources/tiers/gra-income-tax-amendment-no2-2021-act1071.pdf
+  sha256: 917e895a4b3c03768de932cf539056eb83f1de5bda67043a76bd6ae0e45c2350
+  page_constatee: p. PDF 1 (titre, Act 1071)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax (Amendment) Act, 2023 (Act 1094)
+  url: https://gra.gov.gh/wp-content/uploads/2023/04/INCOME-TAX-AMENDMENT-ACT-2023-ACT-1094.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/gra-income-tax-amendment-2023-act1094.pdf
+  sha256: 26ba452ebf63d609d6b0afc15c191b458359f705f6efb94c4a6a383dd8f3f586
+  page_constatee: p. PDF 1 (titre, Act 1094)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax (Amendment) (No. 2) Act, 2023 (Act 1111)
+  url: https://repository.parliament.gh/items/c3bdfd8e-0ad9-47c2-bdba-3aad949aca41
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (OCR).
+  fichier_local: sources/tiers/parliament-income-tax-amendment-no2-2023-act1111.pdf
+  sha256: 6591aea459035e03d553fdcb025d6e0e16638f96d0d620e5e732df83e42bf839
+  page_constatee: p. PDF 1 (titre, Act 1111)
+  verifie_le: '2026-12-30'
+- texte_cite: Income Tax (Amendment) Act, 2026 (Act 1178)
+  url: https://ghtaxclub.com/wp-content/uploads/2026/11/INCOME-TAX-AMENDMENT-ACT-2026-REVISED.pdf
+  fichiers:
+  - dispositifs/income-tax.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/ghtaxclub-income-tax-amendment-act-2026-act1178.pdf
+  sha256: 3ee82cda234541ac671d6296fdd13caaed8a488b142b108f52c3f1decaa1dfd6
+  page_constatee: p. PDF 1 (titre ; Act 1178)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) Act, 2017 (Act 948)
+  url: https://repository.parliament.gh/items/b0c88e4e-639e-46cb-a11c-d5d551734d74
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/parliament-vat-amendment-2017-act948.pdf
+  sha256: 0219eeccb0023bae2a51373d8b13756643bf7a5c4661ec9a28d1b0eeea1a65b9
+  page_constatee: p. PDF 1 (titre, Act 948)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) Act, 2018 (Act 970)
+  url: https://repository.parliament.gh/server/api/core/bitstreams/b5cae9d7-ea9d-45d9-8945-789d9822b54f/content
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/parliament-vat-amendment-2018-act970.pdf
+  sha256: a34b148f785f59b3c9e7526b5eda99eef7266c58906ae120ce1db1d7c33aea5a
+  page_constatee: p. PDF 1 (titre, Act 970)
+  verifie_le: '2026-12-30'
+- texte_cite: Value Added Tax (Amendment) Act, 2019 (Act 1005)
+  url: https://repository.parliament.gh/server/api/core/bitstreams/b87aeb23-fd98-4b89-924b-14cefb00f9b1/content
+  fichiers:
+  - dispositifs/vat.yml
+  statut: verifie
+  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  fichier_local: sources/tiers/parliament-vat-amendment-2019-act1005.pdf
+  sha256: 3d63969c173d01b8f0ca59943891fdfe1d8d800ccf0d55596677841ce6191b9c
+  page_constatee: p. PDF 1 (titre, Act 1005)
+  verifie_le: '2026-12-30'

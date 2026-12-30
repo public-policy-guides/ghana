@@ -146,6 +146,7 @@ etapes:
       - titre: "Value Added Tax (Amendment) Act, 2017 (Act 948)"
         article: "s. 1 (s. 3(2)-(3) of Act 870), s. 2 (s. 48(7A)), s. 4 (First Schedule)"
         page: "p. 2-4"
+        url: https://repository.parliament.gh/items/b0c88e4e-639e-46cb-a11c-d5d551734d74
         fichier: sources/tiers/parliament-vat-amendment-2017-act948.pdf
 
   - id: act-954-2017
@@ -190,6 +191,7 @@ etapes:
       - titre: "Value Added Tax (Amendment) Act, 2018 (Act 970)"
         article: "s. 1 (s. 3(1) of Act 870)"
         page: "p. 2"
+        url: https://repository.parliament.gh/server/api/core/bitstreams/b5cae9d7-ea9d-45d9-8945-789d9822b54f/content
         fichier: sources/tiers/parliament-vat-amendment-2018-act970.pdf
       - titre: "Ghana Education Trust Fund (Amendment) Act, 2018 (Act 972)"
         article: "s. 2 (s. 3A(3)-(5) of Act 581)"
@@ -238,6 +240,7 @@ etapes:
     textes:
       - titre: "Value Added Tax (Amendment) Act, 2019 (Act 1005)"
         article: "First Schedule, para. 9"
+        url: https://repository.parliament.gh/server/api/core/bitstreams/b87aeb23-fd98-4b89-924b-14cefb00f9b1/content
         fichier: sources/tiers/parliament-vat-amendment-2019-act1005.pdf
 
   - id: act-1068-2021
