@@ -107,8 +107,10 @@ citations:
   url: https://ghalii.org/akn/gh/act/2019/1007/eng@2019-12-30
   fichiers:
   - dispositifs/income-tax.yml
-  statut: verifie
-  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  statut: a_verifier
+  note: 'Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+    Repassée a_verifier le 2026-12-30 (Q389 b) : copie hébergée par un tiers ; preuve attendue d''une copie du site officiel
+    ou du journal officiel.'
   fichier_local: sources/tiers/ghalii-income-tax-amendment-2019-act1007.pdf
   sha256: 37afcefb013f5e39de12f1aedd62fdf425c46c07f73b19b3c5403ca245c7d10c
   page_constatee: p. PDF 1 (titre ; Act 1007)
@@ -143,8 +145,10 @@ citations:
   url: http://odekro.org/Images/Uploads/Value%20Added%20Tax,%202013.pdf
   fichiers:
   - dispositifs/vat.yml
-  statut: verifie
-  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  statut: a_verifier
+  note: 'Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+    Repassée a_verifier le 2026-12-30 (Q389 b) : copie hébergée par un tiers ; preuve attendue d''une copie du site officiel
+    ou du journal officiel.'
   fichier_local: sources/tiers/odekro-vat-act-870-2013.pdf
   sha256: 231a52a7d207f5b1c85021c533465c9e3f297000e02a9acf937edc9f560456cb
   page_constatee: p. PDF 1 (titre, Act 870)
@@ -287,8 +291,10 @@ citations:
   url: https://www.taxlawgh.com/s/Value-Added-Tax-Amendment-Act-2026-Act-1177.pdf
   fichiers:
   - dispositifs/vat.yml
-  statut: verifie
-  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  statut: a_verifier
+  note: 'Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+    Repassée a_verifier le 2026-12-30 (Q389 b) : copie hébergée par un tiers ; preuve attendue d''une copie du site officiel
+    ou du journal officiel.'
   fichier_local: sources/tiers/taxlawgh-vat-amendment-act-2026-act1177.pdf
   sha256: 86203ca7877bc27bd490bbffa2bd3d345978a893129a6364f6ebe40f246d2b7e
   page_constatee: p. PDF 1 (titre ; Act 1177)
@@ -353,8 +359,10 @@ citations:
   url: https://ghtaxclub.com/wp-content/uploads/2026/11/INCOME-TAX-AMENDMENT-ACT-2026-REVISED.pdf
   fichiers:
   - dispositifs/income-tax.yml
-  statut: verifie
-  note: Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+  statut: a_verifier
+  note: 'Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
+    Repassée a_verifier le 2026-12-30 (Q389 b) : copie hébergée par un tiers ; preuve attendue d''une copie du site officiel
+    ou du journal officiel.'
   fichier_local: sources/tiers/ghtaxclub-income-tax-amendment-act-2026-act1178.pdf
   sha256: 3ee82cda234541ac671d6296fdd13caaed8a488b142b108f52c3f1decaa1dfd6
   page_constatee: p. PDF 1 (titre ; Act 1178)
