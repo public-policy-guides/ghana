@@ -157,8 +157,14 @@ citations:
   url: https://gra.gov.gh/wp-content/uploads/2020/09/vat_act_870.pdf
   fichiers:
   - dispositifs/vat.yml
-  statut: a_verifier
-  note: Semée par ppg-verification --seed-citations le 2026-12-30
+  statut: verifie
+  note: 'Semée le 2026-12-30 ; vérifiée le 2026-12-30 (Q403 a) : texte adopté, sans date d''assentiment (en tête « A BILL
+    ENTITLED ») ; titre « Value Added Tax Act, 2013 » et numéro « Act 870 » relus sur la copie du site de la GRA (couche
+    texte), taux de 15 % en s. 3. Même texte au registre BRR.'
+  fichier_local: sources/tiers/gra-vat-act-870.pdf
+  sha256: 32aa74aad647b525288e899a4c1a7084e38ad89040e0928b41be4b9f65a46408
+  page_constatee: p. PDF 1 (titre, Act 870) ; p. PDF 4 (s. 3)
+  verifie_le: '2026-12-30'
 - texte_cite: Value Added Tax (Amendment) Act, 2015 (Act 890)
   url: https://www.brr.gov.gh/acc/registry/docs/VALUE%20ADDED%20TAX%20(AMENDMENT)%20ACT,%202015%20(ACT%20890).pdf
   fichiers:
