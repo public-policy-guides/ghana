@@ -25,9 +25,11 @@ site:
   comptes_vides: masquer
   volume_mono_chapitre: entree
   parties_mono_volume: aplatir
+  verification: true
   pages_generales:
   - index
   - {id: a-propos, menu: true}
+  - {id: verification, menu: true}
 parties:
 - titre: III. Generation and allocation of primary income
   compte: revenus_primaires

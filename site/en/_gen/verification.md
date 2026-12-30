@@ -1,0 +1,8 @@
+<!-- Engendré par ppg-verification depuis verification.yml : ne pas éditer. -->
+
+| Volume | Chapter | Status |
+|---|---|---|
+| excise | [Excise duties and product levies](excise/_excise.html) | first draft — 0/6 dated provisions proven by a kept text |
+| income-tax | [Personal income tax](income-tax/_income_tax.html) | first draft — 0/10 dated provisions proven by a kept text |
+| social-contributions | [Social security contributions](social-contributions/_social_contributions.html) | first draft |
+| vat | [Value added tax](vat/_vat.html) | first draft — 0/18 dated provisions proven by a kept text |

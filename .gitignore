@@ -76,3 +76,5 @@ figures-denominateurs.csv
 figures-denominateurs.csv.lock
 site/*/a-propos.html
 site/*/a-propos_files/
+site/*/verification.html
+site/*/verification_files/

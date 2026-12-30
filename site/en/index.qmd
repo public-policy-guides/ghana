@@ -49,5 +49,6 @@ Current taxes on income and social contributions paid by households.
 ::: {.pages-generales}
 
 - [About this guide](a-propos.html)
+- [How this guide is verified](verification.html)
 
 :::
