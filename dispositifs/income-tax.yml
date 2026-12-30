@@ -45,7 +45,7 @@ etapes:
         page: "p. PDF 116 (barème), 115 (s. 138), 8 (assentiment), 181 (Gazette)"
         url: https://gra.gov.gh/wp-content/uploads/2020/09/INCOME-TAX-ACT-2015-ACT-896.pdf
         fichier: sources/tiers/ocr/gra-income-tax-act-896-2015-extraits.txt
-        note: scan gra.gov.gh (182 p.) non conservé ; extraits océrisés (tesseract, 300 dpi), tableau contrôlé par la somme des tranches
+        note: scan gra.gov.gh (182 p.) conservé depuis le 30/12/2026 (corpus des sources, gra/income-tax-act-2015-act896.pdf ; barème relu p. PDF 116) ; extraits océrisés (tesseract, 300 dpi), tableau contrôlé par la somme des tranches
       - titre: "Income Tax Act, 2015 (Act 896), consolidated text as amended by Acts 902 … 973"
         article: "First Schedule, para. 1(1) (annotation « As substituted by … Act 973 »)"
         fichier: sources/tiers/income-tax-act-896-consolidated.pdf
@@ -134,6 +134,7 @@ etapes:
       - titre: "Income Tax (Amendment) Act, 2018 (Act 973)"
         article: "s. 1(a) (First Schedule, para. 1(1)), s. 1(b) (para. 1(2))"
         page: "p. 2-3"
+        url: https://repository.parliament.gh/items/c7d9a457-c6c7-42cc-8f3c-8340601d600b
         fichier: sources/tiers/parliament-income-tax-amendment-2018-act973.pdf
         note: transcription dactylographiée du dépôt institutionnel du Parlement (couche texte)
       - titre: "Income Tax Act, 2015 (Act 896), consolidated text as amended by Acts 902 … 973"
@@ -166,6 +167,7 @@ etapes:
       - titre: "Income Tax (Amendment) (No. 2) Act, 2018 (Act 979)"
         article: "s. 1(a) (First Schedule, para. 1(1))"
         page: "p. 2"
+        url: https://repository.parliament.gh/items/ea0004ca-477e-46bd-a718-70f152e13a1a
         fichier: sources/tiers/parliament-income-tax-amendment-no2-2018-act979.pdf
         note: transcription dactylographiée du dépôt institutionnel du Parlement (couche texte)
       - titre: "Income Tax (Amendment) (No. 2) Act, 2018 (Act 979), printed edition (GPCL)"
@@ -235,6 +237,7 @@ etapes:
       - titre: "Income Tax (Amendment) (No. 2) Act, 2021 (Act 1071)"
         article: "s. 1(a) (First Schedule, para. 1(1))"
         page: "p. 3 (tableau contrôlé sur l'image)"
+        url: https://gra.gov.gh/wp-content/uploads/2022/01/Income-Tax-amendment-No-2-Act-2021-Act-1071.pdf
         fichier: sources/tiers/gra-income-tax-amendment-no2-2021-act1071.pdf
         note: scan image, lu par OCR (sources/tiers/ocr/gra-income-tax-amendment-no2-2021-act1071.txt)
 
@@ -262,6 +265,7 @@ etapes:
       - titre: "Income Tax (Amendment) Act, 2023 (Act 1094)"
         article: "s. 13(a) (First Schedule, para. 1), s. 13(c) (para. 7)"
         page: "p. 8-9 ; date de publication p. 11"
+        url: https://gra.gov.gh/wp-content/uploads/2023/04/INCOME-TAX-AMENDMENT-ACT-2023-ACT-1094.pdf
         fichier: sources/tiers/gra-income-tax-amendment-2023-act1094.pdf
 
   - id: act-1111-2023
@@ -298,6 +302,7 @@ etapes:
       - titre: "Income Tax (Amendment) (No. 2) Act, 2023 (Act 1111)"
         article: "s. 1 (First Schedule, para. 1(1))"
         page: "p. 2-3 (tableau contrôlé sur l'image, p. 3)"
+        url: https://repository.parliament.gh/items/c3bdfd8e-0ad9-47c2-bdba-3aad949aca41
         fichier: sources/tiers/parliament-income-tax-amendment-no2-2023-act1111.pdf
         note: scan image du dépôt du Parlement, lu par OCR (sources/tiers/ocr/parliament-income-tax-amendment-no2-2023-act1111.txt)
       - titre: "GRA, page « Pay As You Earn (PAYE) », barèmes mensuel et annuel « Year 2024 »"
@@ -331,6 +336,7 @@ etapes:
     textes:
       - titre: "Income Tax (Amendment) Act, 2026 (Act 1178)"
         page: "s. 1 (barème, p. 2-3, lu sur l'image de la p. 3) ; s. 2 ; notification au Gazette p. 3"
+        url: https://ghtaxclub.com/wp-content/uploads/2026/11/INCOME-TAX-AMENDMENT-ACT-2026-REVISED.pdf
         fichier: sources/tiers/ghtaxclub-income-tax-amendment-act-2026-act1178.pdf
         note: >
           impression de Ghana Publishing Company (Assembly Press), scan trouvé sur ghtaxclub.com

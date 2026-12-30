@@ -2,7 +2,7 @@
 
 | Volume | Chapter | Status |
 |---|---|---|
-| excise | [Excise duties and product levies](excise/_excise.html) | first draft — 0/6 dated provisions proven by a kept text |
-| income-tax | [Personal income tax](income-tax/_income_tax.html) | first draft — 0/10 dated provisions proven by a kept text |
+| excise | [Excise duties and product levies](excise/_excise.html) | first draft, automatically compared with the texts (6/6) — agreement not measured |
+| income-tax | [Personal income tax](income-tax/_income_tax.html) | first draft, automatically compared with the texts (10/10) — agreement not measured |
 | social-contributions | [Social security contributions](social-contributions/_social_contributions.html) | first draft |
-| vat | [Value added tax](vat/_vat.html) | first draft — 0/18 dated provisions proven by a kept text |
+| vat | [Value added tax](vat/_vat.html) | first draft, automatically compared with the texts (18/18) — agreement not measured |
