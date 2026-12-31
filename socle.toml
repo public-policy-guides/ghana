@@ -26,3 +26,8 @@ manifestes = ["structure-en.yml"]
 [verifier]
 editorial_bloquant = true
 working_notes_blocking = true
+
+# Noyau « redistribution sociofiscale » (GUI-69, Q434 b, Q436 a, Q437 a) : chapitres portés au niveau 3 en priorité ;
+# les autres reçoivent la marque « en préparation » (ppg-verification --write).
+[redistribution_core]
+chapters = ["income-tax/_income_tax.qmd", "social-contributions/_social_contributions.qmd", "vat/_vat.qmd", "excise/_excise.qmd"]
