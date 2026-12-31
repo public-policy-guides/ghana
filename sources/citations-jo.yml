@@ -107,10 +107,10 @@ citations:
   url: https://ghalii.org/akn/gh/act/2019/1007/eng@2019-12-30
   fichiers:
   - dispositifs/income-tax.yml
-  statut: a_verifier
+  statut: verifie
   note: 'Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
     Repassée a_verifier le 2026-12-30 (Q389 b) : copie hébergée par un tiers ; preuve attendue d''une copie du site officiel
-    ou du journal officiel. Recherche du 2026-12-30 sans copie officielle : GRA (page Acts, médiathèque), dépôt du Parlement, parliament.gh, Wayback.'
+    ou du journal officiel. Recherche du 2026-12-30 sans copie officielle : GRA (page Acts, médiathèque), dépôt du Parlement, parliament.gh, Wayback. Vérifiée le 2026-12-31 (Q404 c) : fac-similé de l''édition imprimée officielle (GPCL, Assembly Press, GPCL/A1183/1,250/12/2019 ; assentiment 28/12/2019, notification au Gazette 30/12/2019) ; source officielle indépendante qui concorde : Ministry of Finance et IFS, A survey of the Ghanaian tax system (2023), mofep.gov.gh/sites/default/files/reports/revenue/SGTS_Update_Mar2024_v2.pdf, tableau A.3 (abattements, « Income Tax (Amendment) Act 2019 (Act 1007) »), comme la s. 2.'
   fichier_local: sources/tiers/ghalii-income-tax-amendment-2019-act1007.pdf
   sha256: 37afcefb013f5e39de12f1aedd62fdf425c46c07f73b19b3c5403ca245c7d10c
   page_constatee: p. PDF 1 (titre ; Act 1007)
@@ -365,10 +365,10 @@ citations:
   url: https://ghtaxclub.com/wp-content/uploads/2026/11/INCOME-TAX-AMENDMENT-ACT-2026-REVISED.pdf
   fichiers:
   - dispositifs/income-tax.yml
-  statut: a_verifier
+  statut: verifie
   note: 'Semée le 2026-12-30 ; identité du texte (titre et numéro) relue à la main sur la copie conservée (couche texte).
     Repassée a_verifier le 2026-12-30 (Q389 b) : copie hébergée par un tiers ; preuve attendue d''une copie du site officiel
-    ou du journal officiel. Recherche du 2026-12-30 sans copie officielle : la GRA ne publie que son avis (Amendments-To-The-Income-Tax-2015-Act-896_Updated-1.pdf) ; dépôt du Parlement, parliament.gh, Wayback ; Ghana Publishing vend sans publier.'
+    ou du journal officiel. Recherche du 2026-12-30 sans copie officielle : la GRA ne publie que son avis (Amendments-To-The-Income-Tax-2015-Act-896_Updated-1.pdf) ; dépôt du Parlement, parliament.gh, Wayback ; Ghana Publishing vend sans publier. Vérifiée le 2026-12-31 (Q404 c) : fac-similé de l''édition imprimée officielle (Ghana Publishing Company, Assembly Press ; assentiment 26/08/2026) ; source officielle indépendante qui concorde : avis de la GRA, gra.gov.gh/wp-content/uploads/2026/09/Amendments-To-The-Income-Tax-2015-Act-896_Updated-1.pdf (Act 1178, effet au 1er septembre 2026, barème annuel de 7 056 à 600 000 GH¢, comme la copie).'
   fichier_local: sources/tiers/ghtaxclub-income-tax-amendment-act-2026-act1178.pdf
   sha256: 3ee82cda234541ac671d6296fdd13caaed8a488b142b108f52c3f1decaa1dfd6
   page_constatee: p. PDF 1 (titre ; Act 1178)
