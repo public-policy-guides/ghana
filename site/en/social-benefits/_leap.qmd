@@ -239,14 +239,17 @@ in 2012 and in September 2015, and then remained at GH¢64 to GH¢106 per cycle 
 | 2012–August 2015 | 48 | 60 | 72 | 90 | programme's website |
 | September 2015–2022 | 64 | 76 | 88 | 106 | programme's website; Ministry of Finance (2024) |
 | 2023 (month disputed) | 128 | 152 | 176 | 212 | Ministry of Finance, 2025 Budget |
-| from June 2024 | 256 | 304 | 352 | 424 | Ministry of Gender, Children and Social Protection, 2 July 2024 |
-| from 30 June 2025 (96th cycle) | 320 | 380 | 440 | 530 | Ministry of Gender, Children and Social Protection, 1 July 2025 |
+| from June 2024 | 256 | 304 | 352 | 424 | Ministry of Finance, 2024 Mid-Year Review and 2025 Budget; month from the Ministry of Gender, Children and Social Protection |
+| from 30 June 2025 (96th cycle) | 320 | 380 | 440 | 530 | Ministry of Finance, 2025 Mid-Year Review; date from the Ministry of Gender, Children and Social Protection |
 
 : LEAP grant per household and two-month cycle by number of eligible members, 2008–2025, current GH¢ {#tbl-leap-grant}
 
 Source: [@mogcsp-leap-eligibility-2026]; [@mogcsp-leap-background-2026];
 [@gh-mof-mid-year-review-2024, para. 132]; [@gh-budget-2025, para. 695];
-[@mogcsp-leap-doubling-2024]; [@mogcsp-leap-96th-cycle-2025]. Amounts in current cedis. The
+[@gh-mof-mid-year-review-2025, para. 522]; [@mogcsp-leap-doubling-2024];
+[@mogcsp-leap-96th-cycle-2025]. Amounts in current cedis. From 2023 the amounts are those of
+the budget documents presented to Parliament; the Ministry's announcements give only the month
+from which they were paid. The
 historical table of the programme's Eligibility page shows the 2015 amounts until
 September 2026 and is not used for 2023 to 2025. The 2026 schedule, built on different levels,
 is in @tbl-leap-2026.
@@ -274,8 +277,11 @@ by Cabinet at end September 2023", a structural benchmark of the programme agree
 International Monetary Fund, "to be implemented in the 2024 Budget" [@gh-budget-2024, para. 292;
 @imf-cr-26-212, paras. 22–25];
 it sets the aim of bringing the grant to 20% of the consumption of the extremely poor
-[@gh-budget-2024, para. 294]. The Ministry presented the increase of 25% applied from the 96th
-cycle, paid from 30 June 2025, as an indexation [@mogcsp-leap-96th-cycle-2025]. For 2026, the
+[@gh-budget-2024, para. 294]. The 2025 Mid-Year Review, presented to Parliament on
+[24 July 2025]{.insecable}, presents the increase of 25% as a result of "the LEAP indexation
+mechanism" and gives the four new amounts [@gh-mof-mid-year-review-2025, paras. 521–522]; the
+Ministry of Gender, Children and Social Protection applied them from the 96th cycle, paid from
+30 June 2025 [@mogcsp-leap-96th-cycle-2025]. For 2026, the
 Government's letter of intent to the IMF announces "an inflation-indexed increase of the LEAP
 benefit of 8 percent" [@imf-cr-26-212, Letter of Intent, para. 22, p. 93]. The text of the 2023
 mechanism is not identified here.
