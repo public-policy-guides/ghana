@@ -1,0 +1,128 @@
+# Dispositif « cotisations sociales » (Ghana) : cotisation de retraite obligatoire sur les salaires.
+# Établi à partir des textes lus (2026-12-31), copies officielles conservées au corpus
+# (${POLICY_GUIDES_SOURCES}/ghana/corpus/pensions/) ; chapitre site/en/social-contributions/_social_contributions.qmd.
+# RÈGLE : aucune valeur sans lecture directe d'un texte ouvert. Statut : verifie (texte primaire lu) |
+# a_reconstituer (texte primaire non lu).
+# Date d'effet : une loi sans clause de commencement entre en vigueur à sa publication au Gazette
+# (Interpretation Act, 2009 (Act 792), s. 17(1), 18(1), comme dans dispositifs/vat.yml). L'Act 766 n'a pas de
+# clause de commencement et sa copie ne porte pas la date de notification au Gazette ; la NPRA (régulateur) date
+# sa promulgation du 12 décembre 2008 et la mise en œuvre du régime à trois piliers du 1er janvier 2010
+# (page « History / Background », copie au corpus). Les plafonds et planchers annuels sont fixés par le Trust en
+# concertation avec la NPRA (Act 766, s. 63(3)) et publiés par avis en janvier, applicables au 1er janvier.
+# Paramètres suivis : taux salarié et employeur, répartition entre piliers, part transférée au National Health
+# Insurance Fund, plafond et plancher mensuels de la cotisation du premier pilier.
+
+id: social-contributions
+titre: Social security contributions
+etapes:
+  - id: pndcl-247-1991
+    periode: "1er janvier 1991 — remplacé par l'Act 766"
+    date_effet: "1991-01-01 (« Made this 1st day of January, 1991 », fin du texte ; date de publication non lue)"
+    nature: >
+      Social Security Law, 1991 (PNDCL 247), s. 22(1)-(4): worker's contribution five per centum of
+      pay, employer's contribution twelve and half per centum (17.5% in total), paid to the single
+      scheme run by the Social Security and National Insurance Trust; a self-employed member pays
+      17.5% of monthly income. Covers the persons covered by N.R.C.D. 127 (s. 20).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Social Security Law, 1991 (P.N.D.C.L. 247)"
+        article: "ss. 20, 22"
+        url: "https://www.ssnit.org.gh/wp-content/uploads/2024/05/Social-Security-Law-1991-PNDCL-247.pdf"
+        cle: gh-pndcl-247-1991
+
+  - id: act-766-2008
+    periode: "12 décembre 2008 — en vigueur (régime appliqué à partir du 1er janvier 2010)"
+    date_assentiment: 2008-12-04
+    date_effet: "2008-12-12 (promulgation selon la NPRA ; pas de clause de commencement) ; mise en œuvre du régime à trois piliers au 2010-01-01 (NPRA)"
+    nature: >
+      National Pensions Act, 2008 (Act 766): contributory three-tier pension scheme (s. 1). Worker
+      5.5% of monthly salary, employer 13%, total 18.5% (s. 3(1)-(2)); 13.5% remitted to the first
+      tier run by the Trust and 5% to the second-tier occupational scheme (s. 3(3), s. 63(1));
+      2.5 points of the 13.5% transferred to the National Health Insurance Fund (s. 63(4)); minimum
+      contribution 18.5% of the monthly equivalent of the national daily minimum wage (s. 3(4),
+      s. 63(2)); first-tier contribution capped at 13.5% of a maximum amount set periodically by the
+      Trust in consultation with the Board of the Authority (s. 63(3)).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "National Pensions Act, 2008 (Act 766)"
+        article: "ss. 1, 3, 63"
+        url: "https://npra.gov.gh/assets/documents/NPRA_2008_Act_766.pdf"
+        cle: gh-act-766-2008
+      - titre: "NPRA, History / Background (promulgation and start of implementation)"
+        url: "https://npra.gov.gh/about-us/history-background/"
+
+  - id: act-883-2014
+    periode: "31 décembre 2014 — en vigueur"
+    date_assentiment: 2014-12-31
+    date_journal_officiel: 2014-12-31
+    date_effet: "2014-12-31 (notification au Gazette, imprimée en fin de texte ; pas de clause de commencement)"
+    nature: >
+      National Pensions (Amendment) Act, 2014 (Act 883): amends ss. 55, 60, 64, 77, 81, 83, 91, 94,
+      100, 108, 109, 120 and 147 of Act 766 and inserts s. 73A (age of exemption from the first tier,
+      basic pension, cost of the health transfer). Contribution rates unchanged.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "National Pensions (Amendment) Act, 2014 (Act 883)"
+        url: "https://npra.gov.gh/assets/documents/National_Pensions-Amendment_Act2014_Act-_.pdf"
+        cle: gh-act-883-2014
+        lecture: "copie image ; OCR des pp. 1, 2 et 6 (titre, date d'assentiment, date de notification au Gazette)"
+
+  - id: plafond-2023
+    periode: "1er janvier 2023 — 31 décembre 2023"
+    date_effet: "2023-01-01 (avis du Trust du 11 janvier 2023)"
+    nature: >
+      Maximum insurable earnings raised from GH¢35,000 to GH¢42,000 a month (Act 766, s. 63(3));
+      minimum insurable earnings from GH¢365.33 to GH¢401.76, following the national daily minimum
+      wage.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "SSNIT, Maximum and Minimum Insurable Earnings for 2023 (public notice, 11 January 2023)"
+        url: "https://www.ssnit.org.gh/wp-content/uploads/2023/08/SSNIT-Public-Notice110123-1-1-1.pdf"
+        cle: gh-ssnit-notice-mie-2023
+
+  - id: plafond-2024
+    periode: "1er janvier 2024 — 31 décembre 2024"
+    date_effet: "2024-01-01 (avis du Trust du 17 janvier 2024)"
+    nature: >
+      Maximum insurable earnings raised from GH¢42,000 to GH¢52,000 a month; minimum insurable
+      earnings from GH¢401.76 to GH¢490.05.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "SSNIT, Maximum and Minimum Insurable Earnings for 2024 (public notice, 17 January 2024)"
+        url: "https://www.ssnit.org.gh/wp-content/uploads/2025/01/Public-Notice-print.pdf"
+        cle: gh-ssnit-notice-mie-2024
+
+  - id: plafond-2025
+    periode: "1er janvier 2025 — 31 décembre 2025"
+    date_effet: "2025-01-01"
+    nature: >
+      Maximum insurable earnings GH¢61,000 a month and minimum GH¢539.19: amounts known only as the
+      starting point of the 2026 notice ("from GHS 61,000.00", "from GHS 539.19"); the 2025 notice
+      itself is not kept.
+    portee: ajustement
+    statut: a_reconstituer
+    gap:
+      reason: "introuvable (avis 2025 du Trust absent du site officiel)"
+      search: "ssnit.org.gh : rubrique Public Notice, recherche « insurable earnings », adresse /maximum-and-minimum-insurable-earnings-for-2025/ (404) ; seules des reprises de tiers (31/12/2026)"
+    textes:
+      - titre: "SSNIT, Maximum and Minimum Insurable Earnings for 2026 (public notice, 13 January 2026)"
+        url: "https://www.ssnit.org.gh/wp-content/uploads/2026/01/Public-Notice-Min-Max-Insurable.pdf"
+        cle: gh-ssnit-notice-mie-2026
+
+  - id: plafond-2026
+    periode: "1er janvier 2026 — en vigueur"
+    date_effet: "2026-01-01 (avis du Trust du 13 janvier 2026)"
+    nature: >
+      Maximum insurable earnings raised from GH¢61,000 to GH¢69,000 a month; minimum insurable
+      earnings from GH¢539.19 to GH¢587.80.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "SSNIT, Maximum and Minimum Insurable Earnings for 2026 (public notice, 13 January 2026)"
+        url: "https://www.ssnit.org.gh/wp-content/uploads/2026/01/Public-Notice-Min-Max-Insurable.pdf"
+        cle: gh-ssnit-notice-mie-2026

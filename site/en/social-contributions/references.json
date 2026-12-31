@@ -197,5 +197,21 @@
       ]
     },
     "note": "Consolidated text obtained from a Business Regulatory Reform secretariat mirror (brr.gov.gh); stops at Act 973, which it cites as the '(No. 2) Act, 2017' (Act 973 is in fact the Income Tax (Amendment) Act, 2018)."
+  },
+  {
+    "id": "gh-npra-history",
+    "type": "webpage",
+    "title": "History / Background",
+    "publisher": "National Pensions Regulatory Authority",
+    "URL": "https://npra.gov.gh/about-us/history-background/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
   }
 ]

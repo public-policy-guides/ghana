@@ -2,8 +2,8 @@
 
 <!-- Un seul sujet : la cotisation obligatoire de retraite sur le salaire (Act 766). Matériau :
 docs/notes/note-documentaire-cotisations.md (v2) ; plan : docs/notes/plan-cotisations.md.
-TODO (architecte) : dispositifs/social-contributions.yml et registre des textes (ancres #r-…) non
-encore produits ; les dates de la prose seront liées au registre quand il existera (r. 18a). -->
+Dispositif : dispositifs/social-contributions.yml (31/12, étapes datées et prouvées par le registre des
+citations). TODO : lier les dates de la prose aux ancres de registre (#r-…) (r. 18a). -->
 
 Each month, an employer in Ghana withholds a share of every worker's pay, adds a larger share of
 its own and remits the whole to the pension system. The deduction is set by the National Pensions Act, 2008 (Act 766), which
@@ -20,9 +20,12 @@ here.
 
 ::: {.callout-note title="How dates are read in this chapter"}
 - The National Pensions Act, 2008 (Act 766) is dated by its assent, given on
-  4 December 2008 [@gh-act-766-2008]. Its date of entry into force is not established: the Act
-  contains no commencement clause, and its transitional periods run "after the commencement"
-  without a date [@gh-act-766-2008, s. 213]. No section of this chapter is therefore headed by a year of effect.
+  4 December 2008 [@gh-act-766-2008]. The Act contains no commencement clause, and its
+  transitional periods run "after the commencement" without a date [@gh-act-766-2008, s. 213].
+  The National Pensions Regulatory Authority states that the Act was promulgated on
+  12 December 2008 and that the three-tier scheme was implemented from 1 January 2010
+  [@gh-npra-history]; no Gazette notice of commencement is identified. No section of this chapter
+  is therefore headed by a year of effect.
 - The National Pensions (Amendment) Act, 2014 (Act 883) was assented to and notified in the
   Gazette on 31 December 2014 [@gh-act-883-2014].
 - The monthly ceilings and floors are announced each January by the Trust in a public notice;
@@ -402,8 +405,11 @@ related line, which measures only a part of the contribution and must be read wi
 :::
 
 ::: {.callout-note title="What is not yet established"}
-- The date on which the National Pensions Act, 2008 came into force: the Act contains no
-  commencement clause, and no commencement notice is identified.
+- The Gazette notice behind the dates given by the regulator for the National Pensions Act, 2008
+  (promulgation on 12 December 2008, implementation from 1 January 2010 [@gh-npra-history]): the
+  Act contains no commencement clause, and no such notice is identified.
+- The 2025 notice of the Trust: the 2025 ceiling and floor (GH¢61,000 and GH¢539.19) are known
+  only as the starting point of the 2026 notice [@gh-ssnit-notice-mie-2026].
 - Whether the ceiling set under section 63(3) applies to the 5.5% and 13% rates of section 3, and
   so to the second tier, or only to the 13.5% remittance to the Trust.
 - The basis on which the worker's contribution is withheld before Pay-As-You-Earn: no section of
