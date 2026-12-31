@@ -464,6 +464,36 @@
     "note": "Para 132 (LEAP grant 64 to 256; households 212,917 to 324,073)."
   },
   {
+    "id": "gh-mof-mid-year-review-2025",
+    "type": "report",
+    "title": "Mid-Year Fiscal Policy Review of the 2025 Budget Statement and Economic Policy of the Government of Ghana",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          24
+        ]
+      ]
+    },
+    "URL": "https://mofep.gov.gh/sites/default/files/budget-statements/2025-Mid-Year-Fiscal-Policy-Review.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Paras 521-522 (LEAP indexation; grant 256 to 320, 304 to 380, 352 to 440, 424 to 530)."
+  },
+  {
     "id": "wb-ghana-public-finance-review-vol2-2024",
     "type": "report",
     "title": "Ghana Public Finance Review, Vol. 2: Detailed Analysis. Building the Foundations for a Resilient and Equitable Fiscal Policy (P180112)",

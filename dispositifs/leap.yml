@@ -6,8 +6,10 @@
 #   prouve une étape « ratification » séparée, jamais les règles de transfert. L'Act 1148 crée le cadre (unité de
 #   gestion, registre, fonds, mandat d'indexation) mais ne fixe ni montant ni critère.
 # - Montants : bimestriels, par ménage, selon le nombre de membres éligibles ; fixés par le ministère (MoGCSP), sans
-#   texte juridique publié ; chaque montant est daté par l'annonce officielle qui le publie (communiqué du ministère,
-#   exposé budgétaire du ministère des Finances). Écarts entre sources officielles portés dans `nature`, non tranchés.
+#   texte juridique publié. Q446 b (31/12/2026) : une étape datée n'est prouvée que par un document budgétaire présenté
+#   au Parlement (exposé budgétaire, revue de mi-année, annexes), jamais par un communiqué du ministère ; les
+#   communiqués restent cités pour le mois, sans valeur de preuve. Écarts entre sources officielles portés dans
+#   `nature`, non tranchés.
 # - Statut : verifie (document officiel lu, copie conservée) | annonce (page officielle non conservée, ou montants
 #   en conflit) | a_reconstituer (texte non lu).
 # - Les montants 2008-2015 ne sont connus que par le site du programme (tableau historique non daté) : before_series.
@@ -123,25 +125,38 @@ etapes:
 
   - id: doublement-2024
     periode: "juin 2024 — juin 2025"
-    date_effet: "2024-06 (communiqué du ministère du 2 juillet 2024, conférence de presse du 28 juin 2024)"
+    date_effet: "2024 (revue budgétaire de mi-année 2024, §132 : « GH¢256.00 in 2024 ») ; juin 2024 selon le communiqué du ministère du 2 juillet 2024 (non probant, Q446 b)"
     nature: >
-      Grant doubled again: GH¢256 / 304 / 352 / 424 by number of eligible members (Ministry of
-      Gender, Children and Social Protection; same amounts in the 2025 budget statement, §695).
+      Grant doubled again: GH¢256 / 304 / 352 / 424 by number of eligible members (2025 budget
+      statement, §695; the 2024 mid-year budget review, §132, dates the GH¢256 one-member amount to
+      2024). The Ministry of Gender, Children and Social Protection announced the doubling in June
+      2024 (press release of 2 July 2024).
     portee: ajustement
     statut: verifie
     textes:
+      - titre: "Ministry of Finance, The Budget Statement and Economic Policy of the Government of Ghana for the 2025 Financial Year"
+        article: "§695"
+        url: "https://mofep.gov.gh/sites/default/files/budget-statements/2025-Budget-Statement-and-Economic-Policy.pdf"
+      - titre: "Ministry of Finance, 2024 Mid-Year Fiscal Policy Review (speech to Parliament, 23 July 2024)"
+        article: "§132"
+        url: "https://mofep.gov.gh/sites/default/files/budget-statements/2024-Mid-Year-Fiscal-Policy-Review.pdf"
       - titre: "Ministry of Gender, Children and Social Protection, Doubling of the double LEAP cash grants (2 July 2024)"
         url: "https://www.mogcsp.gov.gh/doubling-of-the-double-leap-cash-grants/"
 
   - id: indexation-2025
     periode: "30 juin 2025 (96e cycle) — 2026"
-    date_effet: "2025-06-30 (96e cycle de paiement ; communiqué du ministère du 1er juillet 2025)"
+    date_effet: "2025 (revue budgétaire de mi-année 2025, §522, présentée au Parlement le 24 juillet 2025) ; 30 juin 2025, 96e cycle, selon le communiqué du ministère du 1er juillet 2025 (non probant, Q446 b)"
     nature: >
-      Grant raised by 25%: GH¢320 / 380 / 440 / 530 by number of eligible members, from the 96th
-      payment cycle (Ministry of Gender, Children and Social Protection).
+      Grant raised by 25% under the LEAP indexation mechanism: GH¢320 / 380 / 440 / 530 by number
+      of eligible members (2025 mid-year fiscal policy review, §522, presented to Parliament on
+      24 July 2025); from the 96th payment cycle according to the Ministry of Gender, Children and
+      Social Protection (press release of 1 July 2025).
     portee: ajustement
     statut: verifie
     textes:
+      - titre: "Ministry of Finance, Mid-Year Fiscal Policy Review of the 2025 Budget Statement and Economic Policy (presented to Parliament on 24 July 2025)"
+        article: "§522"
+        url: "https://mofep.gov.gh/sites/default/files/budget-statements/2025-Mid-Year-Fiscal-Policy-Review.pdf"
       - titre: "Ministry of Gender, Children and Social Protection, MoGCSP commences 96th cycle of LEAP cash grant disbursement (1 July 2025)"
         url: "https://www.mogcsp.gov.gh/mogcsp-commences-96th-cycle-of-leap-cash-grant-disbursement/"
 
