@@ -403,3 +403,69 @@ citations:
   sha256: 3d63969c173d01b8f0ca59943891fdfe1d8d800ccf0d55596677841ce6191b9c
   page_constatee: p. PDF 1 (titre, Act 1005)
   verifie_le: '2026-12-30'
+- texte_cite: Social Security Law, 1991 (P.N.D.C.L. 247)
+  url: https://www.ssnit.org.gh/wp-content/uploads/2024/05/Social-Security-Law-1991-PNDCL-247.pdf
+  cle: gh-pndcl-247-1991
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  note: Copie du site officiel du Trust (SSNIT), établissement public qui applique la loi (Q403 a) ; titre et numéro relus (couche texte), date « Made this 1st day of January, 1991 » en fin de texte.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/pensions/pndcl247-1991.pdf
+  sha256: 185f93c320ba62bde389efc43125bd8b073a7f9cd7d2d635765a713d29921fe6
+  page_constatee: p. PDF 1 (titre, PNDCL 247) ; s. 22 (taux)
+  verifie_le: '2026-12-31'
+- texte_cite: National Pensions Act, 2008 (Act 766)
+  url: https://npra.gov.gh/assets/documents/NPRA_2008_Act_766.pdf
+  cle: gh-act-766-2008
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  note: Copie du site officiel du régulateur (NPRA) (Q403 a) ; titre, numéro et date d'assentiment (4 décembre 2008) relus (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/pensions/act766-2008.pdf
+  sha256: c838aa9be09e709d9199bda1b51e4ac643fe023454bf790b0479b21cffb68728
+  page_constatee: p. PDF 1 (titre, Act 766) ; date d'assentiment avant la s. 1 ; ss. 3 et 63 (taux, plafond)
+  verifie_le: '2026-12-31'
+- texte_cite: National Pensions (Amendment) Act, 2014 (Act 883)
+  url: https://npra.gov.gh/assets/documents/National_Pensions-Amendment_Act2014_Act-_.pdf
+  cle: gh-act-883-2014
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  note: Copie du site officiel du régulateur (NPRA) (Q403 a) ; copie image, titre et numéro relus par OCR (p. 1), date d'assentiment (p. 2) et de notification au Gazette (p. 6), 31 décembre 2014.
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/pensions/act883-2014.pdf
+  sha256: c5d3eba585311bb23c32ad4e91a80eaa47ca72ae62f8bab04bfba1ffd8b771c1
+  page_constatee: p. PDF 1 (titre, Act 883) ; p. PDF 6 (notification au Gazette)
+  verifie_le: '2026-12-31'
+- texte_cite: SSNIT, Maximum and Minimum Insurable Earnings for 2023 (public notice, 11 January 2023)
+  url: https://www.ssnit.org.gh/wp-content/uploads/2023/08/SSNIT-Public-Notice110123-1-1-1.pdf
+  cle: gh-ssnit-notice-mie-2023
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  note: Avis officiel du Trust, émetteur de la décision (Act 766, s. 63(3)) ; montants et date d'effet relus (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/pensions/ssnit-mie-2023.pdf
+  sha256: 60d93033873ab494057db0122ec06ae1f559ee46f01dbf665293d876ecbea32a
+  page_constatee: p. PDF 1
+  verifie_le: '2026-12-31'
+- texte_cite: SSNIT, Maximum and Minimum Insurable Earnings for 2024 (public notice, 17 January 2024)
+  url: https://www.ssnit.org.gh/wp-content/uploads/2025/01/Public-Notice-print.pdf
+  cle: gh-ssnit-notice-mie-2024
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  note: Avis officiel du Trust, émetteur de la décision (Act 766, s. 63(3)) ; montants et date d'effet relus (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/pensions/ssnit-mie-2024.pdf
+  sha256: c5d9521d0e011f8b2fe5b3f40c2d6b8add73c572ebc952f55b4253eee38c0f73
+  page_constatee: p. PDF 1
+  verifie_le: '2026-12-31'
+- texte_cite: SSNIT, Maximum and Minimum Insurable Earnings for 2026 (public notice, 13 January 2026)
+  url: https://www.ssnit.org.gh/wp-content/uploads/2026/01/Public-Notice-Min-Max-Insurable.pdf
+  cle: gh-ssnit-notice-mie-2026
+  fichiers:
+  - dispositifs/social-contributions.yml
+  statut: verifie
+  note: Avis officiel du Trust, émetteur de la décision (Act 766, s. 63(3)) ; montants et date d'effet relus (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/pensions/ssnit-mie-2026.pdf
+  sha256: 71df42f118d1f7aefa135d3aa57c4ab6a846e0298cc1a8f3af506785bba756ba
+  page_constatee: p. PDF 1
+  verifie_le: '2026-12-31'
