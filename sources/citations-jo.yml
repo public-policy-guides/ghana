@@ -519,12 +519,32 @@ citations:
   sha256: 0ec3ff173ac6e3954027660a910c30c17205f7cfda92ee73c7d86cd7ca9c6477
   page_constatee: §1421
   verifie_le: '2026-12-31'
+- texte_cite: Ministry of Finance, 2024 Mid-Year Fiscal Policy Review (speech to Parliament, 23 July 2024)
+  url: https://mofep.gov.gh/sites/default/files/budget-statements/2024-Mid-Year-Fiscal-Policy-Review.pdf
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Revue budgétaire de mi-année présentée au Parlement par le ministre des Finances (Q446 b) ; §132 relu (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mof-mid-year-review-2024.pdf
+  sha256: d76b5aafba4c0204bb5a141bac154e3d61fba4cec36bd15d4b06e7932ca0e62d
+  page_constatee: §132
+  verifie_le: '2026-12-31'
+- texte_cite: Ministry of Finance, Mid-Year Fiscal Policy Review of the 2025 Budget Statement and Economic Policy (presented to Parliament on 24 July 2025)
+  url: https://mofep.gov.gh/sites/default/files/budget-statements/2025-Mid-Year-Fiscal-Policy-Review.pdf
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Revue budgétaire de mi-année présentée au Parlement le 24 juillet 2025 (Q446 b) ; §521-522 relus (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mof-mid-year-review-2025.pdf
+  sha256: 355d8ea9a63af06befd67610d95d36d2d9ed0d32a59afd091d04f7dca88caf50
+  page_constatee: §521-522
+  verifie_le: '2026-12-31'
 - texte_cite: Ministry of Gender, Children and Social Protection, Doubling of the double LEAP cash grants (2 July 2024)
   url: https://www.mogcsp.gov.gh/doubling-of-the-double-leap-cash-grants/
   fichiers:
   - dispositifs/leap.yml
-  statut: verifie
-  note: Communiqué du ministère sur son site officiel, émetteur de la décision ; montants relus (copie HTML).
+  statut: a_verifier
+  note: "Communiqué du ministère sur son site officiel ; montants relus (copie HTML). Non probant (Q446 b, 31/12/2026) : cité pour le mois seulement, l'étape est prouvée par un document budgétaire."
   fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mogcsp-doubling-leap-2024-07-02.html
   sha256: 2ac6ee0effd06e4273722e7f632f9a631ecb0d7b98f21564cb5727787c44acfe
   page_constatee: page entière
@@ -533,8 +553,8 @@ citations:
   url: https://www.mogcsp.gov.gh/mogcsp-commences-96th-cycle-of-leap-cash-grant-disbursement/
   fichiers:
   - dispositifs/leap.yml
-  statut: verifie
-  note: Communiqué du ministère sur son site officiel, émetteur de la décision ; montants relus (copie HTML).
+  statut: a_verifier
+  note: "Communiqué du ministère sur son site officiel ; montants relus (copie HTML). Non probant (Q446 b, 31/12/2026) : cité pour le mois seulement, l'étape est prouvée par un document budgétaire."
   fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mogcsp-leap-96th-cycle-2025-07-01.html
   sha256: 865c7c45f127f7ed2b4685364f478b81d436e7a38822cc583a6deb3219cf6d04
   page_constatee: page entière
