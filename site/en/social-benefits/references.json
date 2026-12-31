@@ -1,0 +1,712 @@
+[
+  {
+    "id": "gh-act-1148-2025",
+    "type": "legislation",
+    "title": "Social Protection Act, 2025 (Act 1148)",
+    "author": [
+      {
+        "literal": "Parliament of Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          14
+        ]
+      ]
+    },
+    "URL": "https://gnhr.mogcsp.gov.gh/downloads/Act%201148.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Assented 14 Aug 2025; Gazette notification 14 Aug 2025. ss. 10-16, 19-23, 32-35, 65-67; Schedules 1-2. Scan; read by OCR."
+  },
+  {
+    "id": "mogcsp-national-social-protection-policy-2015",
+    "type": "report",
+    "title": "Ghana National Social Protection Policy",
+    "author": [
+      {
+        "literal": "Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          12
+        ]
+      ]
+    },
+    "URL": "https://www.mogcsp.gov.gh/?mdocs-file=8642",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-leap-doubling-2024",
+    "type": "webpage",
+    "title": "Doubling of the Double LEAP Cash Grants",
+    "author": [
+      {
+        "literal": "Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          2
+        ]
+      ]
+    },
+    "URL": "https://www.mogcsp.gov.gh/doubling-of-the-double-leap-cash-grants/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-leap-94th-95th-cycle-2025",
+    "type": "webpage",
+    "title": "Minister's press briefing on the 94th and 95th LEAP disbursement",
+    "author": [
+      {
+        "literal": "Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          3,
+          21
+        ]
+      ]
+    },
+    "URL": "https://www.mogcsp.gov.gh/ministers-press-briefing-on-the-94th-and-95th-leap-disbursement/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-leap-96th-cycle-2025",
+    "type": "webpage",
+    "title": "MoGCSP commences 96th cycle of LEAP cash grant disbursement",
+    "author": [
+      {
+        "literal": "Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          7,
+          1
+        ]
+      ]
+    },
+    "URL": "https://www.mogcsp.gov.gh/mogcsp-commences-96th-cycle-of-leap-cash-grant-disbursement/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-leap-97th-cycle-2025",
+    "type": "webpage",
+    "title": "MoGCSP commences disbursement of 97th LEAP payment cycle",
+    "author": [
+      {
+        "literal": "Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          8,
+          5
+        ]
+      ]
+    },
+    "URL": "https://www.mogcsp.gov.gh/mogcsp-commences-disbursement-of-97th-leap-payment-cycle/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-leap-99th-cycle-2025",
+    "type": "webpage",
+    "title": "Government begins 99th cycle of LEAP cash grant payments",
+    "author": [
+      {
+        "literal": "Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12,
+          25
+        ]
+      ]
+    },
+    "URL": "https://www.mogcsp.gov.gh/government-begins-99th-cycle-of-leap-cash-grant-payments/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-sp-act-li-consultations-2025",
+    "type": "webpage",
+    "title": "Development of Legislative Instrument for the Social Protection Act, 2025 (Act 1148)",
+    "author": [
+      {
+        "literal": "Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          9,
+          11
+        ]
+      ]
+    },
+    "URL": "https://www.mogcsp.gov.gh/development-of-legislative-instrument-for-the-social-protection-act-2025-act-1148/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-leap-eligibility-2026",
+    "type": "webpage",
+    "title": "Eligibility Criteria – LEAP Ghana",
+    "author": [
+      {
+        "literal": "LEAP Management Secretariat, Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "URL": "https://leap.mogcsp.gov.gh/eligibility.php",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Page undated; shows six-tier amounts effective 14 Sept 2026 (3-4 members: 490/475, differs from the home page and the Minister)."
+  },
+  {
+    "id": "mogcsp-leap-background-2026",
+    "type": "webpage",
+    "title": "Programme Background – LEAP Ghana",
+    "author": [
+      {
+        "literal": "LEAP Management Secretariat, Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "URL": "https://leap.mogcsp.gov.gh/background.php",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-gnhr-about-2026",
+    "type": "webpage",
+    "title": "About GNHR (statutory basis: Social Protection Act, 2025, ss. 10-13)",
+    "author": [
+      {
+        "literal": "Ghana National Household Registry, MoGCSP"
+      }
+    ],
+    "URL": "https://gnhr.mogcsp.gov.gh/about.php",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "isd-sp-legal-reforms-2026",
+    "type": "webpage",
+    "title": "Ghana Launches Legal Reforms to Expand Social Protection and Women's Representation",
+    "author": [
+      {
+        "literal": "Information Services Department"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          13
+        ]
+      ]
+    },
+    "URL": "https://www.isd.gov.gh/ghana-launches-legal-reforms-to-expand-social-protection-and-womens-representation/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gh-budget-2023",
+    "type": "report",
+    "title": "The Budget Statement and Economic Policy of the Government of Ghana for the 2023 Financial Year",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          11,
+          24
+        ]
+      ]
+    },
+    "URL": "https://mofep.gov.gh/sites/default/files/budget-statements/2023-Budget-Statement.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Paras 370-371 (LEAP). Presentation date to be checked."
+  },
+  {
+    "id": "gh-budget-2024",
+    "type": "report",
+    "title": "The Budget Statement and Economic Policy of the Government of Ghana for the 2024 Financial Year",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://mofep.gov.gh/sites/default/files/budget-statements/2024%20Budget%20Statement_v2.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Paras 291-294, 840-842; Appendix 2C."
+  },
+  {
+    "id": "gh-budget-2025",
+    "type": "report",
+    "title": "The Budget Statement and Economic Policy of the Government of Ghana for the 2025 Financial Year",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://mofep.gov.gh/sites/default/files/budget-statements/2025-Budget-Statement-and-Economic-Policy.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Paras 385-386, 695-696."
+  },
+  {
+    "id": "gh-budget-2026",
+    "type": "report",
+    "title": "The Budget Statement and Economic Policy of the Government of Ghana for the 2026 Financial Year",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://mofep.gov.gh/sites/default/files/budget-statements/2026-Budget-Statement-and-Economic-Policy.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Paras 143, 1163."
+  },
+  {
+    "id": "gh-mof-mid-year-review-2024",
+    "type": "report",
+    "title": "2024 Mid-Year Fiscal Policy Review",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://mofep.gov.gh/sites/default/files/budget-statements/2024-Mid-Year-Fiscal-Policy-Review.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Para 132 (LEAP grant 64 to 256; households 212,917 to 324,073)."
+  },
+  {
+    "id": "wb-ghana-public-finance-review-vol2-2024",
+    "type": "report",
+    "title": "Ghana Public Finance Review, Vol. 2: Detailed Analysis. Building the Foundations for a Resilient and Equitable Fiscal Policy (P180112)",
+    "author": [
+      {
+        "literal": "World Bank"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "URL": "https://documents1.worldbank.org/curated/en/099060325070540442/pdf/P180112-410495b2-c759-49e7-9ebf-d382144bbec7.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Section 6.3; pp. 188-196, fig. 6.29 p. 192."
+  },
+  {
+    "id": "wb-pad-5373-gpsnp2-af-2023",
+    "type": "report",
+    "title": "Project Paper on a Proposed Additional Credit of US$150 million to the Republic of Ghana for the Ghana Productive Safety Net Project 2 (PAD5373; P186059; parent P175588)",
+    "author": [
+      {
+        "literal": "World Bank"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          5
+        ]
+      ]
+    },
+    "URL": "https://documents1.worldbank.org/curated/en/099051623165563592/pdf/BOSIB17fa688dd0b91952c157eb239d262d.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Date of issue to be confirmed (file id 0990516 23 suggests May 2023)."
+  },
+  {
+    "id": "wb-pad-gpsnp-2018",
+    "type": "report",
+    "title": "Project Appraisal Document on a Proposed Credit to the Republic of Ghana for the Ghana Productive Safety Net Project (P164603)",
+    "author": [
+      {
+        "literal": "World Bank"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          10
+        ]
+      ]
+    },
+    "URL": "https://documents1.worldbank.org/curated/en/658391551735994200/pdf/project-appraisal-document-pad-p164603-secbo-10122018-636768792775382631.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Paras 7-9, 64; Box 1 (GSOP P115247). Issue date to be confirmed."
+  },
+  {
+    "id": "wb-isr-gpsnp-p164603-seq01",
+    "type": "report",
+    "title": "Implementation Status & Results Report, Ghana Productive Safety Net Project (P164603), Sequence 01",
+    "author": [
+      {
+        "literal": "World Bank"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          2
+        ]
+      ]
+    },
+    "URL": "https://documents1.worldbank.org/curated/en/648391549050554532/text/Disclosable-Version-of-the-ISR-Ghana-Productive-Safety-Net-Project-P164603-Sequence-No-01.txt",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "States: Cabinet 29 Nov 2018; ratified by Parliament 19 Dec 2018; signed 31 Dec 2018. Text file, not copied to corpus."
+  },
+  {
+    "id": "wb-isr-gpsnp-p164603-seq03",
+    "type": "report",
+    "title": "Implementation Status & Results Report, Ghana Productive Safety Net Project (P164603), Sequence 03",
+    "author": [
+      {
+        "literal": "World Bank"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          4
+        ]
+      ]
+    },
+    "URL": "https://documents1.worldbank.org/curated/en/308271586458176924/pdf/Disclosable-Version-of-the-ISR-Ghana-Productive-Safety-Net-Project-P164603-Sequence-No-03.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Approval 31 Oct 2018; signing 31 Dec 2018; effectiveness 28 Jun 2019."
+  },
+  {
+    "id": "gpsnp2-financial-statements-2023",
+    "type": "report",
+    "title": "Ghana Productive Safety Net Project 2 (GPSNP 2), P175588: Financial Statements for the year ended 31 December 2023",
+    "author": [
+      {
+        "literal": "Ministry of Local Government, Decentralisation and Rural Development"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://documents1.worldbank.org/curated/en/099070325113539396/pdf/P175588-aa8a2a7e-b463-4b33-9202-2e429ede07fd.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Credit IDA 68590-GH signed 9 Aug 2021 (US$100m); AF IDA 7337-GH US$150m signed Dec 2023, effective 21 Dec 2023."
+  },
+  {
+    "id": "gh-budget-2027",
+    "type": "report",
+    "title": "The Budget Statement and Economic Policy of the Government of Ghana for the 2027 Financial Year",
+    "author": [
+      {
+        "literal": "Ministry of Finance, Ghana"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          12
+        ]
+      ]
+    },
+    "note": "Presented to Parliament on 12 November 2026. Paras. 639-652 (income tax and VAT reforms), 857-858 (new Income Tax Act expected in early 2027; Regulations).",
+    "URL": "https://mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Statement-and-Economic-Policy_.pdf"
+  },
+  {
+    "id": "imf-cr-26-212",
+    "type": "report",
+    "title": "Ghana: 2026 Article IV Consultation and Sixth Review under the Arrangement under the Extended Credit Facility",
+    "author": [
+      {
+        "literal": "International Monetary Fund"
+      }
+    ],
+    "collection-title": "IMF Country Report",
+    "number": "26/212",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8
+        ]
+      ]
+    },
+    "note": "Table 3b: summary of budgetary central government operations (GFS 2001, commitment basis, GH¢ millions).",
+    "URL": "https://www.imf.org/-/media/files/publications/cr/2026/english/1ghaea2026001.pdf",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mogcsp-leap-home-2026",
+    "type": "webpage",
+    "title": "LEAP Ghana – Livelihood Empowerment Against Poverty (home page)",
+    "author": [
+      {
+        "literal": "LEAP Management Secretariat, Ministry of Gender, Children and Social Protection"
+      }
+    ],
+    "URL": "https://leap.mogcsp.gov.gh/",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          31
+        ]
+      ]
+    },
+    "note": "Page undated; two tables of 2026 amounts: 'Payment Structure' (3-4 members 474/452; 5+ without 594) and 'Current Grant Amounts' (490/475; 608); coverage of 450,000 households."
+  }
+]

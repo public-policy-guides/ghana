@@ -58,3 +58,14 @@ chapters:
         sha256: d277aeec6f5f7ed9b37ca012aca142b0380be352dc3fb9a05150b4837b64ba69
         date: 2026-12-31
         anchor: sec-vat-2025
+  social-benefits/_leap.qmd:
+    source_checks:
+      - id: leap-households-350k-imf
+        claim: "From 2022 to 2025 the programme paid about 350,000 households"
+        value: "the list of beneficiaries was updated and expanded to from 350,000 to 400,000 in June 2026"
+        source: "IMF, Ghana: 2026 Article IV Consultation and Sixth Review under the ECF, Country Report No. 26/212, staff report, para. 23 (p. PDF 21)"
+        issuer: IMF
+        copy: corpus/imf/cr-26-212-ghana-article-iv-2026.pdf
+        sha256: dce1bee850dded801bf8cf0ae4011cc2a41c6173470c8ba826605da01f542777
+        date: 2026-12-31
+        anchor: sec-leap-overview

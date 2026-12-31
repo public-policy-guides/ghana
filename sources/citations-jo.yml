@@ -469,3 +469,73 @@ citations:
   sha256: 71df42f118d1f7aefa135d3aa57c4ab6a846e0298cc1a8f3af506785bba756ba
   page_constatee: p. PDF 1
   verifie_le: '2026-12-31'
+- texte_cite: Social Protection Act, 2025 (Act 1148)
+  url: https://gnhr.mogcsp.gov.gh/downloads/Act%201148.pdf
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Copie du site officiel du ministère (MoGCSP, registre GNHR) (Q403 a) ; édition Ghana Publishing Company ; titre et numéro relus par OCR (p. 1), notification au Gazette le 14 août 2025 (dernière page).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/act-1148-social-protection-act-2025.pdf
+  sha256: e265ed66e13dcfdf5513a71380f46f94b1231ffbbdd24f4246c8a8d3b94b1b40
+  page_constatee: p. PDF 1 (titre, Act 1148) ; p. PDF 54 (Gazette)
+  verifie_le: '2026-12-31'
+- texte_cite: National Social Protection Policy (Ministry of Gender, Children and Social Protection, December 2015)
+  url: https://www.mogcsp.gov.gh/?mdocs-file=8642
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Document de politique publié par le ministère sur son site ; titre et date (December, 2015) relus (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mogcsp-national-social-protection-policy-2015.pdf
+  sha256: 495d0a27e0915367fd8595ca7d64dce9ad5f6d507efbf88afb3f738c6ac29264
+  page_constatee: couverture ; p. 10 et 12 imprimées
+  verifie_le: '2026-12-31'
+- texte_cite: Ministry of Finance, The Budget Statement and Economic Policy of the Government of Ghana for the 2024 Financial Year
+  url: https://mofep.gov.gh/sites/default/files/budget-statements/2024%20Budget%20Statement_v2.pdf
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Exposé budgétaire publié par le ministère des Finances ; §292 relu (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mof-budget-statement-2024.pdf
+  sha256: 0cdd3b4e630e0c3cc95b88ab502e743ba314a15693d36f4d1ebb063c9c13c3e8
+  page_constatee: §292
+  verifie_le: '2026-12-31'
+- texte_cite: Ministry of Finance, The Budget Statement and Economic Policy of the Government of Ghana for the 2025 Financial Year
+  url: https://mofep.gov.gh/sites/default/files/budget-statements/2025-Budget-Statement-and-Economic-Policy.pdf
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Exposé budgétaire publié par le ministère des Finances ; §695 relu (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mof-budget-statement-2025.pdf
+  sha256: 2a4ffd32cff7fbd135b63cf65c26ed2aa5318113f217b91b497742bb3ba6ed17
+  page_constatee: §695
+  verifie_le: '2026-12-31'
+- texte_cite: Ministry of Finance, The Budget Statement and Economic Policy of the Government of Ghana for the 2027 Financial Year
+  url: https://mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Statement-and-Economic-Policy_.pdf
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Exposé budgétaire publié par le ministère des Finances ; §1421 relu (couche texte).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mof-budget-statement-2027.pdf
+  sha256: 0ec3ff173ac6e3954027660a910c30c17205f7cfda92ee73c7d86cd7ca9c6477
+  page_constatee: §1421
+  verifie_le: '2026-12-31'
+- texte_cite: Ministry of Gender, Children and Social Protection, Doubling of the double LEAP cash grants (2 July 2024)
+  url: https://www.mogcsp.gov.gh/doubling-of-the-double-leap-cash-grants/
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Communiqué du ministère sur son site officiel, émetteur de la décision ; montants relus (copie HTML).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mogcsp-doubling-leap-2024-07-02.html
+  sha256: 2ac6ee0effd06e4273722e7f632f9a631ecb0d7b98f21564cb5727787c44acfe
+  page_constatee: page entière
+  verifie_le: '2026-12-31'
+- texte_cite: Ministry of Gender, Children and Social Protection, MoGCSP commences 96th cycle of LEAP cash grant disbursement (1 July 2025)
+  url: https://www.mogcsp.gov.gh/mogcsp-commences-96th-cycle-of-leap-cash-grant-disbursement/
+  fichiers:
+  - dispositifs/leap.yml
+  statut: verifie
+  note: Communiqué du ministère sur son site officiel, émetteur de la décision ; montants relus (copie HTML).
+  fichier_local: ${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/mogcsp-leap-96th-cycle-2025-07-01.html
+  sha256: 865c7c45f127f7ed2b4685364f478b81d436e7a38822cc583a6deb3219cf6d04
+  page_constatee: page entière
+  verifie_le: '2026-12-31'

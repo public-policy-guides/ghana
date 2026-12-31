@@ -19,8 +19,8 @@ site:
   bibliography:
   - references.json
   - ../references.json
-  objet: Ghana's value added tax since 2013, its excise duties since 2014, its personal income tax schedule since 2015
-    and its pension contributions since 2008, each value dated and tied to the Act that set it.
+  objet: Ghana's value added tax since 2013, its excise duties since 2014, its personal income tax schedule since 2015,
+    its pension contributions since 2008 and its LEAP cash grant since 2008, each value dated and tied to the text that set it.
   gabarit_parties: sequence-comptes
   comptes_vides: masquer
   volume_mono_chapitre: entree
@@ -61,7 +61,7 @@ parties:
     - {topic: The value added tax and its levies, volume: vat}
 - titre: IV. Secondary distribution of income
   compte: distribution_secondaire
-  resume: Current taxes on income and social contributions paid by households.
+  resume: Current taxes on income and social contributions paid by households, and the cash benefits they receive.
   volumes:
   - slug: income-tax
     titre: Personal income tax
@@ -87,3 +87,16 @@ parties:
     adjacent_topics:
     - {topic: The personal income tax schedule, volume: income-tax}
     - {topic: The value added tax and the NHIL, volume: vat}
+  - slug: social-benefits
+    titre: Social benefits
+    resume: "The Livelihood Empowerment Against Poverty (LEAP) cash grant to extremely poor households:
+      a programme without a law from 2008 to 2025, its bi-monthly amounts as announced by the
+      Ministry, its World Bank financing, and the Social Protection Act, 2025 (Act 1148)."
+    chapitres:
+    - index.qmd
+    - _leap.qmd
+    annexes:
+    - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Social security contributions, volume: social-contributions}
+    - {topic: The personal income tax schedule, volume: income-tax}
