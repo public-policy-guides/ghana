@@ -1,10 +1,10 @@
 {
  "_social_contributions.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (6/6) · 1 gap reported. [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (6/6) · 2 figures matching an official source (US SSA) · 1 gap reported. [How this guide is verified](../verification.html)",
+  "level": 3
  },
  "index.qmd": {
-  "banner": "**Verification status**: first draft, automatically compared with the texts (6/6) · 1 gap reported. [How this guide is verified](../verification.html)",
-  "level": 2
+  "banner": "**Verification status**: first draft, automatically compared with the texts (6/6) · 2 figures matching an official source (US SSA) · 1 gap reported. [How this guide is verified](../verification.html)",
+  "level": 3
  }
 }

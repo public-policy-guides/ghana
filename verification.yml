@@ -1,1 +1,60 @@
-{}
+# Vérification des chapitres (ppg-verification ; convention core docs/conventions/verification.md).
+# source_checks (Q435 b, 31/12/2026) : chiffre du chapitre concordant avec une source officielle indépendante du
+# texte cité, en attendant un relecteur. Copies au corpus des sources (${POLICY_GUIDES_SOURCES}/ghana/), sha256 du
+# catalogue corpus/provenance.csv. Écartées (GUI-69, 31/12) : notice TVA et page Act 1178 de la GRA (déjà citées par
+# les chapitres : circulaire) ; tableau des taux d'accise du MoF 2025 (Appendix Table 10, en partie périmé : vin 22,5 %,
+# plastiques 10 %, contraires à l'Act 1108 et au texte du même rapport, p. 35).
+chapters:
+  social-contributions/_social_contributions.qmd:
+    source_checks:
+      - id: ssc-rates-ssa
+        claim: "A worker covered by the Act contributes 5.5% of his or her monthly salary, and the employer 13% of the same amount, a total of 18.5%"
+        value: "Insured person: 5.5% of gross monthly covered earnings; employer: 13% of gross monthly covered payroll"
+        source: "US Social Security Administration, Social Security Programs Throughout the World: Africa, 2019, Ghana, « Source of Funds » (copie de l'Internet Archive, ssa.gov renvoie 403)"
+        issuer: US SSA
+        copy: corpus/ssa/ssptw-africa-2019-ghana.html
+        sha256: 687255a839e000680dc05794014339d68570de760531714fa955f41ed89e73b7
+        date: 2026-12-31
+        anchor: sec-ssc-overview
+      - id: ssc-split-ssa
+        claim: "The share that remains with the Trust for pensions, 11% of salary"
+        value: "11% of earnings finances the social insurance benefits; 5% mandatory occupational pensions; 2.5% medical benefits"
+        source: "US Social Security Administration, Social Security Programs Throughout the World: Africa, 2019, Ghana, « Source of Funds »"
+        issuer: US SSA
+        copy: corpus/ssa/ssptw-africa-2019-ghana.html
+        sha256: 687255a839e000680dc05794014339d68570de760531714fa955f41ed89e73b7
+        date: 2026-12-31
+        anchor: sec-ssc-split
+  income-tax/_income_tax.qmd:
+    source_checks:
+      - id: pit-zero-band-2025-mof
+        claim: "raised the 0% band to GH¢5,880"
+        value: "Bracket 1: 0 – 5,880, Nil; bracket 2: 5,880 – 7,200 at 5%; bracket 3: 7,200 – 8,760 at 10%"
+        source: "Ministry of Finance, Annual Tax Revenue Performance Report 2025, Appendix Table 3, p. 51"
+        issuer: MoF
+        copy: corpus/mof/2025-annual-tax-revenue-performance-report.pdf
+        sha256: e72ced458c5d347d340791abf93fe46915475e3555891918127fa9f1f8e1e46d
+        date: 2026-12-31
+        anchor: sec-pit-2023
+  excise/_excise.qmd:
+    source_checks:
+      - id: exc-plastics-5-mof
+        claim: "plastics fall from 10% to 5%"
+        value: "The environmental excise tax was revised to 5% in 2023 by the Excise Duty (Amendment (No. 2) Act 2023 (Act 1108)"
+        source: "Ministry of Finance, Annual Tax Revenue Performance Report 2025, section H « Excise tax », p. 35"
+        issuer: MoF
+        copy: corpus/mof/2025-annual-tax-revenue-performance-report.pdf
+        sha256: e72ced458c5d347d340791abf93fe46915475e3555891918127fa9f1f8e1e46d
+        date: 2026-12-31
+        anchor: sec-exc-amendments
+  vat/_vat.qmd:
+    source_checks:
+      - id: vat-rates-gra-page
+        claim: "VAT at 15% plus the two levies at 2.5% each"
+        value: "VAT is now calculated as 15% of the total price of an item, in addition to the 2.5% NHIL, and 2.5% GETFund Levy, also calculated on the total price"
+        source: "Ghana Revenue Authority, « VAT » (domestic-tax/tax-types/vat), « Simplified VAT Computation »"
+        issuer: GRA
+        copy: corpus/gra/vat-page.html
+        sha256: d277aeec6f5f7ed9b37ca012aca142b0380be352dc3fb9a05150b4837b64ba69
+        date: 2026-12-31
+        anchor: sec-vat-2025
