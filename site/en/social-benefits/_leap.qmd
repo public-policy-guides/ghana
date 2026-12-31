@@ -1,0 +1,625 @@
+# The Livelihood Empowerment Against Poverty programme {#sec-leap}
+
+<!-- Un seul sujet : le transfert monétaire non contributif LEAP. Matériau :
+docs/notes/note-documentaire-leap.md (v1) ; plan : docs/notes/plan-leap.md.
+Dispositif : dispositifs/leap.yml (étapes datées : lancement 2008, révisions annoncées des montants,
+accords de financement de la Banque mondiale, Act 1148 du 14/08/2025, barème 2026, L.I. 2521).
+Règle Q419 c : une ratification d'accord de financement prouve l'étape « ratification », jamais les
+règles de transfert. Aucune source de presse citée.
+TODO : lier les dates de la prose aux ancres de registre (#r-leap-…) une fois dispositifs/leap.yml
+engendré (r. 18a). -->
+
+Every two months, the State makes a cash payment to some of Ghana's poorest households. The Livelihood Empowerment Against Poverty programme ([LEAP](#g-leap)) pays this grant to
+households that are extremely poor and include a member the Ministry of Gender, Children and Social
+Protection regards as vulnerable: an orphan or vulnerable child, an elderly person without
+support, a person with a severe disability, or a pregnant woman or mother of an infant. The
+programme made its first payment in March 2008 [@mogcsp-leap-background-2026], ran for seventeen
+years without a law of its own, and was named in a statute for the first time by the Social
+Protection Act, 2025 (Act 1148) [@gh-act-1148-2025, s. 14]. This chapter follows it from its
+launch to its first law, and beyond.
+
+The grant is a [social cash grant](#g-social-cash-grant) in the sense of the 2025 Act: a "regular
+non-contributory payment of money provided by Government […] to an eligible individual or a
+household" [@gh-act-1148-2025, s. 67]. No contribution gives a right to it, unlike the pension
+financed by the contributions described in the
+[social contributions volume](../social-contributions/index.html#sec-ssc-overview). It is a
+transfer received by households, set against the levies they pay, which are described in the
+[income tax volume](../income-tax/index.html#sec-pit-overview) and the
+[VAT volume](../vat/index.html#sec-vat-overview).
+
+::: {.callout-note title="How dates are read in this chapter"}
+- Until 14 August 2025 the programme had no statutory basis: its eligibility rules, grant amounts
+  and payment calendar are those announced by the Ministry of Gender, Children and Social
+  Protection and by the Ministry of Finance in its budget statements.
+- The Social Protection Act, 2025 (Act 1148) is dated by its assent, given on
+  [14 August 2025]{.insecable}, the day of its notification in the Gazette
+  [@gh-act-1148-2025]. Its date of commencement is not established; no section of this chapter is
+  headed by a date of effect of the Act.
+- The Act fixes no grant amount. Every amount in this chapter is dated by the first payment cycle
+  to which the Ministry says it applies and attributed to the announcement that publishes it; when
+  a budget statement and the Ministry give two different dates, both are given.
+- A [payment cycle](#g-payment-cycle) covers two months. Amounts are per household and per cycle,
+  in current Ghana cedis (GH¢).
+- Financing agreements with the World Bank, including those ratified by Parliament, provide money
+  for the programme; they set no rule of eligibility, amount or frequency.
+:::
+<!-- RECHERCHE LEAP-RI-1 : texte, date de signature et de commencement du L.I. 2521 (voir docs/notes/note-documentaire-leap.md, « Recherches infructueuses et lacunes ») -->
+
+## Overview {#sec-leap-overview}
+
+Beneficiaries are drawn from the [Ghana National Household Registry](#g-gnhr), which the 2025 Act
+makes the source of beneficiaries of every social protection programme [@gh-act-1148-2025, s. 12]. From
+2022 to 2025 the programme paid about 350,000 households; the 97th payment cycle, in August 2025,
+reached 350,580 households and 1,555,677 persons [@mogcsp-leap-97th-cycle-2025]. According to the
+2027 Budget, the grant rates revised in 2026 range from GH¢380 to GH¢630 per two-month cycle,
+depending on the size of the household and on the presence of a vulnerable member, and the
+average bi-monthly grant rose from GH¢334 in 2024 to GH¢569.14 in 2026
+[@gh-budget-2027, paras. 1420–1421]. The Ministry of Finance allocated GH¢1.1 billion to the
+programme in 2026 and again in 2027 [@gh-budget-2026, para. 1163; @gh-budget-2027, para. 1566].
+The World Bank, which has supported the programme since 2010, financed about half of its budget in
+2023 [@wb-ghana-public-finance-review-vol2-2024, p. 193].
+
+| Date | Text or act | What changed | Basis |
+|---|---|---|---|
+| [March 2008]{.insecable} | programme start (antecedent, no law) | first payment, to 1,654 households in 21 districts; grant of GH¢16 to GH¢30 per cycle | programme's website |
+| 2018–2023 | World Bank financing approved, signed and, in 2018, ratified by Parliament | money for the programme; no rule of transfer | World Bank documents |
+| 2023–2025 | grant revisions announced by the Ministry and the budget | grant doubled, doubled again, then raised by 25% | budget statements; Ministry announcements |
+| **[14 August 2025]{.insecable}** | **Social Protection Act, 2025 (Act 1148), founding law** | programme named by law; management unit, registry and fund created; indexation guidelines required | text of the Act |
+| 2026 | revised grant schedule and coverage ceiling | six grant levels by household size and vulnerability; ceiling of 400,000 or 450,000 households (sources differ) | 2027 Budget; programme's website |
+
+: The LEAP programme: founding law and main steps {#tbl-leap-steps}
+
+Four points stand out:
+
+- **One founding law, seventeen years after the first payment.** The Social Protection Act, 2025
+  is the only legal text that changed the framework of the programme. It gave the programme a
+  statutory management unit, a registry and a fund, but it sets neither the grant nor the
+  categories of eligible households (@sec-leap-2025).
+- **Amounts set by announcement.** Every grant amount since 2008 has been announced by the
+  Ministry or the budget statement, not written into a legal text (@sec-leap-grant).
+- **A five-fold increase from 2022 to 2025.** The grant for a household with one eligible member,
+  unchanged at GH¢64 per cycle from September 2015 to 2022, reached GH¢320 from the 96th cycle,
+  paid from 30 June 2025 (@sec-leap-grant-history).
+- **External money.** The World Bank financed about 70% of the LEAP budget between 2016 and 2020
+  according to its own account [@wb-pad-5373-gpsnp2-af-2023], and half of it in 2023
+  (@sec-leap-financing).
+
+The weight of the programme in State expenditure and in GDP is not yet computed
+(@sec-leap-spending). The chapter first describes the programme before the 2025 Act
+(@sec-leap-origins), then who receives the grant and how much is paid (@sec-leap-calcul), the
+2025 Act itself (@sec-leap-2025), the programme in 2026 (@sec-leap-2026), the conditions and
+sanctions that surround the payment (@sec-leap-conditions), the World Bank financing and its
+ratification (@sec-leap-financing), and the series of spending and beneficiaries
+(@sec-leap-spending).
+
+## Before the Act: a programme without a law, 2008–2025 {#sec-leap-origins}
+
+LEAP was born of a strategy, not of a statute. The National Social Protection Policy adopted by
+the Ministry of Gender, Children and Social Protection in December 2015 records that the National
+Social Protection Strategy of 2007 "initiated the establishment of a national cash transfer
+programme, the Livelihood Empowerment Against Poverty (LEAP), in 2008"
+[@mogcsp-national-social-protection-policy-2015, p. 10]. The World Bank also traces the programme
+to "the 2007 National Social Protection Strategy" [@wb-pad-gpsnp-2018], and the programme's own
+account places it within the second Growth and Poverty Reduction Strategy (GPRS II)
+[@mogcsp-leap-background-2026]. The first payment was made in March 2008, to 1,654 households in
+21 districts [@mogcsp-leap-background-2026]. In 2013 the Ministry of Gender, Children and Social
+Protection was established and took charge of the programme [@wb-pad-gpsnp-2018].
+
+The 2015 Policy described a programme covering "almost 100,000 poor households at the end of
+2015" [@mogcsp-national-social-protection-policy-2015, p. 12]. It set two aims that the following
+decade would take up. The first was to extend eligibility "to all the poor (beyond using the
+categories of older persons, persons with disabilities, orphans and vulnerable children, and
+pregnant women and infants)". The second was "the promulgation of a dedicated social protection
+law to anchor social protection provision, give legal identity to NTU, LEAP and SFP and to make
+provision for financing social protection" [@mogcsp-national-social-protection-policy-2015,
+executive summary]. A first World Bank project, the Ghana Social Opportunities Project, had
+already "supported the preparation of the NSPP, initiation of the SP bill"
+[@wb-pad-gpsnp-2018, Box 1]. The Ministry submitted the Social Protection Bill to Parliament
+"for consideration and approval" in 2023 [@gh-budget-2024, paras. 839–840].
+
+Until 2025, therefore, the rules of the programme were administrative. The World Bank's public
+finance review of December 2024 states the situation in these terms: "Social insurance programs
+are regulated by law, while social assistance programs are not. LEAP, LIPW, and GSFP are not
+regulated by law", and it adds that the "lack of regulation of social assistance programs exposes
+beneficiaries to uncertain payments of benefits" [@wb-ghana-public-finance-review-vol2-2024,
+pp. 188–189]. The same review recommends "the legislation of social assistance program (LEAP,
+GSFP, and LIPW) spending" [@wb-ghana-public-finance-review-vol2-2024, pp. 201–202]. In its 2023
+project paper, the Bank notes that "LEAP beneficiaries received several bi-monthly transfers with
+delays in 2022" [@wb-pad-5373-gpsnp2-af-2023].
+
+**Between 2008 and 2025**, the grant was revised five times by announcement, in 2012,
+September 2015, 2023, June 2024 and June 2025, without any change in law (@sec-leap-grant-history).
+Over the same years the programme came to depend on World Bank credits, whose ratification by
+Parliament gave it financing but no legal rule (@sec-leap-financing).
+
+## Who receives the grant and how much {#sec-leap-calcul}
+
+Three elements determine what a household receives: whether it is eligible, which depends on its
+poverty and on the presence of a vulnerable member; the grant scale, which depends on the
+composition of the household; and the payment calendar, six cycles a year. The subsections below
+take them in turn, then trace the revisions of the grant since 2008.
+
+### Eligible households and the National Household Registry {#sec-leap-targeting}
+
+In the words of the Ministry in July 2025, "to qualify for LEAP, households must be extremely
+poor and include vulnerable members, including orphans and vulnerable children, elderly persons
+(65+) without support, persons with severe disabilities, and extremely poor pregnant women or
+lactating mothers with infants under one year" [@mogcsp-leap-96th-cycle-2025]. Two conditions are
+thus combined: [extreme poverty](#g-extreme-poverty), which the 2025 Act defines as a standard of
+living insufficient to meet basic nutritional needs even if the whole budget is spent on food
+[@gh-act-1148-2025, s. 67], and the presence of a member in one of four categories. The World
+Bank's 2023 project paper describes the categories differently, as persons "above 65 years,
+pregnant women or women with children under five years, Orphans and Vulnerable Children, and
+severely disabled"; it also anticipates that "the removal of the categorical targeting criteria"
+would extend eligibility to persons with moderate disabilities [@wb-pad-5373-gpsnp2-af-2023,
+n. 22 and para. 34]. The age limit of the youngest child thus differs between the Ministry (under
+one year) and the Bank (under five years). According to the programme's website, orphans and
+vulnerable children made up 45% of beneficiaries in 2022, elderly persons 27%, persons with severe
+disabilities 17%, and pregnant women and lactating mothers 11%
+[@mogcsp-leap-background-2026].
+
+The 2025 Act does not list these categories. It provides that a beneficiary must meet the
+criteria of the intervention or programme concerned, and its First Schedule gives "examples of
+affected persons", among them persons with severe disabilities, orphans and elderly persons at
+risk [@gh-act-1148-2025, s. 3 and First Schedule]. These examples are not the eligibility
+criteria of LEAP. What the Act does fix is the source of beneficiaries: "A social protection
+intervention or a social protection programme shall identify beneficiaries from the database of
+the National Household Registry" [@gh-act-1148-2025, s. 12]. The registry is a unit of the
+Ministry's Research, Statistics and Information Management Directorate, updated every five years
+"in consonance with the Ghana Living Standards Survey data" [@gh-act-1148-2025, ss. 10–11].
+
+The registry ranks households by a [proxy means test](#g-proxy-means-test): a score that predicts
+a household's consumption from characteristics observed in a survey, "developed based on the
+Ghana Living Standards Survey (GLSS 7, 2016/17)". It held 2.9 million households in 16 regions
+and 255 districts [@mogcsp-gnhr-about-2026]. The 2027 Budget reports that the registry "was
+extended to all 16 regions, with 2.9 million households registered and 11.2 million individuals
+profiled", and that data were collected on 294,238 households for LEAP
+[@gh-budget-2027, para. 1419]. The programme's website describes selection in six steps:
+
+1. poverty mapping of districts and communities;
+2. community identification of potential households, with community focal persons;
+3. a proxy means test questionnaire administered on tablets;
+4. processing of the data by the registry;
+5. application of a cut-off score;
+6. enrolment of the selected households, with biometric registration
+   [@mogcsp-leap-eligibility-2026].
+
+The World Bank judges this targeting "technically sound and effective at reaching the poor". It
+finds that about 74% of beneficiaries were poor or extremely poor according to the 2016/17 living
+standards survey, and that LEAP reached 1.5% of Ghanaians according to that survey against 4.1%
+according to administrative data [@wb-ghana-public-finance-review-vol2-2024, pp. 188–189 and
+196–197].
+
+### The bi-monthly grant {#sec-leap-grant}
+
+The grant is paid per household, every two months, by biometric payment through the e-zwich
+system of the Ghana Interbank Payment and Settlement Systems ([e-zwich](#g-e-zwich))
+[@mogcsp-leap-eligibility-2026]. In 2024 the programme paid six cycles in the year
+[@gh-budget-2025, para. 696].
+
+::: {.callout-note title="The LEAP grant per household and cycle"}
+Let $c$ be a payment cycle of two months and $t$ the period in which the cycle falls.
+
+- Until 2026, the grant depends on $k_h$, the number of eligible members of household $h$, in four
+  levels (one, two, three, four or more): $G_c(h) = g_t(k_h)$.
+- In 2026, the grant depends on $s_h$, the size of the household (one or two, three or four, five
+  or more members), and on $v_h$, equal to 1 if the household includes a vulnerable member and 0
+  otherwise: $G_c(h) = g_t(s_h, v_h)$.
+- Over a year of six cycles, a household with an unchanged composition receives $6 \times g_t$.
+
+Dated values: $g(1) = 320$ from the 96th cycle, paid from 30 June 2025
+[@mogcsp-leap-96th-cycle-2025]; in 2026, $g(1\text{–}2, 1) = 392$ and $g(5+, 1) = 630$
+[@mogcsp-leap-eligibility-2026], within the range of GH¢380 to GH¢630 stated by the 2027 Budget
+[@gh-budget-2027, para. 1421]. Several of these values have changed since 2008
+(@sec-leap-grant-history).
+:::
+
+None of these values is written into a legal text. The 2025 Act requires the Ministry to "provide
+regular cash transfers" through cash transfer programmes, "in consultation with the Ministry
+responsible for Finance", without stating an amount or a frequency [@gh-act-1148-2025, s. 19]. It
+asks the Ministry of Finance to "review cash transfer sizes annually to reflect changing economic
+circumstances and revise as appropriate" [@gh-act-1148-2025, s. 32(1)], and the Minister to
+"develop guidelines to index the Livelihood Empowerment Against Poverty grant payment to
+inflation" [@gh-act-1148-2025, s. 65]. These guidelines are not identified here
+(@sec-leap-spending).
+
+A household may receive more than the scale in a given cycle when arrears are paid with it: in
+the 97th cycle, in August 2025, a household with one eligible member received GH¢320 and GH¢64 of
+arrears [@mogcsp-leap-97th-cycle-2025].
+
+### Revisions of the grant, 2008–2026 {#sec-leap-grant-history}
+
+The grant has been revised in two very different periods. From 2008 to 2015 it was raised twice,
+in 2012 and in September 2015, and then remained at GH¢64 to GH¢106 per cycle until 2022. From
+2023 it was doubled, doubled again and raised by a quarter in less than three years.
+
+| Period of payment | One eligible member<br>(GH¢ per cycle) | Two<br>(GH¢ per cycle) | Three<br>(GH¢ per cycle) | Four or more<br>(GH¢ per cycle) | Announced by |
+|---|---|---|---|---|---|
+| 2008–2011 | 16 | 20 | 24 | 30 | programme's website |
+| 2012–August 2015 | 48 | 60 | 72 | 90 | programme's website |
+| September 2015–2022 | 64 | 76 | 88 | 106 | programme's website; Ministry of Finance (2024) |
+| 2023 (month disputed) | 128 | 152 | 176 | 212 | Ministry of Finance, 2025 Budget |
+| from June 2024 | 256 | 304 | 352 | 424 | Ministry of Gender, Children and Social Protection, 2 July 2024 |
+| from 30 June 2025 (96th cycle) | 320 | 380 | 440 | 530 | Ministry of Gender, Children and Social Protection, 1 July 2025 |
+
+: LEAP grant per household and two-month cycle by number of eligible members, 2008–2025, current GH¢ {#tbl-leap-grant}
+
+Source: [@mogcsp-leap-eligibility-2026]; [@mogcsp-leap-background-2026];
+[@gh-mof-mid-year-review-2024, para. 132]; [@gh-budget-2025, para. 695];
+[@mogcsp-leap-doubling-2024]; [@mogcsp-leap-96th-cycle-2025]. Amounts in current cedis. The
+historical table of the programme's Eligibility page shows the 2015 amounts until
+September 2026 and is not used for 2023 to 2025. The 2026 schedule, built on different levels,
+is in @tbl-leap-2026.
+<!-- TODO (rédacteur, données) : figure en escalier fig-leap-grant (1 et 4+ membres, GH¢ courants et constants ; IPC de la GSS absent de data/ ; série data/leap-grant.csv à créer depuis la note §3.2), réformes 2012, sept. 2015, 2023, juin 2024, 30 juin 2025, Act 1148 et barème 2026 marquées. -->
+
+**Fact.** For a household with one eligible member, the grant per cycle went from GH¢16 in 2008
+to GH¢64 from September 2015, then stayed unchanged until 2022, and reached GH¢320 from
+30 June 2025, five times its 2022 level (@tbl-leap-grant). The amounts are in current cedis; the
+World Bank estimated in 2023 that the real value of the grant had "fallen by 63 percent since its
+last upward revision in 2015" [@wb-pad-5373-gpsnp2-af-2023].
+
+The 2023 doubling was announced in the 2023 Budget, presented in November 2022, as a decision to
+"double" the grant, the average per household rising "from GH¢45.00 per household to GH¢90.00"
+[@gh-budget-2023, para. 371]. The month from which it applied is not established: the 2024
+Budget describes it as "effective January 2023" [@gh-budget-2024, para. 292], while the Ministry
+of Gender, Children and Social Protection refers to "a 100% increase in June 2023"
+[@mogcsp-leap-doubling-2024]. The 2025 Budget, for its part, attaches to "the 2023 grant amount"
+the rise from GH¢128 to GH¢256 [@gh-budget-2025, para. 695], which the Ministry announced at a
+press conference on 28 June 2024 and applied from June 2024 [@mogcsp-leap-doubling-2024]. The
+2024 Mid-Year Review sums up the two doublings as a rise of the grant "from GH¢64.00 in 2022" to
+GH¢256 [@gh-mof-mid-year-review-2024, para. 132].
+
+The 2024 Budget links these revisions to an [indexation](#g-leap-indexation) mechanism "approved
+by Cabinet at end September 2023", a structural benchmark of the programme agreed with the
+International Monetary Fund, "to be implemented in the 2024 Budget" [@gh-budget-2024, para. 292;
+@imf-cr-26-212, paras. 22–25];
+it sets the aim of bringing the grant to 20% of the consumption of the extremely poor
+[@gh-budget-2024, para. 294]. The Ministry presented the increase of 25% applied from the 96th
+cycle, paid from 30 June 2025, as an indexation [@mogcsp-leap-96th-cycle-2025]. For 2026, the
+Government's letter of intent to the IMF announces "an inflation-indexed increase of the LEAP
+benefit of 8 percent" [@imf-cr-26-212, Letter of Intent, para. 22, p. 93]. The text of the 2023
+mechanism is not identified here.
+<!-- RECHERCHE LEAP-RI-4 : texte du mécanisme d'indexation (Cabinet, sept. 2023), directives de la s. 65, Operations Manual 2021 et PMT Manual 2020 (voir docs/notes/note-documentaire-leap.md, « Recherches infructueuses et lacunes ») -->
+
+::: {.chronologie-repliable titre="LEAP grant payments announced by the Ministry with arrears or grouped cycles, March–August 2025"}
+| Cycle | One eligible member<br>(GH¢) | Two<br>(GH¢) | Three<br>(GH¢) | Four or more<br>(GH¢) | Announcement |
+|---|---|---|---|---|---|
+| 94th and 95th, paid together (March 2025) | 512 | 608 | 704 | 848 | 21 March 2025 |
+| 97th (August 2025), grant plus arrears | 320 + 64 | 380 + 76 | 440 + 88 | 530 + 106 | 5 August 2025 |
+
+: LEAP payments for grouped cycles and with arrears, 2025, current GH¢ {#tbl-leap-grant-arrears}
+
+Source: [@mogcsp-leap-94th-95th-cycle-2025]; [@mogcsp-leap-97th-cycle-2025]. The grouped payment
+of March 2025 equals two cycles at the amounts applied from June 2024; the arrears of August 2025
+equal the 2022 amounts.
+:::
+
+## 2025: the Social Protection Act {#sec-leap-2025}
+
+The Social Protection Act, 2025 (Act 1148), assented to on 14 August 2025 and notified in the
+Gazette the same day [@gh-act-1148-2025], is the founding law of the programme. Its long title
+states its purpose: "to promote access to social protection, provide social protection services
+to specified persons, establish and specify institutional arrangements to secure social protection
+and provide for related matters" [@gh-act-1148-2025]. It applies to persons who are "chronically
+poor", "economically at-risk" or "socially vulnerable", and to those affected by a national or
+local emergency [@gh-act-1148-2025, s. 1].
+
+The Act came after a decade of preparation. The 2015 Policy had called for a law that would
+"give legal identity to […] LEAP" [@mogcsp-national-social-protection-policy-2015, executive
+summary]; the Bill was before Parliament from 2023 [@gh-budget-2024, paras. 839–840]; the World
+Bank had recommended legislating for social assistance spending
+[@wb-ghana-public-finance-review-vol2-2024, pp. 201–202]; and the indexation of the grant had
+become a benchmark of the programme agreed with the IMF [@gh-budget-2024, para. 292].
+
+The Act gives the programme its statutory structure. It establishes "the Livelihood Empowerment
+Against Poverty Management Unit under the Social Protection Directorate of the Ministry"
+([LEAP Management Unit](#g-leap-management-unit)) [@gh-act-1148-2025, s. 14], in charge of
+targeting, enrolment and payment, complaints, plans and budgets, and monitoring
+[@gh-act-1148-2025, s. 15]. The unit "shall re-assess the eligibility status of beneficiaries of
+each cash transfer programme based on the programme design" ([re-assessment](#g-re-assessment))
+[@gh-act-1148-2025, s. 16]. The Act creates a
+[Social Protection Fund](#g-social-protection-fund), whose resources serve first "the
+implementation of the Livelihood Empowerment Against Poverty Programme"
+[@gh-act-1148-2025, ss. 33 and 34(2)(a)], and lists LEAP first among the flagship programmes of its
+Second Schedule, with the Ghana School Feeding Programme, Productive Inclusion, Labour Intensive
+Public Works, the National Health Insurance Exemption and the Basic Education Capitation Grants
+[@gh-act-1148-2025, Second Schedule]. The other programmes are outside the scope of this chapter.
+
+| Element | Before 14 August 2025 | Social Protection Act, 2025 (Act 1148) |
+|---|---|---|
+| Legal basis | none: an administrative programme of the Ministry | named by the Act (s. 14; Second Schedule) |
+| Management | Ministry of Gender, Children and Social Protection | LEAP Management Unit under the Social Protection Directorate (ss. 14–15) |
+| Source of beneficiaries | not set by law | National Household Registry (s. 12) |
+| Review of eligibility | not set by law | re-assessment by the Management Unit (s. 16) |
+| Grant amount | announced by the Ministry and the budget | announced; annual review by the Ministry of Finance (s. 32(1)) |
+| Indexation | mechanism approved by Cabinet in September 2023 | guidelines to be developed by the Minister with the Minister for Finance (s. 65) |
+| Financing | budget allocations and World Bank credits | specific allocation and Social Protection Fund (ss. 32–34) |
+| Abuse, suspension, termination, refund | not set by law | ss. 20–23 |
+| Regulations | none | legislative instrument within 12 months, including on the operation of LEAP (s. 66(e)) |
+
+: LEAP before and after the Social Protection Act, 2025 {#tbl-leap-2025}
+
+Source: [@gh-act-1148-2025, ss. 12, 14–16, 19–23, 32–34, 65–66, Second Schedule];
+[@gh-budget-2024, para. 292]; [@wb-ghana-public-finance-review-vol2-2024, pp. 188–189].
+
+The Act does not set the grant, its frequency, the categories of eligible households or the
+poverty cut-off. It requires the Ministry to "provide regular cash transfers"
+[@gh-act-1148-2025, s. 19] and leaves the rest to guidelines (s. 65) and to regulations "for the
+operation of the Livelihood Empowerment Against Poverty Programme" and specifying "the
+vulnerabilities, modalities and type of assistance" [@gh-act-1148-2025, s. 66(e) and (i)]. The
+grant amounts in force on the day of assent, those of the 96th cycle, were therefore left
+unchanged by the law.
+
+**Between August 2025 and October 2026**, the Ministry held consultations on the legislative
+instrument of the Act from September 2025 [@mogcsp-sp-act-li-consultations-2025]. The Social
+Protection Regulations, 2026 (L.I. 2521) were launched in October 2026, together with the Act, by
+the Vice-President [@isd-sp-legal-reforms-2026; @gh-budget-2027, para. 1417]. The text of these
+Regulations, their date and their commencement are not identified here; the rules they lay down
+on eligibility, amounts or indexation are therefore not described in this chapter
+(@sec-leap-2026).
+
+::: {.chronologie-repliable titre="Social Protection Act, 2025 (Act 1148): the sections on cash transfers and LEAP"}
+| Section | Subject | Words of the Act |
+|---|---|---|
+| s. 1 | scope | persons "chronically poor", "economically at-risk", "socially vulnerable", or affected by an emergency |
+| s. 3; First Schedule | eligibility | a beneficiary meets the criteria of the programme; the Schedule gives examples of affected persons |
+| ss. 10–12 | National Household Registry | programmes "shall identify beneficiaries from the database of the National Household Registry"; update every five years |
+| ss. 14–15 | LEAP Management Unit | established "under the Social Protection Directorate of the Ministry"; targeting, enrolment, payment, complaints |
+| s. 16 | re-assessment | "re-assess the eligibility status of beneficiaries of each cash transfer programme" |
+| s. 19 | cash transfers | "provide regular cash transfers to the persons specified in section 1" |
+| ss. 20–23 | abuse, termination, suspension, refund | suspension after six months without withdrawal; refund of sums unduly received |
+| s. 32(1) | Ministry of Finance | "review cash transfer sizes annually to reflect changing economic circumstances" |
+| ss. 33–34 | Social Protection Fund | resources applied first to "the implementation of the Livelihood Empowerment Against Poverty Programme" |
+| s. 65 | indexation | "develop guidelines to index the Livelihood Empowerment Against Poverty grant payment to inflation" |
+| s. 66(e), (i) | regulations | "for the operation of the Livelihood Empowerment Against Poverty Programme"; "the vulnerabilities, modalities and type of assistance" |
+| s. 67 | definitions | "social cash grant"; "extreme poverty" |
+| Second Schedule | flagship programmes | LEAP, school feeding, productive inclusion, public works, health insurance exemption, capitation grants |
+
+: Sections of the Social Protection Act, 2025 on cash transfers (assent and Gazette notification 14 August 2025) {#tbl-leap-act}
+
+Source: [@gh-act-1148-2025, ss. 1, 3, 10–16, 19–23, 32–34, 65–67, First and Second Schedules].
+:::
+
+## The programme in 2026 {#sec-leap-2026}
+
+In 2026 the grant scale changed form. Instead of four levels by number of eligible members, it has
+six levels, by size of household and by the presence or absence of a vulnerable member. According
+to the 2027 Budget, "the revised LEAP grant rates took effect in May 2026, ranging from GH¢380.00
+to GH¢630.00 per bi-monthly cycle depending on household size and vulnerability"
+[@gh-budget-2027, para. 1421]. The programme's website gives 14 September 2026 as the date from
+which the new amounts were paid, for the first two cycles of the year paid together
+[@mogcsp-leap-eligibility-2026; @mogcsp-leap-home-2026]. The date of effect is therefore May 2026
+according to the 2027 Budget and 14 September 2026 according to the programme's website.
+
+| Household size | With a vulnerable member<br>(GH¢ per cycle) | Without a vulnerable member<br>(GH¢ per cycle) |
+|---|---|---|
+| 1–2 members | 392 | 380 |
+| 3–4 members | 474 (home page, Payment Structure) / 490 (Eligibility page; home page, Current Grant Amounts) | 452 (home page, Payment Structure) / 475 (Eligibility page; home page, Current Grant Amounts) |
+| 5 members or more | 630 | 594 (home page, Payment Structure) / 608 (Eligibility page; home page, Current Grant Amounts) |
+
+: LEAP grant per household and two-month cycle, 2026 schedule, current GH¢ {#tbl-leap-2026}
+
+Source: [@mogcsp-leap-home-2026]; [@mogcsp-leap-eligibility-2026]; range of GH¢380 to GH¢630:
+[@gh-budget-2027, para. 1421]. Where two amounts are shown, the pages of the programme's website
+give different values; neither is retained here.
+
+A household "without vulnerability" in this schedule is one without a member of the categories
+described in @sec-leap-targeting. Whether this level opens the programme to extremely poor
+households with no such member, as the World Bank anticipated in 2023
+[@wb-pad-5373-gpsnp2-af-2023, para. 34], is not established; no legal text identified here
+removes the categorical criteria. The average grant per cycle reported by the 2027 Budget rose by
+70%, "from GH¢334.00 in 2024 to GH¢569.14 in 2026" [@gh-budget-2027, para. 1420].
+
+Coverage was extended at the same time. In August 2025 the programme paid 350,580 households and
+1,555,677 persons [@mogcsp-leap-97th-cycle-2025], and the same number of households in the 99th
+cycle in December 2025 [@mogcsp-leap-99th-cycle-2025]. The 2025 Budget raised the target to
+400,000 households "from July 2025" [@gh-budget-2025, para. 386], and the Ministry reported in
+July 2025 that Cabinet had approved this extension [@mogcsp-leap-96th-cycle-2025]. According to
+the IMF, the ceiling of 400,000 households "was implemented in June 2026", after a re-assessment
+of the 350,000 households enrolled, and a further rise to 470,000 by the end of June 2027 is
+proposed [@imf-cr-26-212, paras. 22–25]. The 2027 Budget also gives a ceiling of 400,000
+[@gh-budget-2027, para. 1420], while the programme's website gives 450,000 households
+[@mogcsp-leap-home-2026]. The Government and the IMF each report on the re-assessment. The 2027 Budget states
+that 510,000 extremely poor households were reassessed [@gh-budget-2027, para. 1419] and that
+226,000 households "have graduated out of extreme poverty" [@gh-budget-2027, para. 1421], a
+statement of the Government that no evaluation cited here measures. The IMF reports that "over
+80 percent of enrolled households no longer met eligibility criteria, creating room for more than
+343,000 newly eligible households" [@imf-cr-26-212, para. 23, n. 6].
+
+On 31 December 2026, therefore, the programme rests on the Social Protection Act, 2025, its
+amounts on the 2026 schedule announced by the Ministry and the budget, and its beneficiaries on
+the National Household Registry. No text after the launch of L.I. 2521 in October 2026 is
+identified here.
+
+::: {.callout-note title="Discrepancies in official sources"}
+- **Date of the first doubling.** January 2023 according to the 2024 Budget
+  [@gh-budget-2024, para. 292]; June 2023 according to the Ministry [@mogcsp-leap-doubling-2024].
+  Not resolved.
+- **Allocation for 2024.** GH¢720 million in the 2024 Budget [@gh-budget-2024, Appendix 2C];
+  GH¢728.8 million in the 2025 Budget [@gh-budget-2025, para. 386]. Not resolved.
+- **Date of effect of the 2026 schedule.** May 2026 according to the 2027 Budget
+  [@gh-budget-2027, para. 1421]; 14 September 2026 according to the programme's website
+  [@mogcsp-leap-eligibility-2026]. Not resolved.
+- **Coverage ceiling in 2026.** 400,000 households according to the 2027 Budget
+  [@gh-budget-2027, para. 1420] and the IMF [@imf-cr-26-212, para. 22]; 450,000 according to the
+  programme's website [@mogcsp-leap-home-2026]. Not resolved.
+- **Amounts of three levels of the 2026 schedule.** 474 or 490, 452 or 475, and 594 or 608 GH¢,
+  depending on the page of the programme's website (@tbl-leap-2026). Not resolved.
+:::
+
+## Conditions, suspension and recovery {#sec-leap-conditions}
+
+A beneficiary household is expected to meet [co-responsibilities](#g-co-responsibility) announced
+by the programme; since 2025 the Act also sets rules on abuse, termination and suspension, set out
+in the second paragraph below. According to the programme's website, a beneficiary household undertakes to enrol and keep its
+children in school, to register its members with the National Health Insurance Scheme, to
+register births and have children vaccinated, and not to engage children in trafficking
+[@mogcsp-leap-eligibility-2026]. No text identified here attaches a sanction to a failure to meet
+these co-responsibilities.
+
+The 2025 Act defines abuse of a cash transfer, which includes a false declaration and a withdrawal
+made in the name of a deceased beneficiary. It ends the transfer in cases of fraud, error,
+ineligibility or death, suspends it when it has not been withdrawn for six months, and requires the
+refund of sums unduly received [@gh-act-1148-2025, ss. 20–23]. Before the Act, no statutory rule
+governed these cases.
+
+## Financing by the World Bank and its ratification {#sec-leap-financing}
+
+The World Bank has been a main financier of the programme. Its 2023 project paper states that
+the Bank "financed around 70 percent of the LEAP budget between 2016 and 2020" and that, with the
+additional financing of 2023, which assigns US$40 million to LEAP, "World Bank financing to LEAP
+represents 50 percent of the LEAP budget" [@wb-pad-5373-gpsnp2-af-2023, para. 48]. Its public
+finance review gives the same share of external financing for 2023
+[@wb-ghana-public-finance-review-vol2-2024, p. 193]. The Bank justified the 2023 financing by the
+delays in payment of 2022 and the erosion of the real value of the grant
+[@wb-pad-5373-gpsnp2-af-2023].
+
+These credits finance the programme; they do not set its rules. A financing agreement ratified or
+approved by Parliament proves the step of ratification and the availability of money, not the
+amount of the grant, the eligibility criteria or the frequency of payment, which remained matters
+of announcement (@sec-leap-grant).
+
+| Project | Amount | World Bank approval | Signature | Effectiveness | Parliament |
+|---|---|---|---|---|---|
+| Ghana Social Opportunities Project (P115247), 2010 | US$138.6 million (IDA) | — | — | — | ratification not established |
+| Ghana Productive Safety Net Project (P164603) | — | [31 October 2018]{.insecable} | [31 December 2018]{.insecable} | [28 June 2019]{.insecable} | ratified on [19 December 2018]{.insecable}, according to the World Bank |
+| Ghana Productive Safety Net Project 2 (P175588), credit IDA 68590-GH | US$100 million | [30 March 2021]{.insecable} | [9 August 2021]{.insecable} | [21 January 2022]{.insecable} | ratification not established |
+| Additional financing (P186059), credit IDA 7337-GH | US$150 million | — | December 2023 | [21 December 2023]{.insecable} | approval not established |
+
+: World Bank projects supporting LEAP: approval, signature, effectiveness and ratification, 2010–2023 {#tbl-leap-wb}
+
+Source: [@wb-pad-gpsnp-2018, Box 1]; [@wb-isr-gpsnp-p164603-seq01];
+[@wb-isr-gpsnp-p164603-seq03]; [@gpsnp2-financial-statements-2023, p. 1];
+[@wb-pad-5373-gpsnp2-af-2023, para. 10]. The World Bank also reports that Cabinet approved the
+2018 project on 29 November 2018 [@wb-isr-gpsnp-p164603-seq01].
+<!-- TODO (bibliographe) : clé pour les états financiers du GPSNP (P164603) (montant 80,5 M US$ : 60 IDA + 20,5 FCDO, accords 6337-GH et TF B0469 ; URL en note §2) avant de remplir la cellule « Amount » de P164603. -->
+<!-- RECHERCHE LEAP-RI-2 : ratifications parlementaires (Votes and Proceedings, Hansard, rapports du comité des Finances) de 2010, 2018, 2021 et 2023 (voir docs/notes/note-documentaire-leap.md, « Recherches infructueuses et lacunes ») -->
+
+## Spending and beneficiaries over time {#sec-leap-spending}
+
+Three families of figures describe the size of the programme, and they are not mixed below: the
+allocations voted in the budget, the counts of households paid published by the Government, and
+the estimates of external reports.
+
+### Budget allocations, 2022–2027 (Ministry of Finance budget statements) {#sec-leap-allocation}
+
+The allocation is the amount set aside for LEAP in the budget of the Ministry of Gender, Children
+and Social Protection. It has been multiplied by more than five between 2022 and 2026.
+
+| Year | Allocation<br>(GH¢ million) | Source |
+|---|---|---|
+| 2022 | 197.5 | 2023 Budget |
+| 2023 | 395.1 | 2024 Budget, Appendix 2C (revised 2023) |
+| 2024 | 720.0 / 728.8 | 2024 Budget / 2025 Budget, para. 386 |
+| 2025 | 953.5 | 2025 Budget, para. 386 |
+| 2026 | 1,100 | 2026 Budget, para. 1163 |
+| 2027 | 1,100 | 2027 Budget, para. 1566 |
+
+: LEAP budget allocations, 2022–2027, GH¢ million, current {#tbl-leap-allocation}
+
+Source: [@gh-budget-2023]; [@gh-budget-2024, Appendix 2C]; [@gh-budget-2025, para. 386];
+[@gh-budget-2026, para. 1163]; [@gh-budget-2027, para. 1566]. Allocations voted, not spending
+executed. For 2024 the two budget statements give two figures.
+<!-- TODO (rédacteur, données) : part de l'allocation dans la dépense totale de l'État (périmètre à dire) et dans le PIB, par segment de base ; dépense totale de l'État absente de data/revenue-yield.csv, PIB 2026-2027 absent de data/. -->
+
+**Fact.** The allocation went from GH¢197.5 million in 2022 to GH¢395 million in 2023, the 2023
+Budget announcing the intention to "increase the current budget on LEAP from GHs197.5 million in
+2022 to GHs395 million" [@gh-budget-2023], then to GH¢953.5 million in 2025, an increase of 30.8%
+on 2024 [@gh-budget-2025, para. 386], and to GH¢1.1 billion in 2026, which the 2026 Budget calls
+the "highest allocation since the programme's inception" [@gh-budget-2026, para. 1163]
+(@tbl-leap-allocation). Its weight in State expenditure and in GDP is not yet computed.
+
+Executed spending is known only in part. For 2023, the 2024 Budget reports GH¢221.7 million paid
+from January to August (provisional) [@gh-budget-2024, Appendix 2C] and GH¢298,580,972.35 paid to
+350,551 households over five cycles [@gh-budget-2024, para. 840]. The 2024 Mid-Year Review gives
+spending of GH¢423 million "today", against GH¢49 million in 2016
+[@gh-mof-mid-year-review-2024, para. 132]. The annual spending of the programme is not established.
+<!-- RECHERCHE LEAP-RI-5 : dépense annuelle exécutée du LEAP (rapport annuel du MoGCSP, états d'exécution du CAGD) (voir docs/notes/note-documentaire-leap.md, « Recherches infructueuses et lacunes ») -->
+
+The budget statements also carry a line "Transfers for Social Protection (LEAP, GSFP, CG,
+Others)": an aggregate of funds set aside for several programmes, which is not the allocation to
+LEAP and is not used here.
+
+::: {.chronologie-repliable titre="Other official amounts for LEAP, 2008–2025: public spending, financing and payments per cycle"}
+These amounts measure different things and do not form a series with the allocations above.
+
+- **2008.** Public spending on the programme: GH¢2 million [@wb-pad-gpsnp-2018, para. 9].
+- **2016.** Spending: GH¢49 million [@gh-mof-mid-year-review-2024, para. 132].
+- **2017–2018.** Public financing: GH¢168 million (US$37.3 million) [@wb-pad-gpsnp-2018, para. 9].
+- **June 2024.** One cycle: GH¢103,251,072.01 paid to 324,073 households
+  [@mogcsp-leap-doubling-2024].
+- **March 2025.** 94th and 95th cycles together: GH¢265.22 million
+  [@mogcsp-leap-94th-95th-cycle-2025].
+- **July 2025.** 96th cycle: GH¢139,257,363.97 [@mogcsp-leap-96th-cycle-2025].
+- **August 2025.** 97th cycle: GH¢150,162,434 [@mogcsp-leap-97th-cycle-2025].
+- **December 2025.** 99th cycle: GH¢139,329,463.37 [@mogcsp-leap-99th-cycle-2025].
+:::
+
+### Households paid, 2015–2025 (Ministry of Finance and Ministry of Gender, Children and Social Protection) {#sec-leap-households}
+
+The counts below are those published by the two ministries, as households enrolled or paid in a
+given cycle or year.
+
+| Date | Households | Source |
+|---|---|---|
+| 2015 | 143,552 | 2023 Budget, para. 370 |
+| 2016 | 212,917 | 2024 Mid-Year Review, para. 132 |
+| September 2022 | 344,389 | 2023 Budget, para. 370 |
+| 2023 (five cycles) | 350,551 | 2024 Budget, para. 840 |
+| June 2024 | 324,073 | Ministry, 2 July 2024; 2024 Mid-Year Review |
+| 2024 (six cycles) | 350,000 | 2025 Budget, para. 696 |
+| August 2025 (97th cycle) | 350,580 | Ministry, 5 August 2025 |
+
+: LEAP beneficiary households according to the Ministry of Finance and the Ministry of Gender, Children and Social Protection, 2015–2025 {#tbl-leap-households}
+
+Source: [@gh-budget-2023, para. 370]; [@gh-mof-mid-year-review-2024, para. 132];
+[@gh-budget-2024, para. 840]; [@mogcsp-leap-doubling-2024]; [@gh-budget-2025, para. 696];
+[@mogcsp-leap-97th-cycle-2025]. Households enrolled or paid, as reported; the coverage ceilings
+of 2025 and 2026 are in @sec-leap-2026.
+
+**Fact.** The number of households paid more than doubled between 2015 and 2022, from 143,552 to
+344,389, and has stayed close to 350,000 since (@tbl-leap-households). The count of persons is
+less settled: 1,827,035 persons in September 2022 according to the 2023 Budget
+[@gh-budget-2023, para. 370], 1,533,747 persons in 346,019 households in 2022 according to the
+World Bank [@wb-pad-5373-gpsnp2-af-2023, para. 11], and 1,555,677 persons in August 2025 according
+to the Ministry [@mogcsp-leap-97th-cycle-2025]. The two counts for 2022 differ by 19%.
+<!-- TODO (rédacteur, données) : part des ménages du pays (nombre de ménages, GSS, recensement 2021, absent de data/). -->
+
+### What external reports measure, 2008–2026 (World Bank and IMF) {#sec-leap-external}
+
+The World Bank's public finance review of December 2024 gives a longer series of beneficiary
+households, read from a chart rounded to the thousand: about 2,000 in 2008, 17,000 in 2009,
+69,000 in 2011, 77,000 in 2014, 140,000 in 2015, 197,000 in 2017, 324,000 in 2018 and 344,000 in
+2021; the chart cites as its sources a 2023 study and the budget statements
+[@wb-ghana-public-finance-review-vol2-2024, fig. 6.29a, p. 192]. Its 2015 value differs slightly
+from the 143,552 of the 2023 Budget. The same review puts spending on benefits at GH¢93 million
+(US$20.5 million) in 2017 and GH¢162 million (US$35.7 million) in 2022
+[@wb-ghana-public-finance-review-vol2-2024, pp. 192–193], and estimates that at the end of 2023
+the programme's 350,000 households, in 260 of 261 districts, made up 6.6% of the population, on
+the assumption of 6.3 persons per household [@wb-ghana-public-finance-review-vol2-2024, p. 189].
+These figures measure payments, not allocations, and are not joined to @tbl-leap-allocation.
+
+The IMF's 2026 report records the indexed increase of 8% planned for 2026, the ceiling of 400,000
+households from June 2026 and the results of the re-assessment [@imf-cr-26-212, paras. 22–25].
+
+::: {.callout-note title="What is not yet established"}
+- The annual spending actually executed on LEAP: only allocations and payments for some cycles are
+  published in the sources cited here.
+- The text of the Social Protection Regulations, 2026 (L.I. 2521), its date and its commencement,
+  and the rules it lays down on eligibility, amounts and indexation.
+- The date of commencement of the Social Protection Act, 2025.
+- The text of the indexation mechanism approved by Cabinet in September 2023 and the guidelines
+  required by section 65 of the Act.
+- The month of the first doubling of the grant in 2023 (January or June).
+- The date of effect of the 2026 schedule (May or 14 September 2026) and the amounts of three of
+  its six levels.
+- The coverage ceiling in 2026 (400,000 or 450,000 households).
+- The allocation for 2024 (GH¢720 million or GH¢728.8 million).
+- The ratification by Parliament of the financing agreements of 2010 and 2021, and the approval of
+  the additional financing of 2023.
+- Whether the 2026 level "without vulnerability" opens the programme to extremely poor households
+  with no member of the four categories.
+- The weight of the programme in State expenditure, in GDP and in the number of households of the
+  country, and the grant in constant cedis.
+:::
+<!-- RECHERCHE LEAP-RI-3 : procès-verbal du vote du Social Protection Bill (31 juil. 2025) et exposé des motifs (voir docs/notes/note-documentaire-leap.md, « Recherches infructueuses et lacunes ») -->

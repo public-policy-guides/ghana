@@ -1,0 +1,193 @@
+# Dispositif « LEAP » (Livelihood Empowerment Against Poverty) : transfert monétaire non contributif aux ménages
+# extrêmement pauvres. Établi le 2026-12-31 à partir de docs/notes/note-documentaire-leap.md et docs/notes/plan-leap.md ;
+# copies au corpus des sources (${POLICY_GUIDES_SOURCES}/ghana/corpus/leap/) ; chapitre site/en/social-benefits/_leap.qmd.
+# RÈGLES :
+# - Programme sans loi propre jusqu'à l'Act 1148 (2025) ; Q419 c : la ratification publiée d'un accord de financement
+#   prouve une étape « ratification » séparée, jamais les règles de transfert. L'Act 1148 crée le cadre (unité de
+#   gestion, registre, fonds, mandat d'indexation) mais ne fixe ni montant ni critère.
+# - Montants : bimestriels, par ménage, selon le nombre de membres éligibles ; fixés par le ministère (MoGCSP), sans
+#   texte juridique publié ; chaque montant est daté par l'annonce officielle qui le publie (communiqué du ministère,
+#   exposé budgétaire du ministère des Finances). Écarts entre sources officielles portés dans `nature`, non tranchés.
+# - Statut : verifie (document officiel lu, copie conservée) | annonce (page officielle non conservée, ou montants
+#   en conflit) | a_reconstituer (texte non lu).
+# - Les montants 2008-2015 ne sont connus que par le site du programme (tableau historique non daté) : before_series.
+
+id: leap
+titre: LEAP cash transfer
+etapes:
+  - id: montants-2008
+    periode: "mars 2008 — 2011"
+    date_effet: "2008-03 (premier paiement, selon le site du programme)"
+    before_series: true
+    nature: >
+      First LEAP payment in March 2008 (1,654 households in 21 districts, programme website).
+      Bi-monthly grant by number of eligible members: 1 member GH¢16, 2 members GH¢20, 3 members
+      GH¢24, 4 or more GH¢30 (historical table of the programme website). No legal text.
+    portee: rupture
+    statut: annonce
+    textes:
+      - titre: "LEAP, Background (programme website, Ministry of Gender, Children and Social Protection)"
+        url: "https://leap.mogcsp.gov.gh/background.php"
+      - titre: "LEAP, Eligibility (programme website)"
+        url: "https://leap.mogcsp.gov.gh/eligibility.php"
+
+  - id: montants-2012
+    periode: "2012 — août 2015"
+    date_effet: "2012 (mois non établi)"
+    before_series: true
+    nature: >
+      Grant raised to GH¢48 / 60 / 72 / 90 by number of eligible members (programme website,
+      « 2012 Payment Rates Increased »).
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: "LEAP, Eligibility (programme website)"
+        url: "https://leap.mogcsp.gov.gh/eligibility.php"
+
+  - id: montants-2015
+    periode: "septembre 2015 — 2022"
+    date_effet: "2015-09-01"   # mois seul connu (site du programme)
+    before_series: true
+    nature: >
+      Grant raised to GH¢64 / 76 / 88 / 106 by number of eligible members (programme website);
+      the 1-member amount « GH¢64.00 in 2022 » is confirmed by the 2024 mid-year budget review (§132).
+    portee: ajustement
+    statut: annonce
+    textes:
+      - titre: "LEAP, Eligibility (programme website)"
+        url: "https://leap.mogcsp.gov.gh/eligibility.php"
+
+  - id: nspp-2015
+    periode: "décembre 2015 — en vigueur"
+    date_effet: "2015-12-01"   # mois seul connu (« December, 2015 » sur la copie du ministère) ; jour conventionnel
+    nature: >
+      National Social Protection Policy (Ministry of Gender, Children and Social Protection,
+      December 2015): places LEAP, started in 2008 under the 2007 National Social Protection
+      Strategy, in a policy framework; calls for a dedicated social protection law; LEAP covered
+      « almost 100,000 poor households at the end of 2015 » (p. 12). A policy, not a legal text:
+      no amount, no eligibility rule.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: "National Social Protection Policy (Ministry of Gender, Children and Social Protection, December 2015)"
+        url: "https://www.mogcsp.gov.gh/?mdocs-file=8642"
+
+  - id: gpsnp-ratification-2018
+    periode: "19 décembre 2018 (ratification) ; financement en vigueur le 28 juin 2019"
+    date_effet: "2018-12-19 (ratification, selon la Banque mondiale) ; signature 2018-12-31 ; entrée en vigueur 2019-06-28"
+    nature: >
+      Ratification step (Q419 c), not a transfer rule: the financing of the Ghana Productive Safety
+      Net Project (World Bank, P164603; IDA and trust fund, US$80.5 million) was « ratified by
+      Parliament on December 19, 2018 » according to the World Bank (ISR seq. 1); signing
+      31 December 2018 and effectiveness 28 June 2019 (ISR seq. 3). The parliamentary record of the
+      ratification is not kept.
+    portee: etape
+    statut: a_reconstituer
+    gap:
+      reason: "introuvable (procès-verbal ou rapport du comité des Finances de la ratification)"
+      search: "repository.parliament.gh et ir.parliament.gh (Votes and Proceedings, rapports du comité des Finances, décembre 2018), site du ministère des Finances (31/12/2026)"
+    textes:
+      - titre: "World Bank, Disclosable Version of the ISR, Ghana Productive Safety Net Project (P164603), Sequence No. 03"
+        url: "https://documents1.worldbank.org/curated/en/308271586458176924/pdf/Disclosable-Version-of-the-ISR-Ghana-Productive-Safety-Net-Project-P164603-Sequence-No-03.pdf"
+
+  - id: gpsnp2-2021
+    periode: "9 août 2021 (signature) ; en vigueur le 21 janvier 2022 ; financement additionnel en vigueur le 21 décembre 2023"
+    nature: >
+      Financing step, not a transfer rule: Ghana Productive Safety Net Project 2 (P175588), IDA
+      credit 6859-GH of US$100 million signed on 9 August 2021, effective 21 January 2022;
+      additional financing IDA 7337-GH of US$150 million, effective 21 December 2023 (project
+      financial statements 2023, p. 1). Parliamentary ratification of either credit not established
+      from an official record.
+    portee: etape
+    statut: verifie
+    textes:
+      - titre: "Ghana Productive Safety Net Project 2 (P175588), financial statements for the year ended 31 December 2023"
+        url: "https://documents1.worldbank.org/curated/en/099070325113539396/pdf/P175588-aa8a2a7e-b463-4b33-9202-2e429ede07fd.pdf"
+
+  - id: doublement-2023
+    periode: "2023 — juin 2024"
+    date_effet: "2023-01 (« effective January 2023 », exposé budgétaire 2024, §292) ; juin 2023 selon le ministère (communiqué du 2 juillet 2024) : écart non tranché"
+    nature: >
+      Grant doubled: GH¢128 / 152 / 176 / 212 by number of eligible members (2025 budget statement,
+      §695, starting amounts of the 2024 doubling; the 2023 budget statement, §371, announces the
+      doubling of the average grant from GH¢45 to GH¢90 per household).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Ministry of Finance, The Budget Statement and Economic Policy of the Government of Ghana for the 2025 Financial Year"
+        article: "§695"
+        url: "https://mofep.gov.gh/sites/default/files/budget-statements/2025-Budget-Statement-and-Economic-Policy.pdf"
+      - titre: "Ministry of Finance, The Budget Statement and Economic Policy of the Government of Ghana for the 2024 Financial Year"
+        article: "§292"
+        url: "https://mofep.gov.gh/sites/default/files/budget-statements/2024%20Budget%20Statement_v2.pdf"
+
+  - id: doublement-2024
+    periode: "juin 2024 — juin 2025"
+    date_effet: "2024-06 (communiqué du ministère du 2 juillet 2024, conférence de presse du 28 juin 2024)"
+    nature: >
+      Grant doubled again: GH¢256 / 304 / 352 / 424 by number of eligible members (Ministry of
+      Gender, Children and Social Protection; same amounts in the 2025 budget statement, §695).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Ministry of Gender, Children and Social Protection, Doubling of the double LEAP cash grants (2 July 2024)"
+        url: "https://www.mogcsp.gov.gh/doubling-of-the-double-leap-cash-grants/"
+
+  - id: indexation-2025
+    periode: "30 juin 2025 (96e cycle) — 2026"
+    date_effet: "2025-06-30 (96e cycle de paiement ; communiqué du ministère du 1er juillet 2025)"
+    nature: >
+      Grant raised by 25%: GH¢320 / 380 / 440 / 530 by number of eligible members, from the 96th
+      payment cycle (Ministry of Gender, Children and Social Protection).
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Ministry of Gender, Children and Social Protection, MoGCSP commences 96th cycle of LEAP cash grant disbursement (1 July 2025)"
+        url: "https://www.mogcsp.gov.gh/mogcsp-commences-96th-cycle-of-leap-cash-grant-disbursement/"
+
+  - id: act-1148-2025
+    periode: "14 août 2025 — en vigueur"
+    date_assentiment: 2025-08-14
+    date_journal_officiel: 2025-08-14
+    date_effet: "2025-08-14 (assentiment et notification au Gazette ; aucune clause de commencement lue)"
+    nature: >
+      Social Protection Act, 2025 (Act 1148): first law on LEAP. Establishes the LEAP Management
+      Unit (s. 14-16), requires beneficiaries to be identified from the National Household Registry
+      (s. 10-12), provides for regular cash transfers without fixing amount or frequency (s. 19),
+      sets termination, suspension after six months without withdrawal and recovery (s. 20-23),
+      establishes the Social Protection Fund, whose resources go first to LEAP (s. 33-34), and
+      directs the Minister to develop guidelines to index the LEAP grant to inflation (s. 65).
+    portee: rupture
+    statut: verifie
+    textes:
+      - titre: "Social Protection Act, 2025 (Act 1148)"
+        article: "ss. 10-16, 19-23, 33-34, 65-67"
+        url: "https://gnhr.mogcsp.gov.gh/downloads/Act%201148.pdf"
+        lecture: "copie image ; OCR pp. 4-48 et dernière page (Gazette)"
+
+  - id: bareme-2026
+    periode: "2026 — en vigueur"
+    date_effet: "2026-05 (« took effect in May 2026 », exposé budgétaire 2027, §1421) ; 14 septembre 2026 selon le site du programme : écart non tranché"
+    nature: >
+      Six-tier schedule by household size and presence of a vulnerable member, from GH¢380 to
+      GH¢630 per bi-monthly cycle (2027 budget statement, §1421). The intermediate amounts differ
+      between two pages of the programme website (3-4 members: 474 / 452 or 490 / 475; 5 or more
+      without a vulnerable member: 594 or 608): not established.
+    portee: ajustement
+    statut: verifie
+    textes:
+      - titre: "Ministry of Finance, The Budget Statement and Economic Policy of the Government of Ghana for the 2027 Financial Year"
+        article: "§1421"
+        url: "https://mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Statement-and-Economic-Policy_.pdf"
+
+  - id: li-2521-2026
+    periode: "octobre 2026 (lancement) — date de commencement non établie"
+    nature: >
+      Social Protection Regulations, 2026 (L.I. 2521), made under s. 66 of Act 1148, launched in
+      October 2026 (Information Services Department, 13 October 2026; 2027 budget statement,
+      §1417). Text not read.
+    portee: etape
+    statut: a_reconstituer
+    textes:
+      - titre: "Information Services Department, Ghana launches legal reforms to expand social protection and women's representation (13 October 2026)"
+        url: "https://www.isd.gov.gh/ghana-launches-legal-reforms-to-expand-social-protection-and-womens-representation/"

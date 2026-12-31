@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 16,
+ "n_pages": 19,
  "pages": {
   "en/a-propos.html": {
    "empreinte": "8670b47d18e5b69d666a5632d8eab2f36060cb1d",
@@ -120,7 +120,7 @@
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "empreinte_titres": "a637935961cbbdaead4987a35a2b518209d05d98",
    "figures": 0,
-   "mots_prose": 205,
+   "mots_prose": 235,
    "n_cellules": 0,
    "titres": [
     "Ghana policy guide",
@@ -128,6 +128,67 @@
     "III. Generation and allocation of primary income",
     "IV. Secondary distribution of income",
     "Other pages"
+   ]
+  },
+  "en/social-benefits/_glossaire.html": {
+   "empreinte": "cf3323829a81c50a215abea1a1343b96088b1101",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "cdec2770cc2de37acd9b64d2344cdd89dad71f6e",
+   "figures": 0,
+   "mots_prose": 606,
+   "n_cellules": 0,
+   "titres": [
+    "Table of contents",
+    "Glossary",
+    "co-responsibility",
+    "e-zwich",
+    "extreme poverty",
+    "Ghana National Household Registry (GNHR)",
+    "indexation of the LEAP grant",
+    "Livelihood Empowerment Against Poverty Management Unit",
+    "Livelihood Empowerment Against Poverty programme (LEAP)",
+    "payment cycle",
+    "proxy means test (PMT)",
+    "re-assessment of eligibility",
+    "social cash grant",
+    "Social Protection Fund"
+   ]
+  },
+  "en/social-benefits/_leap.html": {
+   "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "figures": 0,
+   "mots_prose": 7,
+   "n_cellules": 0,
+   "titres": []
+  },
+  "en/social-benefits/index.html": {
+   "empreinte": "38322a5030260a99c7da18ce5d375908c0d41add",
+   "empreinte_cellules": "7c9d0b84684156c92d7866050700b553f81b8c17",
+   "empreinte_titres": "927bcae6a79c5870fb751a1ab0a07907e433bd0c",
+   "figures": 0,
+   "mots_prose": 6116,
+   "n_cellules": 261,
+   "titres": [
+    "Table of contents",
+    "Social benefits",
+    "1 The Livelihood Empowerment Against Poverty programme",
+    "1.1 Overview",
+    "1.2 Before the Act: a programme without a law, 2008–2025",
+    "1.3 Who receives the grant and how much",
+    "1.3.1 Eligible households and the National Household Registry",
+    "1.3.2 The bi-monthly grant",
+    "1.3.3 Revisions of the grant, 2008–2026",
+    "1.4 2025: the Social Protection Act",
+    "1.5 The programme in 2026",
+    "1.6 Conditions, suspension and recovery",
+    "1.7 Financing by the World Bank and its ratification",
+    "1.8 Spending and beneficiaries over time",
+    "1.8.1 Budget allocations, 2022–2027 (Ministry of Finance budget statements)",
+    "1.8.2 Households paid, 2015–2025 (Ministry of Finance and Ministry of Gender, Children and Social Protection)",
+    "1.8.3 What external reports measure, 2008–2026 (World Bank and IMF)",
+    "1.9 Related topics"
    ]
   },
   "en/social-contributions/_glossaire.html": {
@@ -234,12 +295,12 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "f5f0b0cdc27b6e06be3881388c34a296590d3629",
-   "empreinte_cellules": "0687541b245106f8fcd5272c316a1d1ea3ea5f0a",
+   "empreinte": "6d8719c72d9c0d25a72a2655a61e6da396b88e46",
+   "empreinte_cellules": "1d681e1fa964c306bd65960bd1c183695f9dd85e",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
-   "n_cellules": 15,
+   "n_cellules": 18,
    "titres": [
     "How this guide is verified"
    ]
