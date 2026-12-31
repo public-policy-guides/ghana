@@ -9,16 +9,14 @@ règles de transfert. Aucune source de presse citée.
 TODO : lier les dates de la prose aux ancres de registre (#r-leap-…) une fois dispositifs/leap.yml
 engendré (r. 18a). -->
 
-Every two months, some 350,000 of Ghana's poorest households receive a cash payment from the
-State. The Livelihood Empowerment Against Poverty programme ([LEAP](#g-leap)) pays this grant to
+Every two months, the State makes a cash payment to some of Ghana's poorest households. The Livelihood Empowerment Against Poverty programme ([LEAP](#g-leap)) pays this grant to
 households that are extremely poor and include a member the Ministry of Gender, Children and Social
 Protection regards as vulnerable: an orphan or vulnerable child, an elderly person without
 support, a person with a severe disability, or a pregnant woman or mother of an infant. The
 programme made its first payment in March 2008 [@mogcsp-leap-background-2026], ran for seventeen
 years without a law of its own, and was named in a statute for the first time by the Social
-Protection Act, 2025 (Act 1148) [@gh-act-1148-2025, s. 14]. This chapter explains who receives
-the grant, how much is paid and how the amount has been revised, what the 2025 Act changed and
-what it left to the Ministry, and how the programme is financed.
+Protection Act, 2025 (Act 1148) [@gh-act-1148-2025, s. 14]. This chapter follows it from its
+launch to its first law, and beyond.
 
 The grant is a [social cash grant](#g-social-cash-grant) in the sense of the 2025 Act: a "regular
 non-contributory payment of money provided by Government […] to an eligible individual or a
@@ -49,9 +47,8 @@ transfer received by households, set against the levies they pay, which are desc
 
 ## Overview {#sec-leap-overview}
 
-LEAP serves households that are extremely poor and include at least one vulnerable member. They
-are drawn from the [Ghana National Household Registry](#g-gnhr), which the 2025 Act makes the
-source of beneficiaries of every social protection programme [@gh-act-1148-2025, s. 12]. From
+Beneficiaries are drawn from the [Ghana National Household Registry](#g-gnhr), which the 2025 Act
+makes the source of beneficiaries of every social protection programme [@gh-act-1148-2025, s. 12]. From
 2022 to 2025 the programme paid about 350,000 households; the 97th payment cycle, in August 2025,
 reached 350,580 households and 1,555,677 persons [@mogcsp-leap-97th-cycle-2025]. According to the
 2027 Budget, the grant rates revised in 2026 range from GH¢380 to GH¢630 per two-month cycle,
@@ -452,20 +449,13 @@ identified here.
 
 ## Conditions, suspension and recovery {#sec-leap-conditions}
 
-A beneficiary household is expected to meet [co-responsibilities](#g-co-responsibility) in
-schooling, health insurance and the registration of births, announced by the programme; since 2025
-the Act also suspends a grant left unwithdrawn for six months [@gh-act-1148-2025, ss. 20–23]. The two
-subsections below set out these rules.
-
-### Co-responsibilities {#sec-leap-coresp}
-
-According to the programme's website, a beneficiary household undertakes to enrol and keep its
+A beneficiary household is expected to meet [co-responsibilities](#g-co-responsibility) announced
+by the programme; since 2025 the Act also sets rules on abuse, termination and suspension, set out
+in the second paragraph below. According to the programme's website, a beneficiary household undertakes to enrol and keep its
 children in school, to register its members with the National Health Insurance Scheme, to
 register births and have children vaccinated, and not to engage children in trafficking
 [@mogcsp-leap-eligibility-2026]. No text identified here attaches a sanction to a failure to meet
 these co-responsibilities.
-
-### Abuse, termination, suspension and refunds {#sec-leap-sanctions}
 
 The 2025 Act defines abuse of a cash transfer, which includes a false declaration and a withdrawal
 made in the name of a deceased beneficiary. It ends the transfer in cases of fraud, error,
