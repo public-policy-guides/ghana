@@ -6,8 +6,7 @@ Dispositif : dispositifs/leap.yml (étapes datées : lancement 2008, révisions 
 accords de financement de la Banque mondiale, Act 1148 du 14/08/2025, barème 2026, L.I. 2521).
 Règle Q419 c : une ratification d'accord de financement prouve l'étape « ratification », jamais les
 règles de transfert. Aucune source de presse citée.
-TODO : lier les dates de la prose aux ancres de registre (#r-leap-…) une fois dispositifs/leap.yml
-engendré (r. 18a). -->
+Registre des textes : tbl-leap-register (ancres #r-leap-…, r. 18a), fin de sec-leap-grant-history. -->
 
 Every two months, the State makes a cash payment to some of Ghana's poorest households. The Livelihood Empowerment Against Poverty programme ([LEAP](#g-leap)) pays this grant to
 households that are extremely poor and include a member the Ministry of Gender, Children and Social
@@ -61,10 +60,10 @@ The World Bank, which has supported the programme since 2010, financed about hal
 
 | Date | Text or act | What changed | Basis |
 |---|---|---|---|
-| [March 2008]{.insecable} | programme start (antecedent, no law) | first payment, to 1,654 households in 21 districts; grant of GH¢16 to GH¢30 per cycle | programme's website |
+| [[March 2008]{.insecable}](#r-leap-2008) | programme start (antecedent, no law) | first payment, to 1,654 households in 21 districts; grant of GH¢16 to GH¢30 per cycle | programme's website |
 | 2018–2023 | World Bank financing approved, signed and, in 2018, ratified by Parliament | money for the programme; no rule of transfer | World Bank documents |
 | 2023–2025 | grant revisions announced by the Ministry and the budget | grant doubled, doubled again, then raised by 25% | budget statements; Ministry announcements |
-| **[14 August 2025]{.insecable}** | **Social Protection Act, 2025 (Act 1148), founding law** | programme named by law; management unit, registry and fund created; indexation guidelines required | text of the Act |
+| **[[14 August 2025]{.insecable}](#r-leap-act-1148)** | **Social Protection Act, 2025 (Act 1148), founding law** | programme named by law; management unit, registry and fund created; indexation guidelines required | text of the Act |
 | 2026 | revised grant schedule and coverage ceiling | six grant levels by household size and vulnerability; ceiling of 400,000 or 450,000 households (sources differ) | 2027 Budget; programme's website |
 
 : The LEAP programme: founding law and main steps {#tbl-leap-steps}
@@ -95,13 +94,13 @@ ratification (@sec-leap-financing), and the series of spending and beneficiaries
 ## Before the Act: a programme without a law, 2008–2025 {#sec-leap-origins}
 
 LEAP was born of a strategy, not of a statute. The National Social Protection Policy adopted by
-the Ministry of Gender, Children and Social Protection in December 2015 records that the National
+the Ministry of Gender, Children and Social Protection in [December 2015](#r-leap-nspp-2015) records that the National
 Social Protection Strategy of 2007 "initiated the establishment of a national cash transfer
 programme, the Livelihood Empowerment Against Poverty (LEAP), in 2008"
 [@mogcsp-national-social-protection-policy-2015, p. 10]. The World Bank also traces the programme
 to "the 2007 National Social Protection Strategy" [@wb-pad-gpsnp-2018], and the programme's own
 account places it within the second Growth and Poverty Reduction Strategy (GPRS II)
-[@mogcsp-leap-background-2026]. The first payment was made in March 2008, to 1,654 households in
+[@mogcsp-leap-background-2026]. The first payment was made in [March 2008](#r-leap-2008), to 1,654 households in
 21 districts [@mogcsp-leap-background-2026]. In 2013 the Ministry of Gender, Children and Social
 Protection was established and took charge of the programme [@wb-pad-gpsnp-2018].
 
@@ -127,8 +126,8 @@ GSFP, and LIPW) spending" [@wb-ghana-public-finance-review-vol2-2024, pp. 201–
 project paper, the Bank notes that "LEAP beneficiaries received several bi-monthly transfers with
 delays in 2022" [@wb-pad-5373-gpsnp2-af-2023].
 
-**Between 2008 and 2025**, the grant was revised five times by announcement, in 2012,
-September 2015, 2023, June 2024 and June 2025, without any change in law (@sec-leap-grant-history).
+**Between 2008 and 2025**, the grant was revised five times by announcement, in [2012](#r-leap-2012),
+[September 2015](#r-leap-2015), [2023](#r-leap-2023), [June 2024](#r-leap-2024) and [June 2025](#r-leap-2025), without any change in law (@sec-leap-grant-history).
 Over the same years the programme came to depend on World Bank credits, whose ratification by
 Parliament gave it financing but no legal rule (@sec-leap-financing).
 
@@ -300,9 +299,33 @@ of March 2025 equals two cycles at the amounts applied from June 2024; the arrea
 equal the 2022 amounts.
 :::
 
+::: {.chronologie-repliable titre="LEAP: texts, announcements and amounts, date by date, 2008–2026"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| [March 2008]{.insecable} []{#r-leap-2008} | break | programme's website; no legal text [@mogcsp-leap-background-2026; @mogcsp-leap-eligibility-2026] | grant created: GH¢16 / 20 / 24 / 30 per cycle for 1 / 2 / 3 / 4 or more eligible members |
+| 2012 []{#r-leap-2012} | adjustment | programme's website, historical table; month not established [@mogcsp-leap-eligibility-2026] | GH¢16 / 20 / 24 / 30 → 48 / 60 / 72 / 90 |
+| [September 2015]{.insecable} []{#r-leap-2015} | adjustment | programme's website [@mogcsp-leap-eligibility-2026]; one-member amount in 2022 confirmed by the 2024 Mid-Year Review [@gh-mof-mid-year-review-2024, para. 132] | GH¢48 / 60 / 72 / 90 → 64 / 76 / 88 / 106 |
+| [December 2015]{.insecable} []{#r-leap-nspp-2015} | step | National Social Protection Policy, a policy, not a legal text [@mogcsp-national-social-protection-policy-2015, pp. 10, 12] | policy framework for LEAP; call for a dedicated social protection law; no amount, no eligibility rule |
+| [19 December 2018]{.insecable} []{#r-leap-gpsnp-2018} | step (ratification) | financing of the Ghana Productive Safety Net Project (P164603), ratified by Parliament according to the World Bank; parliamentary record not kept [@wb-isr-gpsnp-p164603-seq01; @wb-isr-gpsnp-p164603-seq03] | financing for the programme; no rule of transfer |
+| [9 August 2021]{.insecable} []{#r-leap-gpsnp2-2021} | step (financing) | credit IDA 6859-GH (P175588) signed, effective 21 January 2022; additional financing IDA 7337-GH effective 21 December 2023 [@gpsnp2-financial-statements-2023, p. 1] | US$100 million, then US$150 million; no rule of transfer |
+| [January 2023]{.insecable} (June 2023 according to the Ministry) []{#r-leap-2023} | adjustment | 2023 Budget, para. 371; 2024 Budget, para. 292; 2025 Budget, para. 695 [@gh-budget-2023, para. 371; @gh-budget-2024, para. 292; @gh-budget-2025, para. 695] | GH¢64 / 76 / 88 / 106 → 128 / 152 / 176 / 212 |
+| 2024 (June 2024 according to the Ministry) []{#r-leap-2024} | adjustment | 2024 Mid-Year Review, para. 132; 2025 Budget, para. 695 [@gh-mof-mid-year-review-2024, para. 132; @gh-budget-2025, para. 695] | GH¢128 / 152 / 176 / 212 → 256 / 304 / 352 / 424 |
+| 2025 (96th cycle, paid from 30 June 2025, according to the Ministry) []{#r-leap-2025} | adjustment | 2025 Mid-Year Review, presented to Parliament on 24 July 2025 [@gh-mof-mid-year-review-2025, paras. 521–522] | GH¢256 / 304 / 352 / 424 → 320 / 380 / 440 / 530 (+25%) |
+| **[14 August 2025]{.insecable}** []{#r-leap-act-1148} | **break** | Social Protection Act, 2025 (Act 1148), ss. 10–16, 19–23, 33–34, 65–67; assent and notification in the Gazette [@gh-act-1148-2025] | first statutory basis: management unit, registry, fund, rules of termination and recovery, indexation guidelines required; no amount |
+| [May 2026]{.insecable} (14 September 2026 according to the programme's website) []{#r-leap-2026} | adjustment | 2027 Budget [@gh-budget-2027, para. 1421] | four levels by number of eligible members → six levels by household size and vulnerability, GH¢380 to GH¢630 |
+| [October 2026]{.insecable} []{#r-leap-li-2521} | step | Social Protection Regulations, 2026 (L.I. 2521), launched; text not read [@isd-sp-legal-reforms-2026; @gh-budget-2027, para. 1417] | implementing regulations of Act 1148; content not established |
+
+: LEAP, register of texts and announcements with their effect, 2008–2026 {#tbl-leap-register}
+
+Source: references on each line. From 2023 the amounts are proven by budget documents presented
+to Parliament; the months given by the Ministry of Gender, Children and Social Protection are shown
+in brackets.
+:::
+
 ## 2025: the Social Protection Act {#sec-leap-2025}
 
-The Social Protection Act, 2025 (Act 1148), assented to on 14 August 2025 and notified in the
+The Social Protection Act, 2025 (Act 1148), assented to on [14 August 2025](#r-leap-act-1148) and notified in the
 Gazette the same day [@gh-act-1148-2025], is the founding law of the programme. Its long title
 states its purpose: "to promote access to social protection, provide social protection services
 to specified persons, establish and specify institutional arrangements to secure social protection
@@ -390,7 +413,7 @@ Source: [@gh-act-1148-2025, ss. 1, 3, 10–16, 19–23, 32–34, 65–67, First 
 
 In 2026 the grant scale changed form. Instead of four levels by number of eligible members, it has
 six levels, by size of household and by the presence or absence of a vulnerable member. According
-to the 2027 Budget, "the revised LEAP grant rates took effect in May 2026, ranging from GH¢380.00
+to the 2027 Budget, "the revised LEAP grant rates took effect in [May 2026](#r-leap-2026), ranging from GH¢380.00
 to GH¢630.00 per bi-monthly cycle depending on household size and vulnerability"
 [@gh-budget-2027, para. 1421]. The programme's website gives 14 September 2026 as the date from
 which the new amounts were paid, for the first two cycles of the year paid together
@@ -434,7 +457,7 @@ statement of the Government that no evaluation cited here measures. The IMF repo
 
 On 31 December 2026, therefore, the programme rests on the Social Protection Act, 2025, its
 amounts on the 2026 schedule announced by the Ministry and the budget, and its beneficiaries on
-the National Household Registry. No text after the launch of L.I. 2521 in October 2026 is
+the National Household Registry. No text after the launch of L.I. 2521 in [October 2026](#r-leap-li-2521) is
 identified here.
 
 ::: {.callout-note title="Discrepancies in official sources"}
@@ -488,8 +511,8 @@ of announcement (@sec-leap-grant).
 | Project | Amount | World Bank approval | Signature | Effectiveness | Parliament |
 |---|---|---|---|---|---|
 | Ghana Social Opportunities Project (P115247), 2010 | US$138.6 million (IDA) | — | — | — | ratification not established |
-| Ghana Productive Safety Net Project (P164603) | — | [31 October 2018]{.insecable} | [31 December 2018]{.insecable} | [28 June 2019]{.insecable} | ratified on [19 December 2018]{.insecable}, according to the World Bank |
-| Ghana Productive Safety Net Project 2 (P175588), credit IDA 68590-GH | US$100 million | [30 March 2021]{.insecable} | [9 August 2021]{.insecable} | [21 January 2022]{.insecable} | ratification not established |
+| Ghana Productive Safety Net Project (P164603) | — | [31 October 2018]{.insecable} | [31 December 2018]{.insecable} | [28 June 2019]{.insecable} | ratified on [[19 December 2018]{.insecable}](#r-leap-gpsnp-2018), according to the World Bank |
+| Ghana Productive Safety Net Project 2 (P175588), credit IDA 68590-GH | US$100 million | [30 March 2021]{.insecable} | [[9 August 2021]{.insecable}](#r-leap-gpsnp2-2021) | [21 January 2022]{.insecable} | ratification not established |
 | Additional financing (P186059), credit IDA 7337-GH | US$150 million | — | December 2023 | [21 December 2023]{.insecable} | approval not established |
 
 : World Bank projects supporting LEAP: approval, signature, effectiveness and ratification, 2010–2023 {#tbl-leap-wb}

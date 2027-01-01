@@ -164,12 +164,12 @@
    "titres": []
   },
   "en/social-benefits/index.html": {
-   "empreinte": "b6a9e2807634cc10ee9023735ae26687b8587aef",
-   "empreinte_cellules": "b8bcf122ad50390680edcf8d954b4820ad6bcfd2",
+   "empreinte": "f7926bfa2e23cc8717fe591be8144b0dec738797",
+   "empreinte_cellules": "9766ddd24bdb9b6edcdead9b22f2832daa9a7b44",
    "empreinte_titres": "927bcae6a79c5870fb751a1ab0a07907e433bd0c",
    "figures": 0,
-   "mots_prose": 6191,
-   "n_cellules": 261,
+   "mots_prose": 6232,
+   "n_cellules": 313,
    "titres": [
     "Table of contents",
     "Social benefits",
@@ -295,8 +295,8 @@
    ]
   },
   "en/verification.html": {
-   "empreinte": "6d8719c72d9c0d25a72a2655a61e6da396b88e46",
-   "empreinte_cellules": "1d681e1fa964c306bd65960bd1c183695f9dd85e",
+   "empreinte": "290d3866cc9add9a32fd92ee3fdfd3c49f36c80f",
+   "empreinte_cellules": "61092755c0b075fb504cdf58dcfbe5b12b465d63",
    "empreinte_titres": "14404d7f544bba33b02b856cdd81e03198a46f65",
    "figures": 0,
    "mots_prose": 0,
