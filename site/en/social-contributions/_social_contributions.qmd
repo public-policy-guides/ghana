@@ -3,7 +3,7 @@
 <!-- Un seul sujet : la cotisation obligatoire de retraite sur le salaire (Act 766). Matériau :
 docs/notes/note-documentaire-cotisations.md (v2) ; plan : docs/notes/plan-cotisations.md.
 Dispositif : dispositifs/social-contributions.yml (31/12, étapes datées et prouvées par le registre des
-citations). TODO : lier les dates de la prose aux ancres de registre (#r-…) (r. 18a). -->
+citations). Registre des textes : tbl-ssc-register (ancres #r-ssc-…, r. 18a), fin de sec-ssc-2026. -->
 
 Each month, an employer in Ghana withholds a share of every worker's pay, adds a larger share of
 its own and remits the whole to the pension system. The deduction is set by the National Pensions Act, 2008 (Act 766), which
@@ -50,9 +50,9 @@ the monthly ceiling GH¢69,000 [@gh-ssnit-notice-mie-2026].
 
 | Date | Act | Worker | Employer | Total | What changed | Basis |
 |---|---|---|---|---|---|---|
-| [1 January 1991]{.insecable} | Social Security Law (PNDCL 247), antecedent | 5% | 12.5% | 17.5% | a single scheme run by the Trust; self-employed pay 17.5% of monthly income | text of the Law |
-| [4 December 2008]{.insecable} (assent) | National Pensions Act (Act 766), founding law | 5.5% | 13% | 18.5% | three tiers; 2.5 points of the first tier to the National Health Insurance Fund; floor and ceiling written into the law | text of the Act |
-| [31 December 2014]{.insecable} | National Pensions (Amendment) Act (Act 883) | unchanged | unchanged | unchanged | age of exemption from the first tier lowered; basic pension reduced; cost of the health transfer charged to the health insurance authority | text of the Act |
+| [[1 January 1991]{.insecable}](#r-ssc-1991) | Social Security Law (PNDCL 247), antecedent | 5% | 12.5% | 17.5% | a single scheme run by the Trust; self-employed pay 17.5% of monthly income | text of the Law |
+| [[4 December 2008]{.insecable}](#r-ssc-2008) (assent) | National Pensions Act (Act 766), founding law | 5.5% | 13% | 18.5% | three tiers; 2.5 points of the first tier to the National Health Insurance Fund; floor and ceiling written into the law | text of the Act |
+| [[31 December 2014]{.insecable}](#r-ssc-2014) | National Pensions (Amendment) Act (Act 883) | unchanged | unchanged | unchanged | age of exemption from the first tier lowered; basic pension reduced; cost of the health transfer charged to the health insurance authority | text of the Act |
 | January of each year, 2022–2026 | public notices of the Trust | unchanged | unchanged | unchanged | monthly ceiling and floor revised | notices of the Trust |
 
 : Social security contributions on salaries: founding law and main steps, rates as a percentage of salary {#tbl-ssc-steps}
@@ -89,7 +89,7 @@ here, so the series of rates begins in 1991.
 <!-- RECHERCHE R-GH-COT-02 : textes et taux de l'Act 279 (1965) et du N.R.C.D. 127 (1972) (voir docs/notes/note-documentaire-cotisations.md, « Recherches infructueuses ») -->
 
 The Social Security Law, 1991 (PNDCL 247), made by the Provisional National Defence Council on
-1 January 1991, applied to the persons already covered by the 1972 Decree and excluded the armed
+[1 January 1991](#r-ssc-1991), applied to the persons already covered by the 1972 Decree and excluded the armed
 forces [@gh-pndcl-247-1991, s. 20(1)(b) and (3)]. It set the worker's contribution at "five per
 centum" of salary and the employer's at "twelve and half per centum", a total of 17.5%, to be
 paid to the Trust within fourteen days; a self-employed person paid "seventeen and half per
@@ -204,7 +204,7 @@ income is described in the
 
 ## 2008: the National Pensions Act and three tiers {#sec-ssc-2008}
 
-The National Pensions Act, assented to on 4 December 2008, replaced the single scheme of 1991
+The National Pensions Act, assented to on [4 December 2008](#r-ssc-2008), replaced the single scheme of 1991
 with the contributory three-tier pension scheme
 [@gh-act-766-2008, s. 1]: a compulsory basic scheme run by the Trust, a compulsory occupational
 scheme, and a voluntary [third tier](#g-third-tier) of provident funds and personal pension
@@ -244,7 +244,7 @@ contributions were to be held in a temporary account at the Bank of Ghana until 
 the occupational schemes were approved [@gh-act-766-2008, s. 218].
 
 **Between 2008 and 2026**, the rates and their split did not change. The National Pensions
-(Amendment) Act, 2014 (Act 883), assented to and gazetted on 31 December 2014, describes itself as
+(Amendment) Act, 2014 (Act 883), assented to and gazetted on [31 December 2014](#r-ssc-2014), describes itself as
 an Act "to reduce the age for exemption from the first-tier Scheme and to provide for related
 matters" [@gh-act-883-2014]. It amends thirteen sections of the 2008 Act and inserts one, but
 neither section 3 (the rates) nor section 63 (the split, floor and ceiling) is among them. On the
@@ -274,7 +274,7 @@ chapter.
 On 1 January 2026, a worker covered by the Act contributed 5.5% of monthly salary and the
 employer 13%, of which 13.5% went to the Trust, with 2.5 points passed on to the National Health
 Insurance Fund, and 5% to the second tier (@sec-ssc-split). The Trust's notice of
-13 January 2026, issued under section 63(3) of the Act, set the monthly maximum insurable earnings
+[13 January 2026](#r-ssc-2026), issued under section 63(3) of the Act, set the monthly maximum insurable earnings
 at GH¢69,000 and the monthly minimum at GH¢587.80; it gave the maximum contribution payable to the
 Trust as GH¢9,315 and the minimum contribution as GH¢79.40 [@gh-ssnit-notice-mie-2026].
 
@@ -285,10 +285,10 @@ which the following notice raised them.
 | Year | Maximum insurable earnings<br>(GH¢ per month) | Minimum insurable earnings<br>(GH¢ per month) | Maximum contribution to the Trust<br>(GH¢ per month) | Source |
 |---|---|---|---|---|
 | 2022 | 35,000 | 365.33 | not published | reported by the 2023 notice ("from GHS 35,000") |
-| 2023 | 42,000 | 401.76 | 5,670.00 | notice of 11 January 2023 |
-| 2024 | 52,000 | 490.05 | 7,020.00 | notice of 17 January 2024 |
-| 2025 | 61,000 | 539.19 | not published | reported by the 2026 notice ("from GHS 61,000.00") |
-| 2026 | 69,000 | 587.80 | 9,315.00 | notice of 13 January 2026 |
+| [2023](#r-ssc-2023) | 42,000 | 401.76 | 5,670.00 | notice of 11 January 2023 |
+| [2024](#r-ssc-2024) | 52,000 | 490.05 | 7,020.00 | notice of 17 January 2024 |
+| [2025](#r-ssc-2025) | 61,000 | 539.19 | not published | reported by the 2026 notice ("from GHS 61,000.00") |
+| [2026](#r-ssc-2026) | 69,000 | 587.80 | 9,315.00 | notice of 13 January 2026 |
 
 : Monthly maximum and minimum insurable earnings set by the Trust, 2022–2026, current GH¢ {#tbl-ssc-ceilings}
 
@@ -307,6 +307,24 @@ current cedis.
 
 The number of workers and employers who pay the contribution is not yet documented in this
 chapter.
+
+::: {.chronologie-repliable titre="Social security contributions: texts and notices, date by date, 1991–2026"}
+
+| Effect | Scope | Text and articles | Before → after |
+|:-------|:------|:------------------|:---------------|
+| [1 January 1991]{.insecable} []{#r-ssc-1991} | break (antecedent) | Social Security Law, 1991 (PNDCL 247), ss. 20, 22; date of publication not read [@gh-pndcl-247-1991] | single scheme run by the Trust; rates for workers, employers and the self-employed in @tbl-ssc-steps |
+| **[4 December 2008]{.insecable}** (assent; promulgated 12 December 2008 and applied from 1 January 2010 according to the regulator) []{#r-ssc-2008} | **break** | National Pensions Act, 2008 (Act 766), ss. 1, 3, 63 [@gh-act-766-2008; @gh-npra-history] | three tiers; rates raised and split between the Trust, the National Health Insurance Fund and the second tier (@tbl-ssc-steps, @sec-ssc-split); floor and ceiling of the first-tier contribution |
+| [31 December 2014]{.insecable} []{#r-ssc-2014} | adjustment | National Pensions (Amendment) Act, 2014 (Act 883), assent and notification in the Gazette [@gh-act-883-2014] | thirteen sections of Act 766 amended and s. 73A inserted: age of exemption, basic pension, cost of the health transfer; rates unchanged |
+| [1 January 2023]{.insecable} []{#r-ssc-2023} | adjustment | notice of the Trust of 11 January 2023, under s. 63(3) of Act 766 [@gh-ssnit-notice-mie-2023] | monthly ceiling GH¢35,000 → 42,000; floor GH¢365.33 → 401.76 |
+| [1 January 2024]{.insecable} []{#r-ssc-2024} | adjustment | notice of the Trust of 17 January 2024 [@gh-ssnit-notice-mie-2024] | ceiling GH¢42,000 → 52,000; floor GH¢401.76 → 490.05 |
+| [1 January 2025]{.insecable} []{#r-ssc-2025} | adjustment | 2025 notice not kept; amounts known from the 2026 notice [@gh-ssnit-notice-mie-2026] | ceiling GH¢52,000 → 61,000; floor GH¢490.05 → 539.19 |
+| [1 January 2026]{.insecable} []{#r-ssc-2026} | adjustment | notice of the Trust of 13 January 2026 [@gh-ssnit-notice-mie-2026] | ceiling GH¢61,000 → 69,000; floor GH¢539.19 → 587.80 |
+
+: Social security contributions, register of texts and notices with their effect, 1991–2026 {#tbl-ssc-register}
+
+Source: references on each line. The 1965 Act and the 1972 Decree, whose rates are not
+established, are not in the register (@sec-ssc-1991).
+:::
 
 ## Who is exempt, voluntary schemes and benefits {#sec-ssc-other}
 

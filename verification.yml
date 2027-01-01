@@ -14,7 +14,7 @@ chapters:
         issuer: US SSA
         copy: corpus/ssa/ssptw-africa-2019-ghana.html
         sha256: 687255a839e000680dc05794014339d68570de760531714fa955f41ed89e73b7
-        date: 2026-12-31
+        date: 2027-01-01
         anchor: sec-ssc-overview
       - id: ssc-split-ssa
         claim: "The share that remains with the Trust for pensions, 11% of salary"
@@ -23,7 +23,7 @@ chapters:
         issuer: US SSA
         copy: corpus/ssa/ssptw-africa-2019-ghana.html
         sha256: 687255a839e000680dc05794014339d68570de760531714fa955f41ed89e73b7
-        date: 2026-12-31
+        date: 2027-01-01
         anchor: sec-ssc-split
   income-tax/_income_tax.qmd:
     source_checks:
@@ -67,5 +67,5 @@ chapters:
         issuer: IMF
         copy: corpus/imf/cr-26-212-ghana-article-iv-2026.pdf
         sha256: dce1bee850dded801bf8cf0ae4011cc2a41c6173470c8ba826605da01f542777
-        date: 2026-12-31
+        date: 2027-01-01
         anchor: sec-leap-overview
